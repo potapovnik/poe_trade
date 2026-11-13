@@ -1,5 +1,5 @@
 import requests
-from .config import BASE, REALM, TIMEOUT
+from .config import BASE, REALM, TIMEOUT, ACCEPT_LANGUAGE
 
 class DataAPIError(RuntimeError):
     pass
@@ -10,11 +10,12 @@ class TradeData:
         self.s.headers.update({
             "User-Agent": "P2C Trade Client/2.1 (local desktop application)",
             "Accept": "application/json",
+            "Accept-Language": ACCEPT_LANGUAGE,
             "X-Requested-With": "XMLHttpRequest",
         })
         if session_id.strip():
             self.s.cookies.set("POESESSID", session_id.strip(),
-                               domain="www.pathofexile.com", path="/")
+                               domain="ru.pathofexile.com", path="/")
 
     def get_json(self, path):
         url = f"{BASE}/api/trade2/data/{path}"
@@ -34,5 +35,6 @@ class TradeData:
             "leagues": self.get_json("leagues"),
             "items": self.get_json("items"),
             "stats": self.get_json("stats"),
+            "static": self.get_json("static"),
             "filters": self.get_json("filters"),
         }

@@ -1,2 +1,0 @@
-requests>=2.32.0
-keyring>=25.0.0

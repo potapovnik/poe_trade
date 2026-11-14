@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PoE2 Trade Search</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wallpaper"></div><div class="shade"></div>
+<header class="top glass">
+  <div class="brand"><span class="brand-mark">✦</span><div><b>POE2 TRADE</b><small>SEARCH CLIENT</small></div></div>
+  <label>Лига<input id="league" value="Forbidden Rites"></label>
+  <label class="session">POESESSID<input id="poesessid" type="password" placeholder="Вставьте POESESSID · Ctrl+V"></label>
+  <label class="check"><input id="showSession" type="checkbox"> Показать</label>
+  <button class="secondary" id="saveSession">Сохранить POESESSID</button>
+</header>
+
+<main>
+<section class="glass search-panel">
+  <div class="section-title">ПОИСК ПРЕДМЕТА</div>
+  <div class="grid item-grid">
+    <label class="wide">Название предмета<input id="item_name" list="itemSuggestions" placeholder="Название уникального или обычного предмета"><datalist id="itemSuggestions"></datalist></label>
+    <label>База / тип предмета<input id="item_type" list="baseSuggestions" placeholder="Необязательно"><datalist id="baseSuggestions"></datalist></label>
+    <label>Категория<input id="category" placeholder="Например, карта"></label>
+    <label>Редкость<select id="rarity"><option value="">Любая</option><option value="normal">Normal</option><option value="magic">Magic</option><option value="rare">Rare</option><option value="unique">Unique</option></select></label>
+  </div>
+  <div class="section-title sub">ДОПОЛНИТЕЛЬНЫЕ ФИЛЬТРЫ</div>
+  <div class="grid filters">
+    <label>Продавец<select id="status"><option value="any">any</option><option value="online">online</option><option value="onlineleague">onlineleague</option></select></label>
+    <label>Сортировка<select id="sort"><option value="asc">Цена по возрастанию</option><option value="desc">Цена по убыванию</option></select></label>
+    <label>ilvl от<input id="ilvl_min" type="number"></label><label>ilvl до<input id="ilvl_max" type="number"></label>
+    <label>Цена от<input id="price_min" type="number" step="any"></label><label>Цена до<input id="price_max" type="number" step="any"></label>
+    <label>Валюта<select id="price_currency"><option value="">Любая</option><option>chaos</option><option>exalted</option><option>divine</option><option>regal</option><option>annul</option></select></label>
+    <label>Способ выкупа<select id="purchase_mode"><option value="securable">Instant Buyout</option><option value="available">Available</option><option value="any">Any</option></select></label>
+    <label>Качество от<input id="quality_min" type="number"></label><label>Качество до<input id="quality_max" type="number"></label>
+    <label>Уровень от<input id="level_min" type="number"></label><label>Уровень до<input id="level_max" type="number"></label>
+  </div>
+  <div class="section-title sub">МОДИФИКАТОРЫ · AND / OR / NOT</div>
+  <div class="stat-picker">
+    <input id="statSearch" placeholder="Найти модификатор по названию или категории">
+    <select id="statChoice"><option value="">Загрузка справочников…</option></select>
+    <button id="addStat" class="secondary">Добавить</button>
+  </div>
+  <div id="selectedStats" class="selected-stats"><span class="hint">Добавьте модификаторы, если нужны дополнительные условия.</span></div>
+  <div class="actions"><button class="primary" id="searchBtn">Найти предметы</button><label class="result-limit-label">Количество лотов<input id="result_limit" type="number" min="10" step="10" value="100" title="Минимум 10; значение округляется вверх до десятков"></label><button class="secondary" id="refreshDictionaries">Обновить справочники</button><span id="searchStatus">Готов к поиску</span></div>
+</section>
+
+<section class="glass control-strip">
+  <div class="scan-head"><div><div class="section-title">АВТОМАТИЗАЦИЯ ПО ПРОДАВЦАМ</div><small>Переходы выполняются напрямую через API, без нажатия кнопок Travel to Hideout в таблице</small></div>
+    <button class="primary" id="automationBtn">Запустить автоматизацию</button>
+  </div>
+  <div class="grid scan-grid">
+    <label class="wide">Название содержит<input id="scan_name" placeholder="Автоматически подставляется название предмета"></label>
+    <label>Макс. цена<input id="scan_price" type="number" value="10" step="any"></label>
+    <label>Валюта<select id="scan_currency"><option>chaos</option><option>exalted</option><option>divine</option></select></label>
+    <span class="scan-hotkey">F6 — остановка · F10 — аварийная · цель 60 предметов → F5</span>
+  </div>
+  <div id="automationStatus" class="muted">Готово к автоматизации. Сначала выполните поиск.</div>
+</section>
+
+<section class="columns">
+  <section class="glass table-panel lots-panel">
+    <div class="table-title">НАЙДЕННЫЕ ЛОТЫ <span id="lotsCount">0</span></div>
+    <div class="table-scroll"><table><thead><tr><th>Предмет</th><th>ilvl</th><th>Цена</th><th>Продавец</th></tr></thead><tbody id="lotsBody"></tbody></table></div>
+  </section>
+  <section class="glass table-panel sellers-panel">
+    <div class="table-title">ПРОДАВЦЫ <span id="sellerSpinner" class="seller-spinner" aria-label="Загрузка"></span><span id="sellersCount">0</span></div>
+    <div class="table-scroll"><table><thead><tr><th>Имя</th><th>Количество</th><th>Мин. цена</th><th></th></tr></thead><tbody id="sellersBody"></tbody></table></div>
+  </section>
+  <section class="glass table-panel presets-panel">
+    <div class="table-title">ПРЕСЕТЫ</div>
+    <div class="preset-create"><input id="presetName" placeholder="Название пресета"><button id="savePreset">Сохранить</button></div>
+    <div id="presetsList" class="preset-list"></div>
+    <div class="preset-actions"><button class="secondary" id="applyPreset">Выбрать</button><button class="danger" id="deletePreset">Удалить</button></div>
+    <div class="hint">Выбор пресета также заполняет название предмета для сканирования.</div>
+  </section>
+</section>
+</main>
+<div id="toast" role="status"></div>
+<script src="app.js"></script>
+</body></html>

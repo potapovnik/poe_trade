@@ -23,19 +23,17 @@ class LayoutMixin:
         s = ttk.Style(self)
         try: s.theme_use("clam")
         except tk.TclError: pass
-        # Dark glass-inspired palette. Tk/ttk widgets remain opaque; the JPEG
-        # wallpaper is visible around the panels and through layout gaps.
-        bg = "#171c24"
-        panel = "#202833"
-        field = "#293441"
-        fg = "#e7edf5"
-        muted = "#aeb9c7"
-        accent = "#d5a45e"
-        self.configure(bg="#11151b")
+        bg = "#f5f5fc"
+        panel = "#22262b"
+        field = "#30353b"
+        fg = "#dedede"
+        muted = "#aeb4bb"
+        accent = "#c58a3a"
+        self.configure(bg=bg)
         s.configure(".", font=("Segoe UI", 9))
         s.configure("TFrame", background=bg)
         s.configure("TLabel", background=bg, foreground=fg)
-        s.configure("TLabelframe", background=panel, bordercolor="#536171", relief="solid")
+        s.configure("TLabelframe", background=panel, bordercolor="#454b52", relief="solid")
         s.configure("TLabelframe.Label", background=panel, foreground="#e0b36b",
                     font=("Segoe UI", 9, "bold"))
         s.configure("TEntry", fieldbackground=field, foreground=fg,
@@ -54,7 +52,7 @@ class LayoutMixin:
               selectbackground=[("!disabled", field)],
               selectforeground=[("!disabled", "#ffffff")])
         # Flat, compact buttons with distinct normal / focus / hover / pressed states.
-        s.configure("TButton", background="#303b49", foreground=fg,
+        s.configure("TButton", background="#353b42", foreground=fg,
                     bordercolor="#59616a", padding=(11, 6), relief="flat",
                     focusthickness=2, focuscolor=accent)
         s.map("TButton",
@@ -63,7 +61,7 @@ class LayoutMixin:
               foreground=[("disabled", "#777777"), ("!disabled", fg)],
               bordercolor=[("focus", accent), ("active", "#7b858f")],
               relief=[("pressed", "sunken"), ("!pressed", "flat")])
-        s.configure("Action.TButton", background="#303b49", foreground="#ffffff",
+        s.configure("Action.TButton", background="#353b42", foreground="#ffffff",
                     padding=(13, 7), bordercolor="#59616a", relief="flat",
                     focusthickness=2, focuscolor=accent)
         s.map("Action.TButton",
@@ -72,15 +70,15 @@ class LayoutMixin:
               foreground=[("disabled", "#777777"), ("!disabled", "#ffffff")],
               bordercolor=[("focus", accent), ("active", "#7b858f")])
         s.configure("TCheckbutton", background=bg, foreground=fg)
-        s.configure("Treeview", rowheight=27, background="#1b232d",
-                    fieldbackground="#1b232d", foreground=fg,
-                    bordercolor="#536171")
+        s.configure("Treeview", rowheight=27, background="#202429",
+                    fieldbackground="#202429", foreground=fg,
+                    bordercolor="#454b52")
         s.map("Treeview", background=[("selected", "#76552d")],
               foreground=[("selected", "#ffffff")])
-        s.configure("Treeview.Heading", background="#2a3542", foreground="#e3b36b",
+        s.configure("Treeview.Heading", background="#30363d", foreground="#e3b36b",
                     font=("Segoe UI", 9, "bold"), relief="flat")
         s.map("Treeview.Heading", background=[("active", "#414951")])
-        s.configure("TScrollbar", background="#303b49", troughcolor="#171d25",
+        s.configure("TScrollbar", background="#343a41", troughcolor="#1b1e22",
                     bordercolor="#1b1e22", arrowcolor=fg)
 
     def _build(self):
@@ -266,8 +264,8 @@ class LayoutMixin:
         wrap=ttk.Frame(parent)
         wrap.pack(fill="both",expand=True)
         self.preset_list=tk.Listbox(
-            wrap,background="#1b232d",foreground="#dedede",
-            selectbackground="#795b35",selectforeground="#ffffff",
+            wrap,background="#202429",foreground="#dedede",
+            selectbackground="#76552d",selectforeground="#ffffff",
             highlightthickness=1,highlightbackground="#454b52",
             relief="flat",font=("Segoe UI",9),activestyle="none"
         )

@@ -10,6 +10,7 @@ import logging
 import hashlib
 from pathlib import Path
 from logging.handlers import RotatingFileHandler
+from concurrent.futures import ThreadPoolExecutor, as_completed
 from .config import BASE, REALM, TIMEOUT, BATCH_SIZE, ACCEPT_LANGUAGE
 
 LOG_DIR = Path(__file__).resolve().parent.parent
@@ -195,6 +196,40 @@ class TradeAPI:
         sid, ids, total = self.search(league, payload)
         return sid, ids, total
 
+    def collect_search_ids(self, league, search_id, first_ids, total, requested):
+        """Collect additional Search API pages when the server exposes them via start=N."""
+        ids = list(first_ids or [])
+        seen = set(ids)
+        self.last_search_page_warning = ""
+        endpoint = f"{BASE}/api/trade2/search/{REALM}/{quote(league, safe='')}/{quote(search_id, safe='')}"
+        while len(ids) < min(int(requested), int(total or requested)):
+            offset = len(ids)
+            try:
+                response = self.s.get(endpoint, params={"start": offset}, timeout=TIMEOUT)
+                _safe_log_response("SEARCH_PAGE", response)
+                if response.status_code == 429:
+                    retry_after = response.headers.get("Retry-After", "10")
+                    wait_seconds = int(retry_after) if str(retry_after).isdigit() else 10
+                    LOGGER.warning("SEARCH_PAGE rate_limited start=%s retry_after=%s", offset, wait_seconds)
+                    time.sleep(max(1, wait_seconds))
+                    response = self.s.get(endpoint, params={"start": offset}, timeout=TIMEOUT)
+                data = self._check(response, "Search API page")
+                page = data.get("result") or []
+                new_ids = [value for value in page if value not in seen]
+                LOGGER.info("SEARCH_PAGE start=%s received=%s new=%s total=%s", offset, len(page), len(new_ids), total)
+                if not new_ids:
+                    self.last_search_page_warning = (
+                        f"API не вернул следующую страницу после {len(ids)} ID; доступно {total} результатов."
+                    )
+                    break
+                ids.extend(new_ids)
+                seen.update(new_ids)
+            except Exception as exc:
+                self.last_search_page_warning = f"Не удалось загрузить следующую страницу Search API: {exc}"
+                LOGGER.warning("SEARCH_PAGE stopped start=%s reason=%s", offset, str(exc)[:400])
+                break
+        return ids[:requested]
+
     def fetch(self, search_id, ids, limit=None):
         out = []
         self.last_fetch_warning = ""
@@ -215,10 +250,16 @@ class TradeAPI:
                     len(batch)
                 )
 
+                fetch_started = time.perf_counter()
                 r = self.s.get(
                     url,
                     params={"query": fetch_query, "realm": REALM},
                     timeout=TIMEOUT
+                )
+                fetch_elapsed = time.perf_counter() - fetch_started
+                LOGGER.info(
+                    "FETCH timing batch=%s/%s status=%s elapsed=%.3fs",
+                    batch_index + 1, len(batches), r.status_code, fetch_elapsed
                 )
                 _safe_log_response("FETCH", r)
                 if r.status_code == 429:
@@ -247,10 +288,70 @@ class TradeAPI:
                 data = self._check(r, "Fetch API")
                 out.extend(data.get("result") or [])
                 break
-            # Keep below the short account/IP rate windows even when no 429 was returned.
-            if batch_index < len(batches) - 1:
-                time.sleep(0.35)
+            # No fixed delay after successful responses: the next batch starts
+            # immediately. HTTP 429 handling above still honors Retry-After.
         return out
+
+    def fetch_parallel(self, search_id, ids, limit=None, max_workers=3, progress_callback=None):
+        """Fetch result batches concurrently while publishing completed batches in original order."""
+        selected_ids = list(ids if limit is None else ids[:limit])
+        batches = [selected_ids[i:i + BATCH_SIZE] for i in range(0, len(selected_ids), BATCH_SIZE)]
+        if not batches:
+            return []
+
+        def fetch_one(batch_index, batch):
+            # Each worker owns its Session; requests.Session is not shared across threads.
+            session = requests.Session()
+            session.headers.update(self.s.headers)
+            for cookie in self.s.cookies:
+                session.cookies.set(cookie.name, cookie.value, domain=cookie.domain, path=cookie.path)
+            url = f"{BASE}/api/trade2/fetch/{','.join(batch)}"
+            attempts = 0
+            while True:
+                started = time.perf_counter()
+                response = session.get(url, params={"query": search_id, "realm": REALM}, timeout=TIMEOUT)
+                elapsed = time.perf_counter() - started
+                LOGGER.info("FETCH parallel batch=%s/%s ids=%s status=%s elapsed=%.3fs",
+                            batch_index + 1, len(batches), len(batch), response.status_code, elapsed)
+                _safe_log_response("FETCH", response)
+                if response.status_code == 429:
+                    attempts += 1
+                    message = ""
+                    try:
+                        payload = response.json()
+                        err = payload.get("error", {})
+                        message = err.get("message", "") if isinstance(err, dict) else str(err)
+                    except ValueError:
+                        message = response.text[:300]
+                    retry_after = response.headers.get("Retry-After")
+                    wait_match = re.search(r"wait\s+(\d+)\s+seconds?", message, re.I)
+                    wait_seconds = int(retry_after) if retry_after and retry_after.isdigit() else (
+                        int(wait_match.group(1)) if wait_match else 10)
+                    if attempts > 12:
+                        raise TradeAPIError("Fetch API продолжает ограничивать запросы. Подождите и повторите поиск.")
+                    LOGGER.warning("FETCH parallel batch=%s rate_limited retry_after=%s attempt=%s",
+                                   batch_index + 1, wait_seconds, attempts)
+                    time.sleep(max(1, wait_seconds))
+                    continue
+                data = self._check(response, "Fetch API")
+                return data.get("result") or []
+
+        completed = {}
+        next_publish = 0
+        output = []
+        with ThreadPoolExecutor(max_workers=max(1, min(int(max_workers), len(batches)))) as pool:
+            futures = {pool.submit(fetch_one, i, batch): i for i, batch in enumerate(batches)}
+            for future in as_completed(futures):
+                index = futures[future]
+                completed[index] = future.result()
+                while next_publish in completed:
+                    batch_rows = completed.pop(next_publish)
+                    output.extend(batch_rows)
+                    if progress_callback:
+                        progress_callback(batch_rows, next_publish + 1, len(batches), len(output))
+                    next_publish += 1
+        return output
+
     def travel_to_hideout(self, hideout_token):
         """Send the official hideout-travel action and log safe diagnostics."""
         token = (hideout_token or "").strip()

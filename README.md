@@ -1,50 +1,78 @@
-# PoE2 Trade Client — v12.3
+# PoE2 Trade Search — Web UI v2
 
-## Запуск
+Desktop application with HTML/CSS/JavaScript interface and Python bridge to the Path of Exile 2 Trade API.
 
-1. Установите зависимости из `requirements.txt`.
-2. Запустите `python main.py`.
+## Run
 
-## Структура проекта
+1. Install Python 3.10+.
+2. Run `pip install -r requirements.txt`.
+3. Optionally place a JPEG/PNG background image at `assets/background.jpg`.
+4. Run `python main.py`.
 
-Графический интерфейс разделён на логические mixin-модули. Основной класс `TradeApp` в `poe2_trade/gui.py` собирает их вместе; это сохраняет прежний интерфейс и точки входа.
+## Included features
 
-- `poe2_trade/gui.py` — итоговый класс приложения и подключение блоков.
-- `poe2_trade/core.py` — создание окна и инициализация приложения.
-- `poe2_trade/layout.py` — оформление, общий макет, блок сканирования, блок пресетов и вспомогательные поля.
-- `poe2_trade/search.py` — поиск, обработка результатов, таблицы лотов/продавцов и Travel to Hideout.
-- `poe2_trade/scanner.py` — сканирование сетки, копирование свойств, клики, F10 и остановка.
-- `poe2_trade/presets.py` — сохранение, применение и удаление пресетов.
-- `poe2_trade/item_history.py` — история названий, автодополнение и POESESSID.
-- `poe2_trade/dictionaries.py` — загрузка справочников и работа с модификаторами.
-- `poe2_trade/common.py` — общие вспомогательные функции.
-- `poe2_trade/api.py` — запросы к Trade API.
-- `poe2_trade/data_api.py` — загрузка справочников.
-- `poe2_trade/query_builder.py` — формирование поискового запроса.
-- `poe2_trade/dictionary.py` — словари и локализация.
-- `poe2_trade/config.py` — параметры API.
+- Trade2 search with item name/base type, category, rarity, seller status, purchase mode, sort, item level, quality, gem level and price filters.
+- Official dictionaries for leagues, item bases, categories and modifiers.
+- AND / OR / NOT modifier groups with min/max values.
+- Item-name suggestions from official item dictionaries and local recent-name history.
+- Seller aggregation, minimum prices, token availability and Travel to Hideout.
+- Preset saving, selection/application and deletion. POESESSID is deliberately excluded from preset files.
+- POESESSID paste via the Python clipboard bridge and optional save/restore through Windows Credential Manager.
+- Optional post-travel automation, disabled by default; F10 emergency stop.
+- Stash scan grid coordinates remain internal defaults (origin 1731,821; step 71x71); they are no longer exposed in the UI.
+- Search results render item-name grammatical markup as a readable name instead of displaying raw directives.
+- No fixed 0.35-second delay between successful Fetch batches; 429/Retry-After handling remains in place.
 
-## Изменение скорости Fetch
+## Data locations
 
-Обычная пауза между успешными Fetch-пакетами уменьшена с `0.75` до `0.35` секунды. Пауза при HTTP 429 / `Retry-After` не уменьшалась: это защитная серверная задержка, её нельзя приравнивать к обычному интервалу.
+Presets: `%USERPROFILE%\\.poe2_trade_client\\presets.json`
+POESESSID: Windows Credential Manager (`poe2_trade_client` / `POESESSID`)
+Item-name history: WebView local storage.
+Network diagnostics: `network_debug.txt` in the project directory. The log avoids printing cookie/token values.
 
-## Прозрачность и фон
+## Notes
 
-Текущий интерфейс построен на стандартных Tkinter/ttk-виджетах. Они не поддерживают независимую альфа-прозрачность каждого фрейма, таблицы, поля и кнопки. Параметр прозрачности всего окна (`-alpha`) сделал бы полупрозрачными также текст и элементы управления и смешивал бы окно с рабочим столом Windows, а не с картинкой внутри приложения.
+- The Search API result ID list is still limited by the official API response; the client fetches all IDs returned by Search API but does not invent pagination beyond what the API provides.
+- Keep the game in focus before using the post-travel scanner. F10 stops automation without closing the app or disabling subsequent searches.
 
-Поэтому глобальную прозрачность намеренно не включал: она ухудшила бы читаемость и не решила бы задачу фонового изображения. Для настоящего фона с полупрозрачными панелями потребуется отдельный UI-слой: например, отрисовка фоновой картинки через Pillow на Canvas и полупрозрачные панели, заранее скомпонованные с фоном, либо переход на UI-библиотеку с поддержкой таких поверхностей. Архитектура интерфейса теперь разделена, поэтому эту задачу можно делать отдельно, не смешивая с API и сканером.
+
+### v2.3
+- Убрана кнопка ручного чтения буфера для POESESSID; поле оставлено обычным текстовым полем с поддержкой Ctrl+V.
+- Исправлена инициализация JavaScript: ранее обработчики `applyPreset` и `deletePreset` привязывались к отсутствующим элементам, из-за чего выполнение скрипта прерывалось до загрузки списка пресетов.
+- Добавлены видимые кнопки «Выбрать» и «Удалить», список пресетов загружается при старте.
+- Отображение локализованных названий сокращено до первой грамматической формы с общим окончанием.
+
+## Поиск и загрузка результатов (v2.4)
+- Размер Fetch-пакета оставлен равным 10 ID — увеличение до 20 ранее приводило к HTTP 400.
+- Подробные Fetch-запросы выполняются параллельно, максимум 3 одновременно. При HTTP 429 учитывается Retry-After и запрос повторяется.
+- Результаты появляются в интерфейсе по мере завершения пакетов; порядок завершения пакетов не меняет исходный порядок отображения.
+- Поле «Количество лотов» задаёт желаемое число ID (минимум 10, округление вверх до десятков). После первой страницы приложение пробует получить следующие страницы Search API через `start=N`, пока не достигнет указанного количества или сервер не перестанет возвращать новые ID.
+- Если API не отдаёт следующие страницы, приложение явно сообщает, сколько ID реально удалось получить. `total` — общее число совпадений, но само по себе не означает, что все ID были переданы клиенту.
 
 
-## Dark Glass / JPEG-фон
+## Seller automation (v2.5)
 
-1. Установите зависимости: `pip install -r requirements.txt`.
-2. Положите JPEG-файл в `assets/background.jpg`.
-3. Запустите `python main.py`.
+- Replaced the "Автоматически" checkbox with a dedicated "Запустить автоматизацию" button.
+- Automation processes sellers in the current sorted order and calls the existing official `/api/trade2/whisper` action directly; it does not click the seller table's Travel button.
+- Sellers without `hideout_token` are skipped. A seller whose Travel request fails is also skipped and the loop continues.
+- After each successful Travel request, the game is activated and the program waits up to 30 seconds for the saved `assets/trade_marker.png` image.
+- Marker detection uses OpenCV template matching in a small configured screen region. It checks once per second and confirms a first match again after 0.3 seconds.
+- After the marker is confirmed, the 12x12 stash grid is inspected. Each cell is hovered, copied with Ctrl+C, and checked for item name and buyout price. A matching item is immediately Ctrl+clicked.
+- The counter is cumulative across sellers. At 60 successful Ctrl-click calls, the program stops scanning and presses F5 once.
+- F6 requests a normal stop at the next safe checkpoint. F10 is the emergency stop and releases held modifier keys.
+- The marker and grid coordinates are internal settings in `poe2_trade/config.py`. The defaults are based on the supplied 2048x1152 screenshot at Windows 150% scaling. Recalibrate `LOAD_MARKER_REGION` and `STASH_GRID_*` if the game resolution or UI layout differs.
+- The game must already be running and its "Торговля" stash/tab header must be visible after the transition. This build activates an existing game window; it does not guess the location of a standalone game executable or open the stash UI by an undocumented hotkey.
+- Install the new dependency with `pip install -r requirements.txt` (`opencv-python-headless` is used for the marker matcher).
 
-Изображение автоматически подгоняется под окно и затемняется для читаемости.
-Чтобы заменить фон, замените `assets/background.jpg` и перезапустите программу.
+## Диагностика автоматизации (v2.5.1)
 
-Важно: текущие стандартные Tkinter/ttk-контролы не имеют независимой альфа-прозрачности.
-Поэтому в этой версии добавлен JPEG-фон и обновлена тёмная glass-inspired палитра,
-но поля, кнопки и таблицы остаются непрозрачными. Настоящие полупрозрачные панели
-потребуют отдельного слоя отрисовки/замены части виджетов.
+После запуска автоматизации подробный журнал создаётся в `automation.log` рядом с `main.py`.
+В нём записываются переходы к продавцам, результат поиска маркера, координаты сетки,
+содержимое буфера обмена при проверке каждой ячейки, проверки цены и выполненные CTRL-клики.
+
+Если маркер «Торговля» не найден за 30 секунд, полный скриншот текущего экрана сохраняется
+в `automation_debug/marker_timeout_*.png`. Это позволяет понять, не совпала ли область поиска
+с реальным расположением окна игры.
+
+Окно приложения больше не использует режим `fullscreen=True` WebView. Вместо него Windows
+создаёт безрамочное окно с размерами физического экрана, включая область панели задач.

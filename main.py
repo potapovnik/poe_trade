@@ -96,6 +96,7 @@ def _fit_borderless_to_screen():
 
 def main():
     bridge = None
+    hot_reloader = None
     try:
         bridge = __import__("poe2_trade.app", fromlist=["DesktopBridge"]).DesktopBridge()
         if sys.platform == "win32":
@@ -120,7 +121,16 @@ def main():
         bridge.set_window(window)
 
         def after_loaded():
+            nonlocal hot_reloader
             _fit_borderless_to_screen()
+            try:
+                from poe2_trade.hot_reload import WebHotReloader
+                hot_reloader = WebHotReloader(window, ROOT / "web")
+                hot_reloader.start()
+            except Exception:
+                with (ROOT / "startup_error.log").open("a", encoding="utf-8") as stream:
+                    stream.write("\n===== HOT RELOAD START ERROR =====\n")
+                    stream.write(traceback.format_exc())
 
         webview.start(func=after_loaded, debug=False, private_mode=False)
     except BaseException:

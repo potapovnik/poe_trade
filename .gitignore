@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+build/
+dist/
+*.spec
+network_debug.txt
+startup_error.log
+automation.log
+automation_debug/
+license_private.pem
+issuer_private.pem
+*_private.pem

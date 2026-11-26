@@ -1,0 +1,11 @@
+LICENSE ISSUER KEY SETUP (OWNER ONLY)
+
+The private signing key is not included in the source or EXE. Store the separately supplied issuer_private.pem in:
+
+%USERPROFILE%\poe_trade_license_issuer_private\issuer_private.pem
+
+Then, on the owner's computer, issue a device-bound key from a fingerprint the client shows:
+
+py tools\issue_license.py DEVICE_FINGERPRINT --days 365
+
+Use --days 0 for a non-expiring offline license. Protect the issuer private key: anyone with it can issue valid licenses.

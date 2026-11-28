@@ -2156,3 +2156,2431 @@ TypeError: main.<locals>.<lambda>() takes from 0 to 1 positional arguments but 2
 [2026-11-27 00:02:27] webview.start returned; app closing
 [2026-11-27 00:02:27] === APP EXIT ===
 [2026-11-27 00:02:27] === APP EXIT ===
+[2026-11-27 11:50:37] === APP START ===
+[2026-11-27 11:50:37] === APP START ===
+[2026-11-27 11:50:37] Python: 3.15.2 (tags/v3.15.2:5e58eaa, Oct 25 2026, 17:27:03) [MSC v.1951 64 bit (AMD64)]
+[2026-11-27 11:50:37] Python: 3.15.2 (tags/v3.15.2:5e58eaa, Oct 25 2026, 17:27:03) [MSC v.1951 64 bit (AMD64)]
+[2026-11-27 11:50:37] Platform: Windows-11-10.0.26300-SP0
+[2026-11-27 11:50:37] Platform: Windows-11-10.0.26300-SP0
+[2026-11-27 11:50:37] Executable: C:\Users\nikita\PycharmProjects\poe_trade\.venv\Scripts\python.exe
+[2026-11-27 11:50:37] Executable: C:\Users\nikita\PycharmProjects\poe_trade\.venv\Scripts\python.exe
+[2026-11-27 11:50:37] Frozen: False
+[2026-11-27 11:50:37] Frozen: False
+[2026-11-27 11:50:37] Root: C:\Users\nikita\PycharmProjects\poe_trade
+[2026-11-27 11:50:37] Root: C:\Users\nikita\PycharmProjects\poe_trade
+[2026-11-27 11:50:37] MEIPASS: None
+[2026-11-27 11:50:37] MEIPASS: None
+[2026-11-27 11:50:37] Web folder exists: True
+[2026-11-27 11:50:37] Web folder exists: True
+[2026-11-27 11:50:37] HTML exists: True
+[2026-11-27 11:50:37] HTML exists: True
+[2026-11-27 11:50:37] UI asset index.html: C:\Users\nikita\PycharmProjects\poe_trade\web\index.html sha256=161e66c0ecfc
+[2026-11-27 11:50:37] UI asset index.html: C:\Users\nikita\PycharmProjects\poe_trade\web\index.html sha256=161e66c0ecfc
+[2026-11-27 11:50:37] UI asset app.js: C:\Users\nikita\PycharmProjects\poe_trade\web\app.js sha256=7f0e79939040
+[2026-11-27 11:50:37] UI asset app.js: C:\Users\nikita\PycharmProjects\poe_trade\web\app.js sha256=7f0e79939040
+[2026-11-27 11:50:37] UI asset style.css: C:\Users\nikita\PycharmProjects\poe_trade\web\style.css sha256=4aa466dc6161
+[2026-11-27 11:50:37] UI asset style.css: C:\Users\nikita\PycharmProjects\poe_trade\web\style.css sha256=4aa466dc6161
+[2026-11-27 11:50:37] WebView debug enabled: 0
+[2026-11-27 11:50:37] WebView debug enabled: 0
+[2026-11-27 11:50:37] pywebview version: unknown
+[2026-11-27 11:50:37] pywebview version: unknown
+[2026-11-27 11:50:37] Importing DesktopBridge...
+[2026-11-27 11:50:37] Importing DesktopBridge...
+[2026-11-27 11:50:37] DesktopBridge initialized
+[2026-11-27 11:50:37] DesktopBridge initialized
+[2026-11-27 11:50:37] Creating window: 1456x880, fullscreen=False
+[2026-11-27 11:50:37] Creating window: 1456x880, fullscreen=False
+[2026-11-27 11:50:37] Window object created; native window reference kept private from JS API
+[2026-11-27 11:50:37] Window object created; native window reference kept private from JS API
+[2026-11-27 11:50:37] Calling webview.start
+[2026-11-27 11:50:37] Calling webview.start
+[2026-11-27 11:50:39] webview.start callback entered (after_loaded)
+[2026-11-27 11:50:39] webview.start callback entered (after_loaded)
+[2026-11-27 11:50:39] Hot reload started (development mode)
+[2026-11-27 11:50:39] Hot reload started (development mode)
+[2026-11-27 11:50:40] FRONTEND: UI startup: pywebviewready event received
+[2026-11-27 11:50:40] FRONTEND: UI startup: refreshLicense begin
+[2026-11-27 11:50:40] FRONTEND: get_license_info: begin
+[2026-11-27 11:50:40] FRONTEND: get_license_info: finished in 0.088s
+[2026-11-27 11:50:40] FRONTEND: UI startup: refreshLicense done
+[2026-11-27 11:50:40] FRONTEND: UI startup: get_saved_session begin
+[2026-11-27 11:50:40] FRONTEND: UI startup: get_saved_session done
+[2026-11-27 11:50:40] FRONTEND: UI startup: session populated (value hidden)
+[2026-11-27 11:50:40] FRONTEND: UI startup: loadDictionaries begin
+[2026-11-27 11:50:40] FRONTEND: get_dictionaries: begin
+[2026-11-27 11:50:48] FRONTEND: get_dictionaries: network/data load finished in 8.507s
+[2026-11-27 11:50:48] FRONTEND: get_dictionaries: TradeData.load_all completed
+[2026-11-27 11:50:48] FRONTEND: get_dictionaries: frontend dictionaries prepared
+[2026-11-27 11:50:49] FRONTEND: UI startup: loadDictionaries done
+[2026-11-27 11:50:49] FRONTEND: UI startup: loadPresets begin
+[2026-11-27 11:50:49] FRONTEND: UI startup: loadPresets done
+[2026-11-27 11:50:49] FRONTEND: UI startup: startup sequence completed
+[2026-11-27 11:57:09] webview.start returned; app closing
+[2026-11-27 11:57:09] webview.start returned; app closing
+[2026-11-27 11:57:09] === APP EXIT ===
+[2026-11-27 11:57:09] === APP EXIT ===
+[2026-11-27 11:57:16] === APP START ===
+[2026-11-27 11:57:16] === APP START ===
+[2026-11-27 11:57:16] Python: 3.15.2 (tags/v3.15.2:5e58eaa, Oct 25 2026, 17:27:03) [MSC v.1951 64 bit (AMD64)]
+[2026-11-27 11:57:16] Python: 3.15.2 (tags/v3.15.2:5e58eaa, Oct 25 2026, 17:27:03) [MSC v.1951 64 bit (AMD64)]
+[2026-11-27 11:57:16] Platform: Windows-11-10.0.26300-SP0
+[2026-11-27 11:57:16] Platform: Windows-11-10.0.26300-SP0
+[2026-11-27 11:57:16] Executable: C:\Users\nikita\PycharmProjects\poe_trade\.venv\Scripts\python.exe
+[2026-11-27 11:57:16] Executable: C:\Users\nikita\PycharmProjects\poe_trade\.venv\Scripts\python.exe
+[2026-11-27 11:57:16] Frozen: False
+[2026-11-27 11:57:16] Frozen: False
+[2026-11-27 11:57:16] Root: C:\Users\nikita\PycharmProjects\poe_trade
+[2026-11-27 11:57:16] Root: C:\Users\nikita\PycharmProjects\poe_trade
+[2026-11-27 11:57:16] MEIPASS: None
+[2026-11-27 11:57:16] MEIPASS: None
+[2026-11-27 11:57:16] Web folder exists: True
+[2026-11-27 11:57:16] Web folder exists: True
+[2026-11-27 11:57:16] HTML exists: True
+[2026-11-27 11:57:16] HTML exists: True
+[2026-11-27 11:57:16] UI asset index.html: C:\Users\nikita\PycharmProjects\poe_trade\web\index.html sha256=161e66c0ecfc
+[2026-11-27 11:57:16] UI asset index.html: C:\Users\nikita\PycharmProjects\poe_trade\web\index.html sha256=161e66c0ecfc
+[2026-11-27 11:57:16] UI asset app.js: C:\Users\nikita\PycharmProjects\poe_trade\web\app.js sha256=7f0e79939040
+[2026-11-27 11:57:16] UI asset app.js: C:\Users\nikita\PycharmProjects\poe_trade\web\app.js sha256=7f0e79939040
+[2026-11-27 11:57:16] UI asset style.css: C:\Users\nikita\PycharmProjects\poe_trade\web\style.css sha256=45c8ade06d01
+[2026-11-27 11:57:16] UI asset style.css: C:\Users\nikita\PycharmProjects\poe_trade\web\style.css sha256=45c8ade06d01
+[2026-11-27 11:57:16] WebView debug enabled: 0
+[2026-11-27 11:57:16] WebView debug enabled: 0
+[2026-11-27 11:57:16] pywebview version: unknown
+[2026-11-27 11:57:16] pywebview version: unknown
+[2026-11-27 11:57:16] Importing DesktopBridge...
+[2026-11-27 11:57:16] Importing DesktopBridge...
+[2026-11-27 11:57:16] DesktopBridge initialized
+[2026-11-27 11:57:16] DesktopBridge initialized
+[2026-11-27 11:57:16] Creating window: 1456x880, fullscreen=False
+[2026-11-27 11:57:16] Creating window: 1456x880, fullscreen=False
+[2026-11-27 11:57:16] Window object created; native window reference kept private from JS API
+[2026-11-27 11:57:16] Window object created; native window reference kept private from JS API
+[2026-11-27 11:57:16] Calling webview.start
+[2026-11-27 11:57:16] Calling webview.start
+[2026-11-27 11:57:17] webview.start callback entered (after_loaded)
+[2026-11-27 11:57:17] webview.start callback entered (after_loaded)
+[2026-11-27 11:57:17] Hot reload started (development mode)
+[2026-11-27 11:57:17] Hot reload started (development mode)
+[2026-11-27 11:57:17] FRONTEND: UI startup: pywebviewready event received
+[2026-11-27 11:57:17] FRONTEND: UI startup: refreshLicense begin
+[2026-11-27 11:57:17] FRONTEND: get_license_info: begin
+[2026-11-27 11:57:17] FRONTEND: get_license_info: finished in 0.012s
+[2026-11-27 11:57:17] FRONTEND: UI startup: refreshLicense done
+[2026-11-27 11:57:17] FRONTEND: UI startup: get_saved_session begin
+[2026-11-27 11:57:17] FRONTEND: UI startup: get_saved_session done
+[2026-11-27 11:57:17] FRONTEND: UI startup: session populated (value hidden)
+[2026-11-27 11:57:17] FRONTEND: UI startup: loadDictionaries begin
+[2026-11-27 11:57:17] FRONTEND: get_dictionaries: begin
+[2026-11-27 11:57:24] webview.start returned; app closing
+[2026-11-27 11:57:24] webview.start returned; app closing
+[2026-11-27 11:57:24] === APP EXIT ===
+[2026-11-27 11:57:24] === APP EXIT ===
+[2026-11-27 11:57:49] === APP START ===
+[2026-11-27 11:57:49] === APP START ===
+[2026-11-27 11:57:49] Python: 3.15.2 (tags/v3.15.2:5e58eaa, Oct 25 2026, 17:27:03) [MSC v.1951 64 bit (AMD64)]
+[2026-11-27 11:57:49] Python: 3.15.2 (tags/v3.15.2:5e58eaa, Oct 25 2026, 17:27:03) [MSC v.1951 64 bit (AMD64)]
+[2026-11-27 11:57:49] Platform: Windows-11-10.0.26300-SP0
+[2026-11-27 11:57:49] Platform: Windows-11-10.0.26300-SP0
+[2026-11-27 11:57:49] Executable: C:\Users\nikita\PycharmProjects\poe_trade\.venv\Scripts\python.exe
+[2026-11-27 11:57:49] Executable: C:\Users\nikita\PycharmProjects\poe_trade\.venv\Scripts\python.exe
+[2026-11-27 11:57:49] Frozen: False
+[2026-11-27 11:57:49] Frozen: False
+[2026-11-27 11:57:49] Root: C:\Users\nikita\PycharmProjects\poe_trade
+[2026-11-27 11:57:49] Root: C:\Users\nikita\PycharmProjects\poe_trade
+[2026-11-27 11:57:49] MEIPASS: None
+[2026-11-27 11:57:49] MEIPASS: None
+[2026-11-27 11:57:49] Web folder exists: True
+[2026-11-27 11:57:49] Web folder exists: True
+[2026-11-27 11:57:49] HTML exists: True
+[2026-11-27 11:57:49] HTML exists: True
+[2026-11-27 11:57:49] UI asset index.html: C:\Users\nikita\PycharmProjects\poe_trade\web\index.html sha256=161e66c0ecfc
+[2026-11-27 11:57:49] UI asset index.html: C:\Users\nikita\PycharmProjects\poe_trade\web\index.html sha256=161e66c0ecfc
+[2026-11-27 11:57:49] UI asset app.js: C:\Users\nikita\PycharmProjects\poe_trade\web\app.js sha256=7f0e79939040
+[2026-11-27 11:57:49] UI asset app.js: C:\Users\nikita\PycharmProjects\poe_trade\web\app.js sha256=7f0e79939040
+[2026-11-27 11:57:49] UI asset style.css: C:\Users\nikita\PycharmProjects\poe_trade\web\style.css sha256=45c8ade06d01
+[2026-11-27 11:57:49] UI asset style.css: C:\Users\nikita\PycharmProjects\poe_trade\web\style.css sha256=45c8ade06d01
+[2026-11-27 11:57:49] WebView debug enabled: 0
+[2026-11-27 11:57:49] WebView debug enabled: 0
+[2026-11-27 11:57:49] pywebview version: unknown
+[2026-11-27 11:57:49] pywebview version: unknown
+[2026-11-27 11:57:49] Importing DesktopBridge...
+[2026-11-27 11:57:49] Importing DesktopBridge...
+[2026-11-27 11:57:49] DesktopBridge initialized
+[2026-11-27 11:57:49] DesktopBridge initialized
+[2026-11-27 11:57:49] Creating window: 1456x880, fullscreen=False
+[2026-11-27 11:57:49] Creating window: 1456x880, fullscreen=False
+[2026-11-27 11:57:49] Window object created; native window reference kept private from JS API
+[2026-11-27 11:57:49] Window object created; native window reference kept private from JS API
+[2026-11-27 11:57:49] Calling webview.start
+[2026-11-27 11:57:49] Calling webview.start
+[2026-11-27 11:57:50] webview.start callback entered (after_loaded)
+[2026-11-27 11:57:50] webview.start callback entered (after_loaded)
+[2026-11-27 11:57:50] Hot reload started (development mode)
+[2026-11-27 11:57:50] Hot reload started (development mode)
+[2026-11-27 11:57:50] FRONTEND: UI startup: pywebviewready event received
+[2026-11-27 11:57:50] FRONTEND: UI startup: refreshLicense begin
+[2026-11-27 11:57:50] FRONTEND: get_license_info: begin
+[2026-11-27 11:57:50] FRONTEND: get_license_info: finished in 0.011s
+[2026-11-27 11:57:50] FRONTEND: UI startup: refreshLicense done
+[2026-11-27 11:57:50] FRONTEND: UI startup: get_saved_session begin
+[2026-11-27 11:57:50] FRONTEND: UI startup: get_saved_session done
+[2026-11-27 11:57:50] FRONTEND: UI startup: session populated (value hidden)
+[2026-11-27 11:57:50] FRONTEND: UI startup: loadDictionaries begin
+[2026-11-27 11:57:50] FRONTEND: get_dictionaries: begin
+[2026-11-27 11:57:52] FRONTEND: get_dictionaries: network/data load finished in 1.444s
+[2026-11-27 11:57:52] FRONTEND: get_dictionaries: TradeData.load_all completed
+[2026-11-27 11:57:52] FRONTEND: get_dictionaries: frontend dictionaries prepared
+[2026-11-27 11:57:52] FRONTEND: UI startup: loadDictionaries done
+[2026-11-27 11:57:52] FRONTEND: UI startup: loadPresets begin
+[2026-11-27 11:57:52] FRONTEND: UI startup: loadPresets done
+[2026-11-27 11:57:52] FRONTEND: UI startup: startup sequence completed
+[2026-11-27 11:57:56] webview.start returned; app closing
+[2026-11-27 11:57:56] webview.start returned; app closing
+[2026-11-27 11:57:56] === APP EXIT ===
+[2026-11-27 11:57:56] === APP EXIT ===
+[2026-11-27 11:59:44] === APP START ===
+[2026-11-27 11:59:44] === APP START ===
+[2026-11-27 11:59:44] Python: 3.15.2 (tags/v3.15.2:5e58eaa, Oct 25 2026, 17:27:03) [MSC v.1951 64 bit (AMD64)]
+[2026-11-27 11:59:44] Python: 3.15.2 (tags/v3.15.2:5e58eaa, Oct 25 2026, 17:27:03) [MSC v.1951 64 bit (AMD64)]
+[2026-11-27 11:59:44] Platform: Windows-11-10.0.26300-SP0
+[2026-11-27 11:59:44] Platform: Windows-11-10.0.26300-SP0
+[2026-11-27 11:59:44] Executable: C:\Users\nikita\PycharmProjects\poe_trade\.venv\Scripts\python.exe
+[2026-11-27 11:59:44] Executable: C:\Users\nikita\PycharmProjects\poe_trade\.venv\Scripts\python.exe
+[2026-11-27 11:59:44] Frozen: False
+[2026-11-27 11:59:44] Frozen: False
+[2026-11-27 11:59:44] Root: C:\Users\nikita\PycharmProjects\poe_trade
+[2026-11-27 11:59:44] Root: C:\Users\nikita\PycharmProjects\poe_trade
+[2026-11-27 11:59:44] MEIPASS: None
+[2026-11-27 11:59:44] MEIPASS: None
+[2026-11-27 11:59:44] Web folder exists: True
+[2026-11-27 11:59:44] Web folder exists: True
+[2026-11-27 11:59:44] HTML exists: True
+[2026-11-27 11:59:44] HTML exists: True
+[2026-11-27 11:59:44] UI asset index.html: C:\Users\nikita\PycharmProjects\poe_trade\web\index.html sha256=469032a73a65
+[2026-11-27 11:59:44] UI asset index.html: C:\Users\nikita\PycharmProjects\poe_trade\web\index.html sha256=469032a73a65
+[2026-11-27 11:59:44] UI asset app.js: C:\Users\nikita\PycharmProjects\poe_trade\web\app.js sha256=7f0e79939040
+[2026-11-27 11:59:44] UI asset app.js: C:\Users\nikita\PycharmProjects\poe_trade\web\app.js sha256=7f0e79939040
+[2026-11-27 11:59:44] UI asset style.css: C:\Users\nikita\PycharmProjects\poe_trade\web\style.css sha256=220a48e922d4
+[2026-11-27 11:59:44] UI asset style.css: C:\Users\nikita\PycharmProjects\poe_trade\web\style.css sha256=220a48e922d4
+[2026-11-27 11:59:44] WebView debug enabled: 0
+[2026-11-27 11:59:44] WebView debug enabled: 0
+[2026-11-27 11:59:44] pywebview version: unknown
+[2026-11-27 11:59:44] pywebview version: unknown
+[2026-11-27 11:59:44] Importing DesktopBridge...
+[2026-11-27 11:59:44] Importing DesktopBridge...
+[2026-11-27 11:59:44] DesktopBridge initialized
+[2026-11-27 11:59:44] DesktopBridge initialized
+[2026-11-27 11:59:44] Creating window: 1456x880, fullscreen=False
+[2026-11-27 11:59:44] Creating window: 1456x880, fullscreen=False
+[2026-11-27 11:59:44] Window object created; native window reference kept private from JS API
+[2026-11-27 11:59:44] Window object created; native window reference kept private from JS API
+[2026-11-27 11:59:44] Calling webview.start
+[2026-11-27 11:59:44] Calling webview.start
+[2026-11-27 11:59:45] webview.start callback entered (after_loaded)
+[2026-11-27 11:59:45] webview.start callback entered (after_loaded)
+[2026-11-27 11:59:45] Hot reload started (development mode)
+[2026-11-27 11:59:45] Hot reload started (development mode)
+[2026-11-27 11:59:45] FRONTEND: UI startup: pywebviewready event received
+[2026-11-27 11:59:45] FRONTEND: UI startup: refreshLicense begin
+[2026-11-27 11:59:45] FRONTEND: get_license_info: begin
+[2026-11-27 11:59:45] FRONTEND: get_license_info: finished in 0.012s
+[2026-11-27 11:59:45] FRONTEND: UI startup: refreshLicense done
+[2026-11-27 11:59:45] FRONTEND: UI startup: get_saved_session begin
+[2026-11-27 11:59:45] FRONTEND: UI startup: get_saved_session done
+[2026-11-27 11:59:45] FRONTEND: UI startup: session populated (value hidden)
+[2026-11-27 11:59:45] FRONTEND: UI startup: loadDictionaries begin
+[2026-11-27 11:59:45] FRONTEND: get_dictionaries: begin
+[2026-11-27 11:59:47] FRONTEND: get_dictionaries: network/data load finished in 1.287s
+[2026-11-27 11:59:47] FRONTEND: get_dictionaries: TradeData.load_all completed
+[2026-11-27 11:59:47] FRONTEND: get_dictionaries: frontend dictionaries prepared
+[2026-11-27 11:59:47] FRONTEND: UI startup: loadDictionaries done
+[2026-11-27 11:59:47] FRONTEND: UI startup: loadPresets begin
+[2026-11-27 11:59:47] FRONTEND: UI startup: loadPresets done
+[2026-11-27 11:59:47] FRONTEND: UI startup: startup sequence completed
+[2026-11-27 11:59:49] webview.start returned; app closing
+[2026-11-27 11:59:49] webview.start returned; app closing
+[2026-11-27 11:59:49] === APP EXIT ===
+[2026-11-27 11:59:49] === APP EXIT ===
+[2026-11-27 11:59:55] === APP START ===
+[2026-11-27 11:59:55] === APP START ===
+[2026-11-27 11:59:55] Python: 3.15.2 (tags/v3.15.2:5e58eaa, Oct 25 2026, 17:27:03) [MSC v.1951 64 bit (AMD64)]
+[2026-11-27 11:59:55] Python: 3.15.2 (tags/v3.15.2:5e58eaa, Oct 25 2026, 17:27:03) [MSC v.1951 64 bit (AMD64)]
+[2026-11-27 11:59:55] Platform: Windows-11-10.0.26300-SP0
+[2026-11-27 11:59:55] Platform: Windows-11-10.0.26300-SP0
+[2026-11-27 11:59:55] Executable: C:\Users\nikita\PycharmProjects\poe_trade\.venv\Scripts\python.exe
+[2026-11-27 11:59:55] Executable: C:\Users\nikita\PycharmProjects\poe_trade\.venv\Scripts\python.exe
+[2026-11-27 11:59:55] Frozen: False
+[2026-11-27 11:59:55] Frozen: False
+[2026-11-27 11:59:55] Root: C:\Users\nikita\PycharmProjects\poe_trade
+[2026-11-27 11:59:55] Root: C:\Users\nikita\PycharmProjects\poe_trade
+[2026-11-27 11:59:55] MEIPASS: None
+[2026-11-27 11:59:55] MEIPASS: None
+[2026-11-27 11:59:55] Web folder exists: True
+[2026-11-27 11:59:55] Web folder exists: True
+[2026-11-27 11:59:55] HTML exists: True
+[2026-11-27 11:59:55] HTML exists: True
+[2026-11-27 11:59:55] UI asset index.html: C:\Users\nikita\PycharmProjects\poe_trade\web\index.html sha256=469032a73a65
+[2026-11-27 11:59:55] UI asset index.html: C:\Users\nikita\PycharmProjects\poe_trade\web\index.html sha256=469032a73a65
+[2026-11-27 11:59:55] UI asset app.js: C:\Users\nikita\PycharmProjects\poe_trade\web\app.js sha256=7f0e79939040
+[2026-11-27 11:59:55] UI asset app.js: C:\Users\nikita\PycharmProjects\poe_trade\web\app.js sha256=7f0e79939040
+[2026-11-27 11:59:55] UI asset style.css: C:\Users\nikita\PycharmProjects\poe_trade\web\style.css sha256=220a48e922d4
+[2026-11-27 11:59:55] UI asset style.css: C:\Users\nikita\PycharmProjects\poe_trade\web\style.css sha256=220a48e922d4
+[2026-11-27 11:59:55] WebView debug enabled: 0
+[2026-11-27 11:59:55] WebView debug enabled: 0
+[2026-11-27 11:59:55] pywebview version: unknown
+[2026-11-27 11:59:55] pywebview version: unknown
+[2026-11-27 11:59:55] Importing DesktopBridge...
+[2026-11-27 11:59:55] Importing DesktopBridge...
+[2026-11-27 11:59:55] DesktopBridge initialized
+[2026-11-27 11:59:55] DesktopBridge initialized
+[2026-11-27 11:59:55] Creating window: 1456x880, fullscreen=False
+[2026-11-27 11:59:55] Creating window: 1456x880, fullscreen=False
+[2026-11-27 11:59:55] Window object created; native window reference kept private from JS API
+[2026-11-27 11:59:55] Window object created; native window reference kept private from JS API
+[2026-11-27 11:59:55] Calling webview.start
+[2026-11-27 11:59:55] Calling webview.start
+[2026-11-27 11:59:56] webview.start callback entered (after_loaded)
+[2026-11-27 11:59:56] webview.start callback entered (after_loaded)
+[2026-11-27 11:59:56] Hot reload started (development mode)
+[2026-11-27 11:59:56] Hot reload started (development mode)
+[2026-11-27 11:59:56] FRONTEND: UI startup: pywebviewready event received
+[2026-11-27 11:59:56] FRONTEND: UI startup: refreshLicense begin
+[2026-11-27 11:59:56] FRONTEND: get_license_info: begin
+[2026-11-27 11:59:56] FRONTEND: get_license_info: finished in 0.009s
+[2026-11-27 11:59:56] FRONTEND: UI startup: refreshLicense done
+[2026-11-27 11:59:56] FRONTEND: UI startup: get_saved_session begin
+[2026-11-27 11:59:56] FRONTEND: UI startup: get_saved_session done
+[2026-11-27 11:59:56] FRONTEND: UI startup: session populated (value hidden)
+[2026-11-27 11:59:56] FRONTEND: UI startup: loadDictionaries begin
+[2026-11-27 11:59:56] FRONTEND: get_dictionaries: begin
+[2026-11-27 11:59:57] FRONTEND: get_dictionaries: network/data load finished in 1.180s
+[2026-11-27 11:59:57] FRONTEND: get_dictionaries: TradeData.load_all completed
+[2026-11-27 11:59:57] FRONTEND: get_dictionaries: frontend dictionaries prepared
+[2026-11-27 11:59:58] FRONTEND: UI startup: loadDictionaries done
+[2026-11-27 11:59:58] FRONTEND: UI startup: loadPresets begin
+[2026-11-27 11:59:58] FRONTEND: UI startup: loadPresets done
+[2026-11-27 11:59:58] FRONTEND: UI startup: startup sequence completed
+[2026-11-27 12:00:11] webview.start returned; app closing
+[2026-11-27 12:00:11] webview.start returned; app closing
+[2026-11-27 12:00:11] === APP EXIT ===
+[2026-11-27 12:00:11] === APP EXIT ===
+[2026-11-27 12:02:48] === APP START ===
+[2026-11-27 12:02:48] === APP START ===
+[2026-11-27 12:02:48] Python: 3.15.2 (tags/v3.15.2:5e58eaa, Oct 25 2026, 17:27:03) [MSC v.1951 64 bit (AMD64)]
+[2026-11-27 12:02:48] Python: 3.15.2 (tags/v3.15.2:5e58eaa, Oct 25 2026, 17:27:03) [MSC v.1951 64 bit (AMD64)]
+[2026-11-27 12:02:48] Platform: Windows-11-10.0.26300-SP0
+[2026-11-27 12:02:48] Platform: Windows-11-10.0.26300-SP0
+[2026-11-27 12:02:48] Executable: C:\Users\nikita\PycharmProjects\poe_trade\.venv\Scripts\python.exe
+[2026-11-27 12:02:48] Executable: C:\Users\nikita\PycharmProjects\poe_trade\.venv\Scripts\python.exe
+[2026-11-27 12:02:48] Frozen: False
+[2026-11-27 12:02:48] Frozen: False
+[2026-11-27 12:02:48] Root: C:\Users\nikita\PycharmProjects\poe_trade
+[2026-11-27 12:02:48] Root: C:\Users\nikita\PycharmProjects\poe_trade
+[2026-11-27 12:02:48] MEIPASS: None
+[2026-11-27 12:02:48] MEIPASS: None
+[2026-11-27 12:02:48] Web folder exists: True
+[2026-11-27 12:02:48] Web folder exists: True
+[2026-11-27 12:02:48] HTML exists: True
+[2026-11-27 12:02:48] HTML exists: True
+[2026-11-27 12:02:48] UI asset index.html: C:\Users\nikita\PycharmProjects\poe_trade\web\index.html sha256=627abf21262c
+[2026-11-27 12:02:48] UI asset index.html: C:\Users\nikita\PycharmProjects\poe_trade\web\index.html sha256=627abf21262c
+[2026-11-27 12:02:48] UI asset app.js: C:\Users\nikita\PycharmProjects\poe_trade\web\app.js sha256=7f0e79939040
+[2026-11-27 12:02:48] UI asset app.js: C:\Users\nikita\PycharmProjects\poe_trade\web\app.js sha256=7f0e79939040
+[2026-11-27 12:02:48] UI asset style.css: C:\Users\nikita\PycharmProjects\poe_trade\web\style.css sha256=9a877ea278b5
+[2026-11-27 12:02:48] UI asset style.css: C:\Users\nikita\PycharmProjects\poe_trade\web\style.css sha256=9a877ea278b5
+[2026-11-27 12:02:48] WebView debug enabled: 0
+[2026-11-27 12:02:48] WebView debug enabled: 0
+[2026-11-27 12:02:48] pywebview version: unknown
+[2026-11-27 12:02:48] pywebview version: unknown
+[2026-11-27 12:02:48] Importing DesktopBridge...
+[2026-11-27 12:02:48] Importing DesktopBridge...
+[2026-11-27 12:02:48] DesktopBridge initialized
+[2026-11-27 12:02:48] DesktopBridge initialized
+[2026-11-27 12:02:48] Creating window: 1456x880, fullscreen=False
+[2026-11-27 12:02:48] Creating window: 1456x880, fullscreen=False
+[2026-11-27 12:02:48] Window object created; native window reference kept private from JS API
+[2026-11-27 12:02:48] Window object created; native window reference kept private from JS API
+[2026-11-27 12:02:48] Calling webview.start
+[2026-11-27 12:02:48] Calling webview.start
+[2026-11-27 12:02:49] webview.start callback entered (after_loaded)
+[2026-11-27 12:02:49] webview.start callback entered (after_loaded)
+[2026-11-27 12:02:49] Hot reload started (development mode)
+[2026-11-27 12:02:49] Hot reload started (development mode)
+[2026-11-27 12:02:49] FRONTEND: UI startup: pywebviewready event received
+[2026-11-27 12:02:49] FRONTEND: UI startup: refreshLicense begin
+[2026-11-27 12:02:49] FRONTEND: get_license_info: begin
+[2026-11-27 12:02:49] FRONTEND: get_license_info: finished in 0.012s
+[2026-11-27 12:02:49] FRONTEND: UI startup: refreshLicense done
+[2026-11-27 12:02:49] FRONTEND: UI startup: get_saved_session begin
+[2026-11-27 12:02:49] FRONTEND: UI startup: get_saved_session done
+[2026-11-27 12:02:49] FRONTEND: UI startup: session populated (value hidden)
+[2026-11-27 12:02:49] FRONTEND: UI startup: loadDictionaries begin
+[2026-11-27 12:02:49] FRONTEND: get_dictionaries: begin
+[2026-11-27 12:02:51] FRONTEND: get_dictionaries: network/data load finished in 1.368s
+[2026-11-27 12:02:51] FRONTEND: get_dictionaries: TradeData.load_all completed
+[2026-11-27 12:02:51] FRONTEND: get_dictionaries: frontend dictionaries prepared
+[2026-11-27 12:02:51] FRONTEND: UI startup: loadDictionaries done
+[2026-11-27 12:02:51] FRONTEND: UI startup: loadPresets begin
+[2026-11-27 12:02:51] FRONTEND: UI startup: loadPresets done
+[2026-11-27 12:02:51] FRONTEND: UI startup: startup sequence completed
+[2026-11-27 12:02:58] webview.start returned; app closing
+[2026-11-27 12:02:58] webview.start returned; app closing
+[2026-11-27 12:02:58] === APP EXIT ===
+[2026-11-27 12:02:58] === APP EXIT ===
+[2026-11-27 12:05:20] === APP START ===
+[2026-11-27 12:05:20] === APP START ===
+[2026-11-27 12:05:20] Python: 3.15.2 (tags/v3.15.2:5e58eaa, Oct 25 2026, 17:27:03) [MSC v.1951 64 bit (AMD64)]
+[2026-11-27 12:05:20] Python: 3.15.2 (tags/v3.15.2:5e58eaa, Oct 25 2026, 17:27:03) [MSC v.1951 64 bit (AMD64)]
+[2026-11-27 12:05:21] Platform: Windows-11-10.0.26300-SP0
+[2026-11-27 12:05:21] Platform: Windows-11-10.0.26300-SP0
+[2026-11-27 12:05:21] Executable: C:\Users\nikita\PycharmProjects\poe_trade\.venv\Scripts\python.exe
+[2026-11-27 12:05:21] Executable: C:\Users\nikita\PycharmProjects\poe_trade\.venv\Scripts\python.exe
+[2026-11-27 12:05:21] Frozen: False
+[2026-11-27 12:05:21] Frozen: False
+[2026-11-27 12:05:21] Root: C:\Users\nikita\PycharmProjects\poe_trade
+[2026-11-27 12:05:21] Root: C:\Users\nikita\PycharmProjects\poe_trade
+[2026-11-27 12:05:21] MEIPASS: None
+[2026-11-27 12:05:21] MEIPASS: None
+[2026-11-27 12:05:21] Web folder exists: True
+[2026-11-27 12:05:21] Web folder exists: True
+[2026-11-27 12:05:21] HTML exists: True
+[2026-11-27 12:05:21] HTML exists: True
+[2026-11-27 12:05:21] UI asset index.html: C:\Users\nikita\PycharmProjects\poe_trade\web\index.html sha256=19e2377f7daf
+[2026-11-27 12:05:21] UI asset index.html: C:\Users\nikita\PycharmProjects\poe_trade\web\index.html sha256=19e2377f7daf
+[2026-11-27 12:05:21] UI asset app.js: C:\Users\nikita\PycharmProjects\poe_trade\web\app.js sha256=7f0e79939040
+[2026-11-27 12:05:21] UI asset app.js: C:\Users\nikita\PycharmProjects\poe_trade\web\app.js sha256=7f0e79939040
+[2026-11-27 12:05:21] UI asset style.css: C:\Users\nikita\PycharmProjects\poe_trade\web\style.css sha256=b0ae8696c573
+[2026-11-27 12:05:21] UI asset style.css: C:\Users\nikita\PycharmProjects\poe_trade\web\style.css sha256=b0ae8696c573
+[2026-11-27 12:05:21] Background image ready for WebView: C:\Users\nikita\PycharmProjects\poe_trade\web\assets\background.jpg
+[2026-11-27 12:05:21] Background image ready for WebView: C:\Users\nikita\PycharmProjects\poe_trade\web\assets\background.jpg
+[2026-11-27 12:05:21] WebView debug enabled: 0
+[2026-11-27 12:05:21] WebView debug enabled: 0
+[2026-11-27 12:05:21] pywebview version: unknown
+[2026-11-27 12:05:21] pywebview version: unknown
+[2026-11-27 12:05:21] Importing DesktopBridge...
+[2026-11-27 12:05:21] Importing DesktopBridge...
+[2026-11-27 12:05:21] DesktopBridge initialized
+[2026-11-27 12:05:21] DesktopBridge initialized
+[2026-11-27 12:05:21] Creating window: 1456x880, fullscreen=False
+[2026-11-27 12:05:21] Creating window: 1456x880, fullscreen=False
+[2026-11-27 12:05:21] Window object created; native window reference kept private from JS API
+[2026-11-27 12:05:21] Window object created; native window reference kept private from JS API
+[2026-11-27 12:05:21] Calling webview.start
+[2026-11-27 12:05:21] Calling webview.start
+[2026-11-27 12:05:21] webview.start callback entered (after_loaded)
+[2026-11-27 12:05:21] webview.start callback entered (after_loaded)
+[2026-11-27 12:05:21] Hot reload started (development mode)
+[2026-11-27 12:05:21] Hot reload started (development mode)
+[2026-11-27 12:05:22] FRONTEND: UI startup: pywebviewready event received
+[2026-11-27 12:05:22] FRONTEND: UI startup: refreshLicense begin
+[2026-11-27 12:05:22] FRONTEND: get_license_info: begin
+[2026-11-27 12:05:22] FRONTEND: get_license_info: finished in 0.010s
+[2026-11-27 12:05:22] FRONTEND: UI startup: refreshLicense done
+[2026-11-27 12:05:22] FRONTEND: UI startup: get_saved_session begin
+[2026-11-27 12:05:22] FRONTEND: UI startup: get_saved_session done
+[2026-11-27 12:05:22] FRONTEND: UI startup: session populated (value hidden)
+[2026-11-27 12:05:22] FRONTEND: UI startup: loadDictionaries begin
+[2026-11-27 12:05:22] FRONTEND: get_dictionaries: begin
+[2026-11-27 12:05:24] FRONTEND: get_dictionaries: network/data load finished in 1.710s
+[2026-11-27 12:05:24] FRONTEND: get_dictionaries: TradeData.load_all completed
+[2026-11-27 12:05:24] FRONTEND: get_dictionaries: frontend dictionaries prepared
+[2026-11-27 12:05:24] FRONTEND: UI startup: loadDictionaries done
+[2026-11-27 12:05:24] FRONTEND: UI startup: loadPresets begin
+[2026-11-27 12:05:24] FRONTEND: UI startup: loadPresets done
+[2026-11-27 12:05:24] FRONTEND: UI startup: startup sequence completed
+[2026-11-27 12:05:36] webview.start returned; app closing
+[2026-11-27 12:05:36] webview.start returned; app closing
+[2026-11-27 12:05:36] === APP EXIT ===
+[2026-11-27 12:05:36] === APP EXIT ===
+[2026-11-27 12:07:23] === APP START ===
+[2026-11-27 12:07:23] === APP START ===
+[2026-11-27 12:07:23] Python: 3.15.2 (tags/v3.15.2:5e58eaa, Oct 25 2026, 17:27:03) [MSC v.1951 64 bit (AMD64)]
+[2026-11-27 12:07:23] Python: 3.15.2 (tags/v3.15.2:5e58eaa, Oct 25 2026, 17:27:03) [MSC v.1951 64 bit (AMD64)]
+[2026-11-27 12:07:23] Platform: Windows-11-10.0.26300-SP0
+[2026-11-27 12:07:23] Platform: Windows-11-10.0.26300-SP0
+[2026-11-27 12:07:23] Executable: C:\Users\nikita\PycharmProjects\poe_trade\.venv\Scripts\python.exe
+[2026-11-27 12:07:23] Executable: C:\Users\nikita\PycharmProjects\poe_trade\.venv\Scripts\python.exe
+[2026-11-27 12:07:23] Frozen: False
+[2026-11-27 12:07:23] Frozen: False
+[2026-11-27 12:07:23] Root: C:\Users\nikita\PycharmProjects\poe_trade
+[2026-11-27 12:07:23] Root: C:\Users\nikita\PycharmProjects\poe_trade
+[2026-11-27 12:07:23] MEIPASS: None
+[2026-11-27 12:07:23] MEIPASS: None
+[2026-11-27 12:07:23] Web folder exists: True
+[2026-11-27 12:07:23] Web folder exists: True
+[2026-11-27 12:07:23] HTML exists: True
+[2026-11-27 12:07:23] HTML exists: True
+[2026-11-27 12:07:23] UI asset index.html: C:\Users\nikita\PycharmProjects\poe_trade\web\index.html sha256=07014c66c093
+[2026-11-27 12:07:23] UI asset index.html: C:\Users\nikita\PycharmProjects\poe_trade\web\index.html sha256=07014c66c093
+[2026-11-27 12:07:23] UI asset app.js: C:\Users\nikita\PycharmProjects\poe_trade\web\app.js sha256=7f0e79939040
+[2026-11-27 12:07:23] UI asset app.js: C:\Users\nikita\PycharmProjects\poe_trade\web\app.js sha256=7f0e79939040
+[2026-11-27 12:07:23] UI asset style.css: C:\Users\nikita\PycharmProjects\poe_trade\web\style.css sha256=0b1596ab9a88
+[2026-11-27 12:07:23] UI asset style.css: C:\Users\nikita\PycharmProjects\poe_trade\web\style.css sha256=0b1596ab9a88
+[2026-11-27 12:07:23] Background image ready for WebView: C:\Users\nikita\PycharmProjects\poe_trade\web\assets\background.jpg
+[2026-11-27 12:07:23] Background image ready for WebView: C:\Users\nikita\PycharmProjects\poe_trade\web\assets\background.jpg
+[2026-11-27 12:07:23] WebView debug enabled: 0
+[2026-11-27 12:07:23] WebView debug enabled: 0
+[2026-11-27 12:07:24] pywebview version: unknown
+[2026-11-27 12:07:24] pywebview version: unknown
+[2026-11-27 12:07:24] Importing DesktopBridge...
+[2026-11-27 12:07:24] Importing DesktopBridge...
+[2026-11-27 12:07:24] DesktopBridge initialized
+[2026-11-27 12:07:24] DesktopBridge initialized
+[2026-11-27 12:07:24] Creating window: 1456x880, fullscreen=False
+[2026-11-27 12:07:24] Creating window: 1456x880, fullscreen=False
+[2026-11-27 12:07:24] Window object created; native window reference kept private from JS API
+[2026-11-27 12:07:24] Window object created; native window reference kept private from JS API
+[2026-11-27 12:07:24] Calling webview.start
+[2026-11-27 12:07:24] Calling webview.start
+[2026-11-27 12:07:26] webview.start callback entered (after_loaded)
+[2026-11-27 12:07:26] webview.start callback entered (after_loaded)
+[2026-11-27 12:07:26] Hot reload started (development mode)
+[2026-11-27 12:07:26] Hot reload started (development mode)
+[2026-11-27 12:07:28] FRONTEND: UI startup: pywebviewready event received
+[2026-11-27 12:07:28] FRONTEND: UI startup: refreshLicense begin
+[2026-11-27 12:07:28] FRONTEND: get_license_info: begin
+[2026-11-27 12:07:29] FRONTEND: get_license_info: finished in 0.095s
+[2026-11-27 12:07:29] FRONTEND: UI startup: refreshLicense done
+[2026-11-27 12:07:29] FRONTEND: UI startup: get_saved_session begin
+[2026-11-27 12:07:29] FRONTEND: UI startup: get_saved_session done
+[2026-11-27 12:07:29] FRONTEND: UI startup: session populated (value hidden)
+[2026-11-27 12:07:29] FRONTEND: UI startup: loadDictionaries begin
+[2026-11-27 12:07:29] FRONTEND: get_dictionaries: begin
+[2026-11-27 12:07:30] FRONTEND: get_dictionaries: network/data load finished in 1.371s
+[2026-11-27 12:07:30] FRONTEND: get_dictionaries: TradeData.load_all completed
+[2026-11-27 12:07:30] FRONTEND: get_dictionaries: frontend dictionaries prepared
+[2026-11-27 12:07:31] FRONTEND: UI startup: loadDictionaries done
+[2026-11-27 12:07:31] FRONTEND: UI startup: loadPresets begin
+[2026-11-27 12:07:31] FRONTEND: UI startup: loadPresets done
+[2026-11-27 12:07:31] FRONTEND: UI startup: startup sequence completed
+[2026-11-27 12:08:39] webview.start returned; app closing
+[2026-11-27 12:08:39] webview.start returned; app closing
+[2026-11-27 12:08:39] === APP EXIT ===
+[2026-11-27 12:08:39] === APP EXIT ===
+[2026-11-27 12:09:13] === APP START ===
+[2026-11-27 12:09:13] === APP START ===
+[2026-11-27 12:09:13] Python: 3.15.2 (tags/v3.15.2:5e58eaa, Oct 25 2026, 17:27:03) [MSC v.1951 64 bit (AMD64)]
+[2026-11-27 12:09:13] Python: 3.15.2 (tags/v3.15.2:5e58eaa, Oct 25 2026, 17:27:03) [MSC v.1951 64 bit (AMD64)]
+[2026-11-27 12:09:13] Platform: Windows-11-10.0.26300-SP0
+[2026-11-27 12:09:13] Platform: Windows-11-10.0.26300-SP0
+[2026-11-27 12:09:13] Executable: C:\Users\nikita\PycharmProjects\poe_trade\.venv\Scripts\python.exe
+[2026-11-27 12:09:13] Executable: C:\Users\nikita\PycharmProjects\poe_trade\.venv\Scripts\python.exe
+[2026-11-27 12:09:13] Frozen: False
+[2026-11-27 12:09:13] Frozen: False
+[2026-11-27 12:09:13] Root: C:\Users\nikita\PycharmProjects\poe_trade
+[2026-11-27 12:09:13] Root: C:\Users\nikita\PycharmProjects\poe_trade
+[2026-11-27 12:09:13] MEIPASS: None
+[2026-11-27 12:09:13] MEIPASS: None
+[2026-11-27 12:09:13] Web folder exists: True
+[2026-11-27 12:09:13] Web folder exists: True
+[2026-11-27 12:09:13] HTML exists: True
+[2026-11-27 12:09:13] HTML exists: True
+[2026-11-27 12:09:13] UI asset index.html: C:\Users\nikita\PycharmProjects\poe_trade\web\index.html sha256=da43ac00f14d
+[2026-11-27 12:09:13] UI asset index.html: C:\Users\nikita\PycharmProjects\poe_trade\web\index.html sha256=da43ac00f14d
+[2026-11-27 12:09:13] UI asset app.js: C:\Users\nikita\PycharmProjects\poe_trade\web\app.js sha256=7f0e79939040
+[2026-11-27 12:09:13] UI asset app.js: C:\Users\nikita\PycharmProjects\poe_trade\web\app.js sha256=7f0e79939040
+[2026-11-27 12:09:13] UI asset style.css: C:\Users\nikita\PycharmProjects\poe_trade\web\style.css sha256=2aa270358c1c
+[2026-11-27 12:09:13] UI asset style.css: C:\Users\nikita\PycharmProjects\poe_trade\web\style.css sha256=2aa270358c1c
+[2026-11-27 12:09:13] Background image ready for WebView: C:\Users\nikita\PycharmProjects\poe_trade\web\assets\background.jpg
+[2026-11-27 12:09:13] Background image ready for WebView: C:\Users\nikita\PycharmProjects\poe_trade\web\assets\background.jpg
+[2026-11-27 12:09:13] WebView debug enabled: 0
+[2026-11-27 12:09:13] WebView debug enabled: 0
+[2026-11-27 12:09:13] pywebview version: unknown
+[2026-11-27 12:09:13] pywebview version: unknown
+[2026-11-27 12:09:13] Importing DesktopBridge...
+[2026-11-27 12:09:13] Importing DesktopBridge...
+[2026-11-27 12:09:13] DesktopBridge initialized
+[2026-11-27 12:09:13] DesktopBridge initialized
+[2026-11-27 12:09:13] Creating window: 1456x880, fullscreen=False
+[2026-11-27 12:09:13] Creating window: 1456x880, fullscreen=False
+[2026-11-27 12:09:13] Window object created; native window reference kept private from JS API
+[2026-11-27 12:09:13] Window object created; native window reference kept private from JS API
+[2026-11-27 12:09:13] Calling webview.start
+[2026-11-27 12:09:13] Calling webview.start
+[2026-11-27 12:09:14] webview.start callback entered (after_loaded)
+[2026-11-27 12:09:14] webview.start callback entered (after_loaded)
+[2026-11-27 12:09:15] Hot reload started (development mode)
+[2026-11-27 12:09:15] Hot reload started (development mode)
+[2026-11-27 12:09:17] FRONTEND: UI startup: pywebviewready event received
+[2026-11-27 12:09:17] FRONTEND: UI startup: refreshLicense begin
+[2026-11-27 12:09:17] FRONTEND: get_license_info: begin
+[2026-11-27 12:09:17] FRONTEND: get_license_info: finished in 0.125s
+[2026-11-27 12:09:17] FRONTEND: UI startup: refreshLicense done
+[2026-11-27 12:09:17] FRONTEND: UI startup: get_saved_session begin
+[2026-11-27 12:09:17] FRONTEND: UI startup: get_saved_session done
+[2026-11-27 12:09:17] FRONTEND: UI startup: loadDictionaries begin
+[2026-11-27 12:09:17] FRONTEND: UI startup: session populated (value hidden)
+[2026-11-27 12:09:17] FRONTEND: get_dictionaries: begin
+[2026-11-27 12:09:18] FRONTEND: get_dictionaries: network/data load finished in 1.424s
+[2026-11-27 12:09:18] FRONTEND: get_dictionaries: TradeData.load_all completed
+[2026-11-27 12:09:19] FRONTEND: get_dictionaries: frontend dictionaries prepared
+[2026-11-27 12:09:19] FRONTEND: UI startup: loadDictionaries done
+[2026-11-27 12:09:19] FRONTEND: UI startup: loadPresets begin
+[2026-11-27 12:09:19] FRONTEND: UI startup: loadPresets done
+[2026-11-27 12:09:19] FRONTEND: UI startup: startup sequence completed
+[2026-11-27 12:09:25] webview.start returned; app closing
+[2026-11-27 12:09:25] webview.start returned; app closing
+[2026-11-27 12:09:25] === APP EXIT ===
+[2026-11-27 12:09:25] === APP EXIT ===
+[2026-11-27 12:20:21] === APP START ===
+[2026-11-27 12:20:21] === APP START ===
+[2026-11-27 12:20:21] Python: 3.15.2 (tags/v3.15.2:5e58eaa, Oct 25 2026, 17:27:03) [MSC v.1951 64 bit (AMD64)]
+[2026-11-27 12:20:21] Python: 3.15.2 (tags/v3.15.2:5e58eaa, Oct 25 2026, 17:27:03) [MSC v.1951 64 bit (AMD64)]
+[2026-11-27 12:20:22] Platform: Windows-11-10.0.26300-SP0
+[2026-11-27 12:20:22] Platform: Windows-11-10.0.26300-SP0
+[2026-11-27 12:20:22] Executable: C:\Users\nikita\PycharmProjects\poe_trade\.venv\Scripts\python.exe
+[2026-11-27 12:20:22] Executable: C:\Users\nikita\PycharmProjects\poe_trade\.venv\Scripts\python.exe
+[2026-11-27 12:20:22] Frozen: False
+[2026-11-27 12:20:22] Frozen: False
+[2026-11-27 12:20:22] Root: C:\Users\nikita\PycharmProjects\poe_trade
+[2026-11-27 12:20:22] Root: C:\Users\nikita\PycharmProjects\poe_trade
+[2026-11-27 12:20:22] MEIPASS: None
+[2026-11-27 12:20:22] MEIPASS: None
+[2026-11-27 12:20:22] Web folder exists: True
+[2026-11-27 12:20:22] Web folder exists: True
+[2026-11-27 12:20:22] HTML exists: True
+[2026-11-27 12:20:22] HTML exists: True
+[2026-11-27 12:20:22] UI asset index.html: C:\Users\nikita\PycharmProjects\poe_trade\web\index.html sha256=6832767ee4f5
+[2026-11-27 12:20:22] UI asset index.html: C:\Users\nikita\PycharmProjects\poe_trade\web\index.html sha256=6832767ee4f5
+[2026-11-27 12:20:22] UI asset app.js: C:\Users\nikita\PycharmProjects\poe_trade\web\app.js sha256=7f0e79939040
+[2026-11-27 12:20:22] UI asset app.js: C:\Users\nikita\PycharmProjects\poe_trade\web\app.js sha256=7f0e79939040
+[2026-11-27 12:20:22] UI asset style.css: C:\Users\nikita\PycharmProjects\poe_trade\web\style.css sha256=f7650c6dac46
+[2026-11-27 12:20:22] UI asset style.css: C:\Users\nikita\PycharmProjects\poe_trade\web\style.css sha256=f7650c6dac46
+[2026-11-27 12:20:22] Background image ready for WebView: C:\Users\nikita\PycharmProjects\poe_trade\web\assets\background.jpg
+[2026-11-27 12:20:22] Background image ready for WebView: C:\Users\nikita\PycharmProjects\poe_trade\web\assets\background.jpg
+[2026-11-27 12:20:22] WebView debug enabled: 0
+[2026-11-27 12:20:22] WebView debug enabled: 0
+[2026-11-27 12:20:22] pywebview version: unknown
+[2026-11-27 12:20:22] pywebview version: unknown
+[2026-11-27 12:20:22] Importing DesktopBridge...
+[2026-11-27 12:20:22] Importing DesktopBridge...
+[2026-11-27 12:20:22] DesktopBridge initialized
+[2026-11-27 12:20:22] DesktopBridge initialized
+[2026-11-27 12:20:22] Creating window: 1456x880, fullscreen=False
+[2026-11-27 12:20:22] Creating window: 1456x880, fullscreen=False
+[2026-11-27 12:20:22] Window object created; native window reference kept private from JS API
+[2026-11-27 12:20:22] Window object created; native window reference kept private from JS API
+[2026-11-27 12:20:22] Calling webview.start
+[2026-11-27 12:20:22] Calling webview.start
+[2026-11-27 12:20:23] webview.start callback entered (after_loaded)
+[2026-11-27 12:20:23] webview.start callback entered (after_loaded)
+[2026-11-27 12:20:23] Hot reload started (development mode)
+[2026-11-27 12:20:23] Hot reload started (development mode)
+[2026-11-27 12:20:25] FRONTEND: UI startup: pywebviewready event received
+[2026-11-27 12:20:25] FRONTEND: UI startup: refreshLicense begin
+[2026-11-27 12:20:25] FRONTEND: get_license_info: begin
+[2026-11-27 12:20:25] FRONTEND: get_license_info: finished in 0.105s
+[2026-11-27 12:20:25] FRONTEND: UI startup: refreshLicense done
+[2026-11-27 12:20:25] FRONTEND: UI startup: get_saved_session begin
+[2026-11-27 12:20:25] FRONTEND: UI startup: get_saved_session done
+[2026-11-27 12:20:25] FRONTEND: UI startup: session populated (value hidden)
+[2026-11-27 12:20:25] FRONTEND: UI startup: loadDictionaries begin
+[2026-11-27 12:20:25] FRONTEND: get_dictionaries: begin
+[2026-11-27 12:20:26] FRONTEND: get_dictionaries: network/data load finished in 1.515s
+[2026-11-27 12:20:26] FRONTEND: get_dictionaries: TradeData.load_all completed
+[2026-11-27 12:20:26] FRONTEND: get_dictionaries: frontend dictionaries prepared
+[2026-11-27 12:20:27] FRONTEND: UI startup: loadDictionaries done
+[2026-11-27 12:20:27] FRONTEND: UI startup: loadPresets begin
+[2026-11-27 12:20:27] FRONTEND: UI startup: loadPresets done
+[2026-11-27 12:20:27] FRONTEND: UI startup: startup sequence completed
+[2026-11-27 12:20:33] webview.start returned; app closing
+[2026-11-27 12:20:33] webview.start returned; app closing
+[2026-11-27 12:20:33] === APP EXIT ===
+[2026-11-27 12:20:33] === APP EXIT ===
+[2026-11-27 12:22:21] === APP START ===
+[2026-11-27 12:22:21] === APP START ===
+[2026-11-27 12:22:21] Python: 3.15.2 (tags/v3.15.2:5e58eaa, Oct 25 2026, 17:27:03) [MSC v.1951 64 bit (AMD64)]
+[2026-11-27 12:22:21] Python: 3.15.2 (tags/v3.15.2:5e58eaa, Oct 25 2026, 17:27:03) [MSC v.1951 64 bit (AMD64)]
+[2026-11-27 12:22:21] Platform: Windows-11-10.0.26300-SP0
+[2026-11-27 12:22:21] Platform: Windows-11-10.0.26300-SP0
+[2026-11-27 12:22:21] Executable: C:\Users\nikita\PycharmProjects\poe_trade\.venv\Scripts\python.exe
+[2026-11-27 12:22:21] Executable: C:\Users\nikita\PycharmProjects\poe_trade\.venv\Scripts\python.exe
+[2026-11-27 12:22:21] Frozen: False
+[2026-11-27 12:22:21] Frozen: False
+[2026-11-27 12:22:21] Root: C:\Users\nikita\PycharmProjects\poe_trade
+[2026-11-27 12:22:21] Root: C:\Users\nikita\PycharmProjects\poe_trade
+[2026-11-27 12:22:21] MEIPASS: None
+[2026-11-27 12:22:21] MEIPASS: None
+[2026-11-27 12:22:21] Web folder exists: True
+[2026-11-27 12:22:21] Web folder exists: True
+[2026-11-27 12:22:21] HTML exists: True
+[2026-11-27 12:22:21] HTML exists: True
+[2026-11-27 12:22:21] UI asset index.html: C:\Users\nikita\PycharmProjects\poe_trade\web\index.html sha256=6832767ee4f5
+[2026-11-27 12:22:21] UI asset index.html: C:\Users\nikita\PycharmProjects\poe_trade\web\index.html sha256=6832767ee4f5
+[2026-11-27 12:22:21] UI asset app.js: C:\Users\nikita\PycharmProjects\poe_trade\web\app.js sha256=7f0e79939040
+[2026-11-27 12:22:21] UI asset app.js: C:\Users\nikita\PycharmProjects\poe_trade\web\app.js sha256=7f0e79939040
+[2026-11-27 12:22:21] UI asset style.css: C:\Users\nikita\PycharmProjects\poe_trade\web\style.css sha256=f7650c6dac46
+[2026-11-27 12:22:21] UI asset style.css: C:\Users\nikita\PycharmProjects\poe_trade\web\style.css sha256=f7650c6dac46
+[2026-11-27 12:22:21] Background image ready for WebView: C:\Users\nikita\PycharmProjects\poe_trade\web\assets\background.jpg
+[2026-11-27 12:22:21] Background image ready for WebView: C:\Users\nikita\PycharmProjects\poe_trade\web\assets\background.jpg
+[2026-11-27 12:22:21] WebView debug enabled: 0
+[2026-11-27 12:22:21] WebView debug enabled: 0
+[2026-11-27 12:22:21] pywebview version: unknown
+[2026-11-27 12:22:21] pywebview version: unknown
+[2026-11-27 12:22:21] Importing DesktopBridge...
+[2026-11-27 12:22:21] Importing DesktopBridge...
+[2026-11-27 12:22:22] DesktopBridge initialized
+[2026-11-27 12:22:22] DesktopBridge initialized
+[2026-11-27 12:22:22] Creating window: 1456x880, fullscreen=False
+[2026-11-27 12:22:22] Creating window: 1456x880, fullscreen=False
+[2026-11-27 12:22:22] Window object created; native window reference kept private from JS API
+[2026-11-27 12:22:22] Window object created; native window reference kept private from JS API
+[2026-11-27 12:22:22] Calling webview.start
+[2026-11-27 12:22:22] Calling webview.start
+[2026-11-27 12:22:22] webview.start callback entered (after_loaded)
+[2026-11-27 12:22:22] webview.start callback entered (after_loaded)
+[2026-11-27 12:22:22] Hot reload started (development mode)
+[2026-11-27 12:22:22] Hot reload started (development mode)
+[2026-11-27 12:22:24] FRONTEND: UI startup: pywebviewready event received
+[2026-11-27 12:22:24] FRONTEND: UI startup: refreshLicense begin
+[2026-11-27 12:22:24] FRONTEND: get_license_info: begin
+[2026-11-27 12:22:24] FRONTEND: get_license_info: finished in 0.094s
+[2026-11-27 12:22:24] FRONTEND: UI startup: refreshLicense done
+[2026-11-27 12:22:24] FRONTEND: UI startup: get_saved_session begin
+[2026-11-27 12:22:24] FRONTEND: UI startup: get_saved_session done
+[2026-11-27 12:22:24] FRONTEND: UI startup: session populated (value hidden)
+[2026-11-27 12:22:24] FRONTEND: UI startup: loadDictionaries begin
+[2026-11-27 12:22:24] FRONTEND: get_dictionaries: begin
+[2026-11-27 12:22:25] FRONTEND: get_dictionaries: network/data load finished in 1.002s
+[2026-11-27 12:22:25] FRONTEND: get_dictionaries: TradeData.load_all completed
+[2026-11-27 12:22:25] FRONTEND: get_dictionaries: frontend dictionaries prepared
+[2026-11-27 12:22:26] FRONTEND: UI startup: loadDictionaries done
+[2026-11-27 12:22:26] FRONTEND: UI startup: loadPresets begin
+[2026-11-27 12:22:26] FRONTEND: UI startup: loadPresets done
+[2026-11-27 12:22:26] FRONTEND: UI startup: startup sequence completed
+[2026-11-27 12:22:29] webview.start returned; app closing
+[2026-11-27 12:22:29] webview.start returned; app closing
+[2026-11-27 12:22:29] === APP EXIT ===
+[2026-11-27 12:22:29] === APP EXIT ===
+[2026-11-27 12:23:08] === APP START ===
+[2026-11-27 12:23:08] === APP START ===
+[2026-11-27 12:23:08] Python: 3.15.2 (tags/v3.15.2:5e58eaa, Oct 25 2026, 17:27:03) [MSC v.1951 64 bit (AMD64)]
+[2026-11-27 12:23:08] Python: 3.15.2 (tags/v3.15.2:5e58eaa, Oct 25 2026, 17:27:03) [MSC v.1951 64 bit (AMD64)]
+[2026-11-27 12:23:09] Platform: Windows-11-10.0.26300-SP0
+[2026-11-27 12:23:09] Platform: Windows-11-10.0.26300-SP0
+[2026-11-27 12:23:09] Executable: C:\Users\nikita\PycharmProjects\poe_trade\.venv\Scripts\python.exe
+[2026-11-27 12:23:09] Executable: C:\Users\nikita\PycharmProjects\poe_trade\.venv\Scripts\python.exe
+[2026-11-27 12:23:09] Frozen: False
+[2026-11-27 12:23:09] Frozen: False
+[2026-11-27 12:23:09] Root: C:\Users\nikita\PycharmProjects\poe_trade
+[2026-11-27 12:23:09] Root: C:\Users\nikita\PycharmProjects\poe_trade
+[2026-11-27 12:23:09] MEIPASS: None
+[2026-11-27 12:23:09] MEIPASS: None
+[2026-11-27 12:23:09] Web folder exists: True
+[2026-11-27 12:23:09] Web folder exists: True
+[2026-11-27 12:23:09] HTML exists: True
+[2026-11-27 12:23:09] HTML exists: True
+[2026-11-27 12:23:09] UI asset index.html: C:\Users\nikita\PycharmProjects\poe_trade\web\index.html sha256=52f22d59c408
+[2026-11-27 12:23:09] UI asset index.html: C:\Users\nikita\PycharmProjects\poe_trade\web\index.html sha256=52f22d59c408
+[2026-11-27 12:23:09] UI asset app.js: C:\Users\nikita\PycharmProjects\poe_trade\web\app.js sha256=7f0e79939040
+[2026-11-27 12:23:09] UI asset app.js: C:\Users\nikita\PycharmProjects\poe_trade\web\app.js sha256=7f0e79939040
+[2026-11-27 12:23:09] UI asset style.css: C:\Users\nikita\PycharmProjects\poe_trade\web\style.css sha256=14f52db09f21
+[2026-11-27 12:23:09] UI asset style.css: C:\Users\nikita\PycharmProjects\poe_trade\web\style.css sha256=14f52db09f21
+[2026-11-27 12:23:09] Background image ready for WebView: C:\Users\nikita\PycharmProjects\poe_trade\web\assets\background.jpg
+[2026-11-27 12:23:09] Background image ready for WebView: C:\Users\nikita\PycharmProjects\poe_trade\web\assets\background.jpg
+[2026-11-27 12:23:09] WebView debug enabled: 0
+[2026-11-27 12:23:09] WebView debug enabled: 0
+[2026-11-27 12:23:09] pywebview version: unknown
+[2026-11-27 12:23:09] pywebview version: unknown
+[2026-11-27 12:23:09] Importing DesktopBridge...
+[2026-11-27 12:23:09] Importing DesktopBridge...
+[2026-11-27 12:23:09] DesktopBridge initialized
+[2026-11-27 12:23:09] DesktopBridge initialized
+[2026-11-27 12:23:09] Creating window: 1456x880, fullscreen=False
+[2026-11-27 12:23:09] Creating window: 1456x880, fullscreen=False
+[2026-11-27 12:23:09] Window object created; native window reference kept private from JS API
+[2026-11-27 12:23:09] Window object created; native window reference kept private from JS API
+[2026-11-27 12:23:09] Calling webview.start
+[2026-11-27 12:23:09] Calling webview.start
+[2026-11-27 12:23:10] webview.start callback entered (after_loaded)
+[2026-11-27 12:23:10] webview.start callback entered (after_loaded)
+[2026-11-27 12:23:10] Hot reload started (development mode)
+[2026-11-27 12:23:10] Hot reload started (development mode)
+[2026-11-27 12:23:11] FRONTEND: UI startup: pywebviewready event received
+[2026-11-27 12:23:11] FRONTEND: UI startup: refreshLicense begin
+[2026-11-27 12:23:11] FRONTEND: get_license_info: begin
+[2026-11-27 12:23:11] FRONTEND: get_license_info: finished in 0.023s
+[2026-11-27 12:23:11] FRONTEND: UI startup: refreshLicense done
+[2026-11-27 12:23:11] FRONTEND: UI startup: get_saved_session begin
+[2026-11-27 12:23:11] FRONTEND: UI startup: get_saved_session done
+[2026-11-27 12:23:11] FRONTEND: UI startup: session populated (value hidden)
+[2026-11-27 12:23:11] FRONTEND: UI startup: loadDictionaries begin
+[2026-11-27 12:23:11] FRONTEND: get_dictionaries: begin
+[2026-11-27 12:23:13] FRONTEND: get_dictionaries: network/data load finished in 1.778s
+[2026-11-27 12:23:13] FRONTEND: get_dictionaries: TradeData.load_all completed
+[2026-11-27 12:23:13] FRONTEND: get_dictionaries: frontend dictionaries prepared
+[2026-11-27 12:23:13] FRONTEND: UI startup: loadDictionaries done
+[2026-11-27 12:23:13] FRONTEND: UI startup: loadPresets begin
+[2026-11-27 12:23:13] FRONTEND: UI startup: loadPresets done
+[2026-11-27 12:23:13] FRONTEND: UI startup: startup sequence completed
+[2026-11-27 12:23:14] webview.start returned; app closing
+[2026-11-27 12:23:14] webview.start returned; app closing
+[2026-11-27 12:23:14] === APP EXIT ===
+[2026-11-27 12:23:14] === APP EXIT ===
+[2026-11-27 12:23:18] === APP START ===
+[2026-11-27 12:23:18] === APP START ===
+[2026-11-27 12:23:18] Python: 3.15.2 (tags/v3.15.2:5e58eaa, Oct 25 2026, 17:27:03) [MSC v.1951 64 bit (AMD64)]
+[2026-11-27 12:23:18] Python: 3.15.2 (tags/v3.15.2:5e58eaa, Oct 25 2026, 17:27:03) [MSC v.1951 64 bit (AMD64)]
+[2026-11-27 12:23:18] Platform: Windows-11-10.0.26300-SP0
+[2026-11-27 12:23:18] Platform: Windows-11-10.0.26300-SP0
+[2026-11-27 12:23:18] Executable: C:\Users\nikita\PycharmProjects\poe_trade\.venv\Scripts\python.exe
+[2026-11-27 12:23:18] Executable: C:\Users\nikita\PycharmProjects\poe_trade\.venv\Scripts\python.exe
+[2026-11-27 12:23:18] Frozen: False
+[2026-11-27 12:23:18] Frozen: False
+[2026-11-27 12:23:18] Root: C:\Users\nikita\PycharmProjects\poe_trade
+[2026-11-27 12:23:18] Root: C:\Users\nikita\PycharmProjects\poe_trade
+[2026-11-27 12:23:18] MEIPASS: None
+[2026-11-27 12:23:18] MEIPASS: None
+[2026-11-27 12:23:18] Web folder exists: True
+[2026-11-27 12:23:18] Web folder exists: True
+[2026-11-27 12:23:18] HTML exists: True
+[2026-11-27 12:23:18] HTML exists: True
+[2026-11-27 12:23:18] UI asset index.html: C:\Users\nikita\PycharmProjects\poe_trade\web\index.html sha256=52f22d59c408
+[2026-11-27 12:23:18] UI asset index.html: C:\Users\nikita\PycharmProjects\poe_trade\web\index.html sha256=52f22d59c408
+[2026-11-27 12:23:18] UI asset app.js: C:\Users\nikita\PycharmProjects\poe_trade\web\app.js sha256=7f0e79939040
+[2026-11-27 12:23:18] UI asset app.js: C:\Users\nikita\PycharmProjects\poe_trade\web\app.js sha256=7f0e79939040
+[2026-11-27 12:23:18] UI asset style.css: C:\Users\nikita\PycharmProjects\poe_trade\web\style.css sha256=14f52db09f21
+[2026-11-27 12:23:18] UI asset style.css: C:\Users\nikita\PycharmProjects\poe_trade\web\style.css sha256=14f52db09f21
+[2026-11-27 12:23:18] Background image ready for WebView: C:\Users\nikita\PycharmProjects\poe_trade\web\assets\background.jpg
+[2026-11-27 12:23:18] Background image ready for WebView: C:\Users\nikita\PycharmProjects\poe_trade\web\assets\background.jpg
+[2026-11-27 12:23:18] WebView debug enabled: 0
+[2026-11-27 12:23:18] WebView debug enabled: 0
+[2026-11-27 12:23:18] pywebview version: unknown
+[2026-11-27 12:23:18] pywebview version: unknown
+[2026-11-27 12:23:18] Importing DesktopBridge...
+[2026-11-27 12:23:18] Importing DesktopBridge...
+[2026-11-27 12:23:19] DesktopBridge initialized
+[2026-11-27 12:23:19] DesktopBridge initialized
+[2026-11-27 12:23:19] Creating window: 1456x880, fullscreen=False
+[2026-11-27 12:23:19] Creating window: 1456x880, fullscreen=False
+[2026-11-27 12:23:19] Window object created; native window reference kept private from JS API
+[2026-11-27 12:23:19] Window object created; native window reference kept private from JS API
+[2026-11-27 12:23:19] Calling webview.start
+[2026-11-27 12:23:19] Calling webview.start
+[2026-11-27 12:23:19] webview.start callback entered (after_loaded)
+[2026-11-27 12:23:19] webview.start callback entered (after_loaded)
+[2026-11-27 12:23:19] Hot reload started (development mode)
+[2026-11-27 12:23:19] Hot reload started (development mode)
+[2026-11-27 12:23:20] FRONTEND: UI startup: pywebviewready event received
+[2026-11-27 12:23:20] FRONTEND: UI startup: refreshLicense begin
+[2026-11-27 12:23:20] FRONTEND: get_license_info: begin
+[2026-11-27 12:23:20] FRONTEND: get_license_info: finished in 0.019s
+[2026-11-27 12:23:20] FRONTEND: UI startup: refreshLicense done
+[2026-11-27 12:23:20] FRONTEND: UI startup: get_saved_session begin
+[2026-11-27 12:23:20] FRONTEND: UI startup: get_saved_session done
+[2026-11-27 12:23:20] FRONTEND: UI startup: session populated (value hidden)
+[2026-11-27 12:23:20] FRONTEND: UI startup: loadDictionaries begin
+[2026-11-27 12:23:20] FRONTEND: get_dictionaries: begin
+[2026-11-27 12:23:37] FRONTEND: get_dictionaries: network/data load finished in 16.812s
+[2026-11-27 12:23:37] FRONTEND: get_dictionaries: TradeData.load_all completed
+[2026-11-27 12:23:37] FRONTEND: get_dictionaries: frontend dictionaries prepared
+[2026-11-27 12:23:38] FRONTEND: UI startup: loadDictionaries done
+[2026-11-27 12:23:38] FRONTEND: UI startup: loadPresets begin
+[2026-11-27 12:23:38] FRONTEND: UI startup: loadPresets done
+[2026-11-27 12:23:38] FRONTEND: UI startup: startup sequence completed
+[2026-11-27 12:24:25] webview.start returned; app closing
+[2026-11-27 12:24:25] webview.start returned; app closing
+[2026-11-27 12:24:25] === APP EXIT ===
+[2026-11-27 12:24:25] === APP EXIT ===
+[2026-11-27 12:25:32] === APP START ===
+[2026-11-27 12:25:32] === APP START ===
+[2026-11-27 12:25:32] Python: 3.15.2 (tags/v3.15.2:5e58eaa, Oct 25 2026, 17:27:03) [MSC v.1951 64 bit (AMD64)]
+[2026-11-27 12:25:32] Python: 3.15.2 (tags/v3.15.2:5e58eaa, Oct 25 2026, 17:27:03) [MSC v.1951 64 bit (AMD64)]
+[2026-11-27 12:25:32] Platform: Windows-11-10.0.26300-SP0
+[2026-11-27 12:25:32] Platform: Windows-11-10.0.26300-SP0
+[2026-11-27 12:25:32] Executable: C:\Users\nikita\PycharmProjects\poe_trade\.venv\Scripts\python.exe
+[2026-11-27 12:25:32] Executable: C:\Users\nikita\PycharmProjects\poe_trade\.venv\Scripts\python.exe
+[2026-11-27 12:25:32] Frozen: False
+[2026-11-27 12:25:32] Frozen: False
+[2026-11-27 12:25:32] Root: C:\Users\nikita\PycharmProjects\poe_trade
+[2026-11-27 12:25:32] Root: C:\Users\nikita\PycharmProjects\poe_trade
+[2026-11-27 12:25:32] MEIPASS: None
+[2026-11-27 12:25:32] MEIPASS: None
+[2026-11-27 12:25:32] Web folder exists: True
+[2026-11-27 12:25:32] Web folder exists: True
+[2026-11-27 12:25:32] HTML exists: True
+[2026-11-27 12:25:32] HTML exists: True
+[2026-11-27 12:25:32] UI asset index.html: C:\Users\nikita\PycharmProjects\poe_trade\web\index.html sha256=988b357c0f92
+[2026-11-27 12:25:32] UI asset index.html: C:\Users\nikita\PycharmProjects\poe_trade\web\index.html sha256=988b357c0f92
+[2026-11-27 12:25:32] UI asset app.js: C:\Users\nikita\PycharmProjects\poe_trade\web\app.js sha256=7f0e79939040
+[2026-11-27 12:25:32] UI asset app.js: C:\Users\nikita\PycharmProjects\poe_trade\web\app.js sha256=7f0e79939040
+[2026-11-27 12:25:32] UI asset style.css: C:\Users\nikita\PycharmProjects\poe_trade\web\style.css sha256=796f62cac2e7
+[2026-11-27 12:25:32] UI asset style.css: C:\Users\nikita\PycharmProjects\poe_trade\web\style.css sha256=796f62cac2e7
+[2026-11-27 12:25:32] Background image ready for WebView: C:\Users\nikita\PycharmProjects\poe_trade\web\assets\background.jpg
+[2026-11-27 12:25:32] Background image ready for WebView: C:\Users\nikita\PycharmProjects\poe_trade\web\assets\background.jpg
+[2026-11-27 12:25:32] WebView debug enabled: 0
+[2026-11-27 12:25:32] WebView debug enabled: 0
+[2026-11-27 12:25:33] pywebview version: unknown
+[2026-11-27 12:25:33] pywebview version: unknown
+[2026-11-27 12:25:33] Importing DesktopBridge...
+[2026-11-27 12:25:33] Importing DesktopBridge...
+[2026-11-27 12:25:33] DesktopBridge initialized
+[2026-11-27 12:25:33] DesktopBridge initialized
+[2026-11-27 12:25:33] Creating window: 1456x880, fullscreen=False
+[2026-11-27 12:25:33] Creating window: 1456x880, fullscreen=False
+[2026-11-27 12:25:33] Window object created; native window reference kept private from JS API
+[2026-11-27 12:25:33] Window object created; native window reference kept private from JS API
+[2026-11-27 12:25:33] Calling webview.start
+[2026-11-27 12:25:33] Calling webview.start
+[2026-11-27 12:25:34] webview.start callback entered (after_loaded)
+[2026-11-27 12:25:34] webview.start callback entered (after_loaded)
+[2026-11-27 12:25:34] Hot reload started (development mode)
+[2026-11-27 12:25:34] Hot reload started (development mode)
+[2026-11-27 12:25:36] FRONTEND: UI startup: pywebviewready event received
+[2026-11-27 12:25:36] FRONTEND: UI startup: refreshLicense begin
+[2026-11-27 12:25:36] FRONTEND: get_license_info: begin
+[2026-11-27 12:25:36] FRONTEND: get_license_info: finished in 0.091s
+[2026-11-27 12:25:36] FRONTEND: UI startup: refreshLicense done
+[2026-11-27 12:25:36] FRONTEND: UI startup: get_saved_session begin
+[2026-11-27 12:25:36] FRONTEND: UI startup: get_saved_session done
+[2026-11-27 12:25:36] FRONTEND: UI startup: session populated (value hidden)
+[2026-11-27 12:25:36] FRONTEND: UI startup: loadDictionaries begin
+[2026-11-27 12:25:36] FRONTEND: get_dictionaries: begin
+[2026-11-27 12:25:38] FRONTEND: get_dictionaries: network/data load finished in 1.396s
+[2026-11-27 12:25:38] FRONTEND: get_dictionaries: TradeData.load_all completed
+[2026-11-27 12:25:38] FRONTEND: get_dictionaries: frontend dictionaries prepared
+[2026-11-27 12:25:38] FRONTEND: UI startup: loadDictionaries done
+[2026-11-27 12:25:38] FRONTEND: UI startup: loadPresets begin
+[2026-11-27 12:25:38] FRONTEND: UI startup: loadPresets done
+[2026-11-27 12:25:38] FRONTEND: UI startup: startup sequence completed
+[2026-11-27 12:25:43] webview.start returned; app closing
+[2026-11-27 12:25:43] webview.start returned; app closing
+[2026-11-27 12:25:43] === APP EXIT ===
+[2026-11-27 12:25:43] === APP EXIT ===
+[2026-11-27 12:26:09] === APP START ===
+[2026-11-27 12:26:09] === APP START ===
+[2026-11-27 12:26:09] Python: 3.15.2 (tags/v3.15.2:5e58eaa, Oct 25 2026, 17:27:03) [MSC v.1951 64 bit (AMD64)]
+[2026-11-27 12:26:09] Python: 3.15.2 (tags/v3.15.2:5e58eaa, Oct 25 2026, 17:27:03) [MSC v.1951 64 bit (AMD64)]
+[2026-11-27 12:26:09] Platform: Windows-11-10.0.26300-SP0
+[2026-11-27 12:26:09] Platform: Windows-11-10.0.26300-SP0
+[2026-11-27 12:26:09] Executable: C:\Users\nikita\PycharmProjects\poe_trade\.venv\Scripts\python.exe
+[2026-11-27 12:26:09] Executable: C:\Users\nikita\PycharmProjects\poe_trade\.venv\Scripts\python.exe
+[2026-11-27 12:26:09] Frozen: False
+[2026-11-27 12:26:09] Frozen: False
+[2026-11-27 12:26:09] Root: C:\Users\nikita\PycharmProjects\poe_trade
+[2026-11-27 12:26:09] Root: C:\Users\nikita\PycharmProjects\poe_trade
+[2026-11-27 12:26:09] MEIPASS: None
+[2026-11-27 12:26:09] MEIPASS: None
+[2026-11-27 12:26:09] Web folder exists: True
+[2026-11-27 12:26:09] Web folder exists: True
+[2026-11-27 12:26:09] HTML exists: True
+[2026-11-27 12:26:09] HTML exists: True
+[2026-11-27 12:26:09] UI asset index.html: C:\Users\nikita\PycharmProjects\poe_trade\web\index.html sha256=988b357c0f92
+[2026-11-27 12:26:09] UI asset index.html: C:\Users\nikita\PycharmProjects\poe_trade\web\index.html sha256=988b357c0f92
+[2026-11-27 12:26:09] UI asset app.js: C:\Users\nikita\PycharmProjects\poe_trade\web\app.js sha256=7f0e79939040
+[2026-11-27 12:26:09] UI asset app.js: C:\Users\nikita\PycharmProjects\poe_trade\web\app.js sha256=7f0e79939040
+[2026-11-27 12:26:09] UI asset style.css: C:\Users\nikita\PycharmProjects\poe_trade\web\style.css sha256=796f62cac2e7
+[2026-11-27 12:26:09] UI asset style.css: C:\Users\nikita\PycharmProjects\poe_trade\web\style.css sha256=796f62cac2e7
+[2026-11-27 12:26:09] Background image ready for WebView: C:\Users\nikita\PycharmProjects\poe_trade\web\assets\background.jpg
+[2026-11-27 12:26:09] Background image ready for WebView: C:\Users\nikita\PycharmProjects\poe_trade\web\assets\background.jpg
+[2026-11-27 12:26:09] WebView debug enabled: 0
+[2026-11-27 12:26:09] WebView debug enabled: 0
+[2026-11-27 12:26:09] pywebview version: unknown
+[2026-11-27 12:26:09] pywebview version: unknown
+[2026-11-27 12:26:09] Importing DesktopBridge...
+[2026-11-27 12:26:09] Importing DesktopBridge...
+[2026-11-27 12:26:09] DesktopBridge initialized
+[2026-11-27 12:26:09] DesktopBridge initialized
+[2026-11-27 12:26:09] Creating window: 1456x880, fullscreen=False
+[2026-11-27 12:26:09] Creating window: 1456x880, fullscreen=False
+[2026-11-27 12:26:09] Window object created; native window reference kept private from JS API
+[2026-11-27 12:26:09] Window object created; native window reference kept private from JS API
+[2026-11-27 12:26:09] Calling webview.start
+[2026-11-27 12:26:09] Calling webview.start
+[2026-11-27 12:26:10] webview.start callback entered (after_loaded)
+[2026-11-27 12:26:10] webview.start callback entered (after_loaded)
+[2026-11-27 12:26:10] Hot reload started (development mode)
+[2026-11-27 12:26:10] Hot reload started (development mode)
+[2026-11-27 12:26:11] FRONTEND: UI startup: pywebviewready event received
+[2026-11-27 12:26:11] FRONTEND: UI startup: refreshLicense begin
+[2026-11-27 12:26:11] FRONTEND: get_license_info: begin
+[2026-11-27 12:26:11] FRONTEND: get_license_info: finished in 0.021s
+[2026-11-27 12:26:11] FRONTEND: UI startup: refreshLicense done
+[2026-11-27 12:26:11] FRONTEND: UI startup: get_saved_session begin
+[2026-11-27 12:26:11] FRONTEND: UI startup: get_saved_session done
+[2026-11-27 12:26:11] FRONTEND: UI startup: session populated (value hidden)
+[2026-11-27 12:26:11] FRONTEND: UI startup: loadDictionaries begin
+[2026-11-27 12:26:11] FRONTEND: get_dictionaries: begin
+[2026-11-27 12:26:12] FRONTEND: get_dictionaries: network/data load finished in 0.910s
+[2026-11-27 12:26:12] FRONTEND: get_dictionaries: TradeData.load_all completed
+[2026-11-27 12:26:12] FRONTEND: get_dictionaries: frontend dictionaries prepared
+[2026-11-27 12:26:13] FRONTEND: UI startup: loadDictionaries done
+[2026-11-27 12:26:13] FRONTEND: UI startup: loadPresets begin
+[2026-11-27 12:26:13] FRONTEND: UI startup: loadPresets done
+[2026-11-27 12:26:13] FRONTEND: UI startup: startup sequence completed
+[2026-11-27 12:26:17] webview.start returned; app closing
+[2026-11-27 12:26:17] webview.start returned; app closing
+[2026-11-27 12:26:17] === APP EXIT ===
+[2026-11-27 12:26:17] === APP EXIT ===
+[2026-11-27 12:27:08] === APP START ===
+[2026-11-27 12:27:08] === APP START ===
+[2026-11-27 12:27:08] Python: 3.15.2 (tags/v3.15.2:5e58eaa, Oct 25 2026, 17:27:03) [MSC v.1951 64 bit (AMD64)]
+[2026-11-27 12:27:08] Python: 3.15.2 (tags/v3.15.2:5e58eaa, Oct 25 2026, 17:27:03) [MSC v.1951 64 bit (AMD64)]
+[2026-11-27 12:27:08] Platform: Windows-11-10.0.26300-SP0
+[2026-11-27 12:27:08] Platform: Windows-11-10.0.26300-SP0
+[2026-11-27 12:27:08] Executable: C:\Users\nikita\PycharmProjects\poe_trade\.venv\Scripts\python.exe
+[2026-11-27 12:27:08] Executable: C:\Users\nikita\PycharmProjects\poe_trade\.venv\Scripts\python.exe
+[2026-11-27 12:27:08] Frozen: False
+[2026-11-27 12:27:08] Frozen: False
+[2026-11-27 12:27:08] Root: C:\Users\nikita\PycharmProjects\poe_trade
+[2026-11-27 12:27:08] Root: C:\Users\nikita\PycharmProjects\poe_trade
+[2026-11-27 12:27:08] MEIPASS: None
+[2026-11-27 12:27:08] MEIPASS: None
+[2026-11-27 12:27:08] Web folder exists: True
+[2026-11-27 12:27:08] Web folder exists: True
+[2026-11-27 12:27:08] HTML exists: True
+[2026-11-27 12:27:08] HTML exists: True
+[2026-11-27 12:27:08] UI asset index.html: C:\Users\nikita\PycharmProjects\poe_trade\web\index.html sha256=62563632f4db
+[2026-11-27 12:27:08] UI asset index.html: C:\Users\nikita\PycharmProjects\poe_trade\web\index.html sha256=62563632f4db
+[2026-11-27 12:27:08] UI asset app.js: C:\Users\nikita\PycharmProjects\poe_trade\web\app.js sha256=7f0e79939040
+[2026-11-27 12:27:08] UI asset app.js: C:\Users\nikita\PycharmProjects\poe_trade\web\app.js sha256=7f0e79939040
+[2026-11-27 12:27:08] UI asset style.css: C:\Users\nikita\PycharmProjects\poe_trade\web\style.css sha256=796f62cac2e7
+[2026-11-27 12:27:08] UI asset style.css: C:\Users\nikita\PycharmProjects\poe_trade\web\style.css sha256=796f62cac2e7
+[2026-11-27 12:27:08] Background image ready for WebView: C:\Users\nikita\PycharmProjects\poe_trade\web\assets\background.jpg
+[2026-11-27 12:27:08] Background image ready for WebView: C:\Users\nikita\PycharmProjects\poe_trade\web\assets\background.jpg
+[2026-11-27 12:27:08] WebView debug enabled: 0
+[2026-11-27 12:27:08] WebView debug enabled: 0
+[2026-11-27 12:27:09] pywebview version: unknown
+[2026-11-27 12:27:09] pywebview version: unknown
+[2026-11-27 12:27:09] Importing DesktopBridge...
+[2026-11-27 12:27:09] Importing DesktopBridge...
+[2026-11-27 12:27:09] DesktopBridge initialized
+[2026-11-27 12:27:09] DesktopBridge initialized
+[2026-11-27 12:27:09] Creating window: 1456x880, fullscreen=False
+[2026-11-27 12:27:09] Creating window: 1456x880, fullscreen=False
+[2026-11-27 12:27:09] Window object created; native window reference kept private from JS API
+[2026-11-27 12:27:09] Window object created; native window reference kept private from JS API
+[2026-11-27 12:27:09] Calling webview.start
+[2026-11-27 12:27:09] Calling webview.start
+[2026-11-27 12:27:10] webview.start callback entered (after_loaded)
+[2026-11-27 12:27:10] webview.start callback entered (after_loaded)
+[2026-11-27 12:27:10] Hot reload started (development mode)
+[2026-11-27 12:27:10] Hot reload started (development mode)
+[2026-11-27 12:27:13] FRONTEND: UI startup: pywebviewready event received
+[2026-11-27 12:27:13] FRONTEND: UI startup: refreshLicense begin
+[2026-11-27 12:27:13] FRONTEND: get_license_info: begin
+[2026-11-27 12:27:13] FRONTEND: get_license_info: finished in 0.107s
+[2026-11-27 12:27:13] FRONTEND: UI startup: refreshLicense done
+[2026-11-27 12:27:13] FRONTEND: UI startup: get_saved_session begin
+[2026-11-27 12:27:13] FRONTEND: UI startup: get_saved_session done
+[2026-11-27 12:27:13] FRONTEND: UI startup: session populated (value hidden)
+[2026-11-27 12:27:13] FRONTEND: UI startup: loadDictionaries begin
+[2026-11-27 12:27:13] FRONTEND: get_dictionaries: begin
+[2026-11-27 12:27:14] FRONTEND: get_dictionaries: network/data load finished in 1.018s
+[2026-11-27 12:27:14] FRONTEND: get_dictionaries: TradeData.load_all completed
+[2026-11-27 12:27:14] FRONTEND: get_dictionaries: frontend dictionaries prepared
+[2026-11-27 12:27:14] FRONTEND: UI startup: loadDictionaries done
+[2026-11-27 12:27:14] FRONTEND: UI startup: loadPresets begin
+[2026-11-27 12:27:14] FRONTEND: UI startup: loadPresets done
+[2026-11-27 12:27:14] FRONTEND: UI startup: startup sequence completed
+[2026-11-27 12:27:20] webview.start returned; app closing
+[2026-11-27 12:27:20] webview.start returned; app closing
+[2026-11-27 12:27:20] === APP EXIT ===
+[2026-11-27 12:27:20] === APP EXIT ===
+[2026-11-27 12:29:39] === APP START ===
+[2026-11-27 12:29:39] === APP START ===
+[2026-11-27 12:29:39] Python: 3.15.2 (tags/v3.15.2:5e58eaa, Oct 25 2026, 17:27:03) [MSC v.1951 64 bit (AMD64)]
+[2026-11-27 12:29:39] Python: 3.15.2 (tags/v3.15.2:5e58eaa, Oct 25 2026, 17:27:03) [MSC v.1951 64 bit (AMD64)]
+[2026-11-27 12:29:39] Platform: Windows-11-10.0.26300-SP0
+[2026-11-27 12:29:39] Platform: Windows-11-10.0.26300-SP0
+[2026-11-27 12:29:39] Executable: C:\Users\nikita\PycharmProjects\poe_trade\.venv\Scripts\python.exe
+[2026-11-27 12:29:39] Executable: C:\Users\nikita\PycharmProjects\poe_trade\.venv\Scripts\python.exe
+[2026-11-27 12:29:39] Frozen: False
+[2026-11-27 12:29:39] Frozen: False
+[2026-11-27 12:29:39] Root: C:\Users\nikita\PycharmProjects\poe_trade
+[2026-11-27 12:29:39] Root: C:\Users\nikita\PycharmProjects\poe_trade
+[2026-11-27 12:29:39] MEIPASS: None
+[2026-11-27 12:29:39] MEIPASS: None
+[2026-11-27 12:29:39] Web folder exists: True
+[2026-11-27 12:29:39] Web folder exists: True
+[2026-11-27 12:29:39] HTML exists: True
+[2026-11-27 12:29:39] HTML exists: True
+[2026-11-27 12:29:39] UI asset index.html: C:\Users\nikita\PycharmProjects\poe_trade\web\index.html sha256=bff4ced2d316
+[2026-11-27 12:29:39] UI asset index.html: C:\Users\nikita\PycharmProjects\poe_trade\web\index.html sha256=bff4ced2d316
+[2026-11-27 12:29:39] UI asset app.js: C:\Users\nikita\PycharmProjects\poe_trade\web\app.js sha256=7f0e79939040
+[2026-11-27 12:29:39] UI asset app.js: C:\Users\nikita\PycharmProjects\poe_trade\web\app.js sha256=7f0e79939040
+[2026-11-27 12:29:39] UI asset style.css: C:\Users\nikita\PycharmProjects\poe_trade\web\style.css sha256=796f62cac2e7
+[2026-11-27 12:29:39] UI asset style.css: C:\Users\nikita\PycharmProjects\poe_trade\web\style.css sha256=796f62cac2e7
+[2026-11-27 12:29:39] Background image ready for WebView: C:\Users\nikita\PycharmProjects\poe_trade\web\assets\background.jpg
+[2026-11-27 12:29:39] Background image ready for WebView: C:\Users\nikita\PycharmProjects\poe_trade\web\assets\background.jpg
+[2026-11-27 12:29:39] Opening UI URL with cache-busting revision a2a36f594b78c271
+[2026-11-27 12:29:39] Opening UI URL with cache-busting revision a2a36f594b78c271
+[2026-11-27 12:29:39] WebView debug enabled: 0
+[2026-11-27 12:29:39] WebView debug enabled: 0
+[2026-11-27 12:29:39] pywebview version: unknown
+[2026-11-27 12:29:39] pywebview version: unknown
+[2026-11-27 12:29:39] Importing DesktopBridge...
+[2026-11-27 12:29:39] Importing DesktopBridge...
+[2026-11-27 12:29:39] DesktopBridge initialized
+[2026-11-27 12:29:39] DesktopBridge initialized
+[2026-11-27 12:29:39] Creating window: 1456x880, fullscreen=False
+[2026-11-27 12:29:39] Creating window: 1456x880, fullscreen=False
+[2026-11-27 12:29:39] Window object created; native window reference kept private from JS API
+[2026-11-27 12:29:39] Window object created; native window reference kept private from JS API
+[2026-11-27 12:29:39] Calling webview.start
+[2026-11-27 12:29:39] Calling webview.start
+[2026-11-27 12:29:40] webview.start callback entered (after_loaded)
+[2026-11-27 12:29:40] webview.start callback entered (after_loaded)
+[2026-11-27 12:29:40] Hot reload started (development mode)
+[2026-11-27 12:29:40] Hot reload started (development mode)
+[2026-11-27 12:29:42] FRONTEND: UI startup: pywebviewready event received
+[2026-11-27 12:29:42] FRONTEND: UI startup: refreshLicense begin
+[2026-11-27 12:29:42] FRONTEND: get_license_info: begin
+[2026-11-27 12:29:42] FRONTEND: get_license_info: finished in 0.091s
+[2026-11-27 12:29:42] FRONTEND: UI startup: refreshLicense done
+[2026-11-27 12:29:42] FRONTEND: UI startup: get_saved_session begin
+[2026-11-27 12:29:42] FRONTEND: UI startup: get_saved_session done
+[2026-11-27 12:29:42] FRONTEND: UI startup: session populated (value hidden)
+[2026-11-27 12:29:42] FRONTEND: UI startup: loadDictionaries begin
+[2026-11-27 12:29:42] FRONTEND: get_dictionaries: begin
+[2026-11-27 12:29:43] FRONTEND: get_dictionaries: network/data load finished in 1.142s
+[2026-11-27 12:29:43] FRONTEND: get_dictionaries: TradeData.load_all completed
+[2026-11-27 12:29:43] FRONTEND: get_dictionaries: frontend dictionaries prepared
+[2026-11-27 12:29:44] FRONTEND: UI startup: loadDictionaries done
+[2026-11-27 12:29:44] FRONTEND: UI startup: loadPresets begin
+[2026-11-27 12:29:44] FRONTEND: UI startup: loadPresets done
+[2026-11-27 12:29:44] FRONTEND: UI startup: startup sequence completed
+[2026-11-27 12:29:47] webview.start returned; app closing
+[2026-11-27 12:29:47] webview.start returned; app closing
+[2026-11-27 12:29:47] === APP EXIT ===
+[2026-11-27 12:29:47] === APP EXIT ===
+[2026-11-27 12:30:12] === APP START ===
+[2026-11-27 12:30:12] === APP START ===
+[2026-11-27 12:30:12] Python: 3.15.2 (tags/v3.15.2:5e58eaa, Oct 25 2026, 17:27:03) [MSC v.1951 64 bit (AMD64)]
+[2026-11-27 12:30:12] Python: 3.15.2 (tags/v3.15.2:5e58eaa, Oct 25 2026, 17:27:03) [MSC v.1951 64 bit (AMD64)]
+[2026-11-27 12:30:12] Platform: Windows-11-10.0.26300-SP0
+[2026-11-27 12:30:12] Platform: Windows-11-10.0.26300-SP0
+[2026-11-27 12:30:12] Executable: C:\Users\nikita\PycharmProjects\poe_trade\.venv\Scripts\python.exe
+[2026-11-27 12:30:12] Executable: C:\Users\nikita\PycharmProjects\poe_trade\.venv\Scripts\python.exe
+[2026-11-27 12:30:12] Frozen: False
+[2026-11-27 12:30:12] Frozen: False
+[2026-11-27 12:30:12] Root: C:\Users\nikita\PycharmProjects\poe_trade
+[2026-11-27 12:30:12] Root: C:\Users\nikita\PycharmProjects\poe_trade
+[2026-11-27 12:30:12] MEIPASS: None
+[2026-11-27 12:30:12] MEIPASS: None
+[2026-11-27 12:30:12] Web folder exists: True
+[2026-11-27 12:30:12] Web folder exists: True
+[2026-11-27 12:30:12] HTML exists: True
+[2026-11-27 12:30:12] HTML exists: True
+[2026-11-27 12:30:12] UI asset index.html: C:\Users\nikita\PycharmProjects\poe_trade\web\index.html sha256=bff4ced2d316
+[2026-11-27 12:30:12] UI asset index.html: C:\Users\nikita\PycharmProjects\poe_trade\web\index.html sha256=bff4ced2d316
+[2026-11-27 12:30:12] UI asset app.js: C:\Users\nikita\PycharmProjects\poe_trade\web\app.js sha256=7f0e79939040
+[2026-11-27 12:30:12] UI asset app.js: C:\Users\nikita\PycharmProjects\poe_trade\web\app.js sha256=7f0e79939040
+[2026-11-27 12:30:12] UI asset style.css: C:\Users\nikita\PycharmProjects\poe_trade\web\style.css sha256=796f62cac2e7
+[2026-11-27 12:30:12] UI asset style.css: C:\Users\nikita\PycharmProjects\poe_trade\web\style.css sha256=796f62cac2e7
+[2026-11-27 12:30:12] Background image ready for WebView: C:\Users\nikita\PycharmProjects\poe_trade\web\assets\background.jpg
+[2026-11-27 12:30:12] Background image ready for WebView: C:\Users\nikita\PycharmProjects\poe_trade\web\assets\background.jpg
+[2026-11-27 12:30:12] Opening UI URL with cache-busting revision a2a36f594b78c271
+[2026-11-27 12:30:12] Opening UI URL with cache-busting revision a2a36f594b78c271
+[2026-11-27 12:30:12] WebView debug enabled: 0
+[2026-11-27 12:30:12] WebView debug enabled: 0
+[2026-11-27 12:30:13] pywebview version: unknown
+[2026-11-27 12:30:13] pywebview version: unknown
+[2026-11-27 12:30:13] Importing DesktopBridge...
+[2026-11-27 12:30:13] Importing DesktopBridge...
+[2026-11-27 12:30:13] DesktopBridge initialized
+[2026-11-27 12:30:13] DesktopBridge initialized
+[2026-11-27 12:30:13] Creating window: 1456x880, fullscreen=False
+[2026-11-27 12:30:13] Creating window: 1456x880, fullscreen=False
+[2026-11-27 12:30:13] Window object created; native window reference kept private from JS API
+[2026-11-27 12:30:13] Window object created; native window reference kept private from JS API
+[2026-11-27 12:30:13] Calling webview.start
+[2026-11-27 12:30:13] Calling webview.start
+[2026-11-27 12:30:14] webview.start callback entered (after_loaded)
+[2026-11-27 12:30:14] webview.start callback entered (after_loaded)
+[2026-11-27 12:30:14] Hot reload started (development mode)
+[2026-11-27 12:30:14] Hot reload started (development mode)
+[2026-11-27 12:30:15] FRONTEND: UI startup: pywebviewready event received
+[2026-11-27 12:30:15] FRONTEND: UI startup: refreshLicense begin
+[2026-11-27 12:30:15] FRONTEND: get_license_info: begin
+[2026-11-27 12:30:15] FRONTEND: get_license_info: finished in 0.023s
+[2026-11-27 12:30:15] FRONTEND: UI startup: refreshLicense done
+[2026-11-27 12:30:15] FRONTEND: UI startup: get_saved_session begin
+[2026-11-27 12:30:15] FRONTEND: UI startup: get_saved_session done
+[2026-11-27 12:30:15] FRONTEND: UI startup: session populated (value hidden)
+[2026-11-27 12:30:15] FRONTEND: UI startup: loadDictionaries begin
+[2026-11-27 12:30:15] FRONTEND: get_dictionaries: begin
+[2026-11-27 12:30:16] FRONTEND: get_dictionaries: network/data load finished in 1.164s
+[2026-11-27 12:30:16] FRONTEND: get_dictionaries: TradeData.load_all completed
+[2026-11-27 12:30:16] FRONTEND: get_dictionaries: frontend dictionaries prepared
+[2026-11-27 12:30:16] FRONTEND: UI startup: loadDictionaries done
+[2026-11-27 12:30:16] FRONTEND: UI startup: loadPresets begin
+[2026-11-27 12:30:17] FRONTEND: UI startup: loadPresets done
+[2026-11-27 12:30:17] FRONTEND: UI startup: startup sequence completed
+[2026-11-27 12:30:17] webview.start returned; app closing
+[2026-11-27 12:30:17] webview.start returned; app closing
+[2026-11-27 12:30:17] === APP EXIT ===
+[2026-11-27 12:30:17] === APP EXIT ===
+[2026-11-27 12:31:56] === APP START ===
+[2026-11-27 12:31:56] === APP START ===
+[2026-11-27 12:31:56] Python: 3.15.2 (tags/v3.15.2:5e58eaa, Oct 25 2026, 17:27:03) [MSC v.1951 64 bit (AMD64)]
+[2026-11-27 12:31:56] Python: 3.15.2 (tags/v3.15.2:5e58eaa, Oct 25 2026, 17:27:03) [MSC v.1951 64 bit (AMD64)]
+[2026-11-27 12:31:56] Platform: Windows-11-10.0.26300-SP0
+[2026-11-27 12:31:56] Platform: Windows-11-10.0.26300-SP0
+[2026-11-27 12:31:56] Executable: C:\Users\nikita\PycharmProjects\poe_trade\.venv\Scripts\python.exe
+[2026-11-27 12:31:56] Executable: C:\Users\nikita\PycharmProjects\poe_trade\.venv\Scripts\python.exe
+[2026-11-27 12:31:56] Frozen: False
+[2026-11-27 12:31:56] Frozen: False
+[2026-11-27 12:31:56] Root: C:\Users\nikita\PycharmProjects\poe_trade
+[2026-11-27 12:31:56] Root: C:\Users\nikita\PycharmProjects\poe_trade
+[2026-11-27 12:31:56] MEIPASS: None
+[2026-11-27 12:31:56] MEIPASS: None
+[2026-11-27 12:31:56] Web folder exists: True
+[2026-11-27 12:31:56] Web folder exists: True
+[2026-11-27 12:31:56] HTML exists: True
+[2026-11-27 12:31:56] HTML exists: True
+[2026-11-27 12:31:56] UI asset index.html: C:\Users\nikita\PycharmProjects\poe_trade\web\index.html sha256=59c074c5052c
+[2026-11-27 12:31:56] UI asset index.html: C:\Users\nikita\PycharmProjects\poe_trade\web\index.html sha256=59c074c5052c
+[2026-11-27 12:31:56] UI asset app.js: C:\Users\nikita\PycharmProjects\poe_trade\web\app.js sha256=7f0e79939040
+[2026-11-27 12:31:56] UI asset app.js: C:\Users\nikita\PycharmProjects\poe_trade\web\app.js sha256=7f0e79939040
+[2026-11-27 12:31:56] UI asset style.css: C:\Users\nikita\PycharmProjects\poe_trade\web\style.css sha256=ffaea45d7f5e
+[2026-11-27 12:31:56] UI asset style.css: C:\Users\nikita\PycharmProjects\poe_trade\web\style.css sha256=ffaea45d7f5e
+[2026-11-27 12:31:56] Background image ready for WebView: C:\Users\nikita\PycharmProjects\poe_trade\web\assets\background.jpg
+[2026-11-27 12:31:56] Background image ready for WebView: C:\Users\nikita\PycharmProjects\poe_trade\web\assets\background.jpg
+[2026-11-27 12:31:56] Opening UI URL with cache-busting revision 85ef646f554c1f54
+[2026-11-27 12:31:56] Opening UI URL with cache-busting revision 85ef646f554c1f54
+[2026-11-27 12:31:56] WebView debug enabled: 0
+[2026-11-27 12:31:56] WebView debug enabled: 0
+[2026-11-27 12:31:56] pywebview version: unknown
+[2026-11-27 12:31:56] pywebview version: unknown
+[2026-11-27 12:31:56] Importing DesktopBridge...
+[2026-11-27 12:31:56] Importing DesktopBridge...
+[2026-11-27 12:31:57] DesktopBridge initialized
+[2026-11-27 12:31:57] DesktopBridge initialized
+[2026-11-27 12:31:57] Creating window: 1456x880, fullscreen=False
+[2026-11-27 12:31:57] Creating window: 1456x880, fullscreen=False
+[2026-11-27 12:31:57] Window object created; native window reference kept private from JS API
+[2026-11-27 12:31:57] Window object created; native window reference kept private from JS API
+[2026-11-27 12:31:57] Calling webview.start
+[2026-11-27 12:31:57] Calling webview.start
+[2026-11-27 12:31:57] webview.start callback entered (after_loaded)
+[2026-11-27 12:31:57] webview.start callback entered (after_loaded)
+[2026-11-27 12:31:57] Hot reload started (development mode)
+[2026-11-27 12:31:57] Hot reload started (development mode)
+[2026-11-27 12:31:58] FRONTEND: UI startup: pywebviewready event received
+[2026-11-27 12:31:58] FRONTEND: UI startup: refreshLicense begin
+[2026-11-27 12:31:58] FRONTEND: get_license_info: begin
+[2026-11-27 12:31:58] FRONTEND: get_license_info: finished in 0.019s
+[2026-11-27 12:31:58] FRONTEND: UI startup: refreshLicense done
+[2026-11-27 12:31:58] FRONTEND: UI startup: get_saved_session begin
+[2026-11-27 12:31:58] FRONTEND: UI startup: get_saved_session done
+[2026-11-27 12:31:58] FRONTEND: UI startup: session populated (value hidden)
+[2026-11-27 12:31:58] FRONTEND: UI startup: loadDictionaries begin
+[2026-11-27 12:31:58] FRONTEND: get_dictionaries: begin
+[2026-11-27 12:31:59] FRONTEND: get_dictionaries: network/data load finished in 0.954s
+[2026-11-27 12:31:59] FRONTEND: get_dictionaries: TradeData.load_all completed
+[2026-11-27 12:31:59] FRONTEND: get_dictionaries: frontend dictionaries prepared
+[2026-11-27 12:32:00] FRONTEND: UI startup: loadDictionaries done
+[2026-11-27 12:32:00] FRONTEND: UI startup: loadPresets begin
+[2026-11-27 12:32:00] FRONTEND: UI startup: loadPresets done
+[2026-11-27 12:32:00] FRONTEND: UI startup: startup sequence completed
+[2026-11-27 12:32:02] webview.start returned; app closing
+[2026-11-27 12:32:02] webview.start returned; app closing
+[2026-11-27 12:32:02] === APP EXIT ===
+[2026-11-27 12:32:02] === APP EXIT ===
+[2026-11-27 12:35:38] === APP START ===
+[2026-11-27 12:35:38] === APP START ===
+[2026-11-27 12:35:38] Python: 3.15.2 (tags/v3.15.2:5e58eaa, Oct 25 2026, 17:27:03) [MSC v.1951 64 bit (AMD64)]
+[2026-11-27 12:35:38] Python: 3.15.2 (tags/v3.15.2:5e58eaa, Oct 25 2026, 17:27:03) [MSC v.1951 64 bit (AMD64)]
+[2026-11-27 12:35:38] Platform: Windows-11-10.0.26300-SP0
+[2026-11-27 12:35:38] Platform: Windows-11-10.0.26300-SP0
+[2026-11-27 12:35:38] Executable: C:\Users\nikita\PycharmProjects\poe_trade\.venv\Scripts\python.exe
+[2026-11-27 12:35:38] Executable: C:\Users\nikita\PycharmProjects\poe_trade\.venv\Scripts\python.exe
+[2026-11-27 12:35:38] Frozen: False
+[2026-11-27 12:35:38] Frozen: False
+[2026-11-27 12:35:38] Root: C:\Users\nikita\PycharmProjects\poe_trade
+[2026-11-27 12:35:38] Root: C:\Users\nikita\PycharmProjects\poe_trade
+[2026-11-27 12:35:38] MEIPASS: None
+[2026-11-27 12:35:38] MEIPASS: None
+[2026-11-27 12:35:38] Web folder exists: True
+[2026-11-27 12:35:38] Web folder exists: True
+[2026-11-27 12:35:38] HTML exists: True
+[2026-11-27 12:35:38] HTML exists: True
+[2026-11-27 12:35:38] UI asset index.html: C:\Users\nikita\PycharmProjects\poe_trade\web\index.html sha256=cf6081567b74
+[2026-11-27 12:35:38] UI asset index.html: C:\Users\nikita\PycharmProjects\poe_trade\web\index.html sha256=cf6081567b74
+[2026-11-27 12:35:38] UI asset app.js: C:\Users\nikita\PycharmProjects\poe_trade\web\app.js sha256=daf46258d767
+[2026-11-27 12:35:38] UI asset app.js: C:\Users\nikita\PycharmProjects\poe_trade\web\app.js sha256=daf46258d767
+[2026-11-27 12:35:38] UI asset style.css: C:\Users\nikita\PycharmProjects\poe_trade\web\style.css sha256=ffaea45d7f5e
+[2026-11-27 12:35:38] UI asset style.css: C:\Users\nikita\PycharmProjects\poe_trade\web\style.css sha256=ffaea45d7f5e
+[2026-11-27 12:35:38] Background image ready for WebView: C:\Users\nikita\PycharmProjects\poe_trade\web\assets\background.jpg
+[2026-11-27 12:35:38] Background image ready for WebView: C:\Users\nikita\PycharmProjects\poe_trade\web\assets\background.jpg
+[2026-11-27 12:35:38] Opening UI URL with cache-busting revision 4721e0c859704775
+[2026-11-27 12:35:38] Opening UI URL with cache-busting revision 4721e0c859704775
+[2026-11-27 12:35:38] WebView debug enabled: 0
+[2026-11-27 12:35:38] WebView debug enabled: 0
+[2026-11-27 12:35:38] pywebview version: unknown
+[2026-11-27 12:35:38] pywebview version: unknown
+[2026-11-27 12:35:38] Importing DesktopBridge...
+[2026-11-27 12:35:38] Importing DesktopBridge...
+[2026-11-27 12:35:38] DesktopBridge initialized
+[2026-11-27 12:35:38] DesktopBridge initialized
+[2026-11-27 12:35:38] Creating window: 1456x880, fullscreen=False
+[2026-11-27 12:35:38] Creating window: 1456x880, fullscreen=False
+[2026-11-27 12:35:38] Window object created; native window reference kept private from JS API
+[2026-11-27 12:35:38] Window object created; native window reference kept private from JS API
+[2026-11-27 12:35:38] Calling webview.start
+[2026-11-27 12:35:38] Calling webview.start
+[2026-11-27 12:35:39] webview.start callback entered (after_loaded)
+[2026-11-27 12:35:39] webview.start callback entered (after_loaded)
+[2026-11-27 12:35:39] Hot reload started (development mode)
+[2026-11-27 12:35:39] Hot reload started (development mode)
+[2026-11-27 12:35:41] FRONTEND: UI startup: pywebviewready event received
+[2026-11-27 12:35:41] FRONTEND: UI startup: refreshLicense begin
+[2026-11-27 12:35:41] FRONTEND: get_license_info: begin
+[2026-11-27 12:35:41] FRONTEND: get_license_info: finished in 0.090s
+[2026-11-27 12:35:41] FRONTEND: UI startup: refreshLicense done
+[2026-11-27 12:35:41] FRONTEND: UI startup: get_saved_session begin
+[2026-11-27 12:35:41] FRONTEND: UI startup: get_saved_session done
+[2026-11-27 12:35:41] FRONTEND: UI startup: session populated (value hidden)
+[2026-11-27 12:35:41] FRONTEND: UI startup: loadDictionaries begin
+[2026-11-27 12:35:41] FRONTEND: get_dictionaries: begin
+[2026-11-27 12:35:46] FRONTEND: get_dictionaries: network/data load finished in 4.925s
+[2026-11-27 12:35:46] FRONTEND: get_dictionaries: TradeData.load_all completed
+[2026-11-27 12:35:46] FRONTEND: get_dictionaries: frontend dictionaries prepared
+[2026-11-27 12:35:46] FRONTEND: UI startup: loadDictionaries done
+[2026-11-27 12:35:46] FRONTEND: UI startup: loadPresets begin
+[2026-11-27 12:35:46] FRONTEND: UI startup: loadPresets done
+[2026-11-27 12:35:46] FRONTEND: UI startup: startup sequence completed
+[2026-11-27 12:35:53] webview.start returned; app closing
+[2026-11-27 12:35:53] webview.start returned; app closing
+[2026-11-27 12:35:53] === APP EXIT ===
+[2026-11-27 12:35:53] === APP EXIT ===
+[2026-11-27 12:37:51] === APP START ===
+[2026-11-27 12:37:51] === APP START ===
+[2026-11-27 12:37:51] Python: 3.15.2 (tags/v3.15.2:5e58eaa, Oct 25 2026, 17:27:03) [MSC v.1951 64 bit (AMD64)]
+[2026-11-27 12:37:51] Python: 3.15.2 (tags/v3.15.2:5e58eaa, Oct 25 2026, 17:27:03) [MSC v.1951 64 bit (AMD64)]
+[2026-11-27 12:37:51] Platform: Windows-11-10.0.26300-SP0
+[2026-11-27 12:37:51] Platform: Windows-11-10.0.26300-SP0
+[2026-11-27 12:37:51] Executable: C:\Users\nikita\PycharmProjects\poe_trade\.venv\Scripts\python.exe
+[2026-11-27 12:37:51] Executable: C:\Users\nikita\PycharmProjects\poe_trade\.venv\Scripts\python.exe
+[2026-11-27 12:37:51] Frozen: False
+[2026-11-27 12:37:51] Frozen: False
+[2026-11-27 12:37:51] Root: C:\Users\nikita\PycharmProjects\poe_trade
+[2026-11-27 12:37:51] Root: C:\Users\nikita\PycharmProjects\poe_trade
+[2026-11-27 12:37:51] MEIPASS: None
+[2026-11-27 12:37:51] MEIPASS: None
+[2026-11-27 12:37:51] Web folder exists: True
+[2026-11-27 12:37:51] Web folder exists: True
+[2026-11-27 12:37:51] HTML exists: True
+[2026-11-27 12:37:51] HTML exists: True
+[2026-11-27 12:37:51] UI asset index.html: C:\Users\nikita\PycharmProjects\poe_trade\web\index.html sha256=cf6081567b74
+[2026-11-27 12:37:51] UI asset index.html: C:\Users\nikita\PycharmProjects\poe_trade\web\index.html sha256=cf6081567b74
+[2026-11-27 12:37:51] UI asset app.js: C:\Users\nikita\PycharmProjects\poe_trade\web\app.js sha256=e38d536ad08b
+[2026-11-27 12:37:51] UI asset app.js: C:\Users\nikita\PycharmProjects\poe_trade\web\app.js sha256=e38d536ad08b
+[2026-11-27 12:37:51] UI asset style.css: C:\Users\nikita\PycharmProjects\poe_trade\web\style.css sha256=ffaea45d7f5e
+[2026-11-27 12:37:51] UI asset style.css: C:\Users\nikita\PycharmProjects\poe_trade\web\style.css sha256=ffaea45d7f5e
+[2026-11-27 12:37:51] Background image ready for WebView: C:\Users\nikita\PycharmProjects\poe_trade\web\assets\background.jpg
+[2026-11-27 12:37:51] Background image ready for WebView: C:\Users\nikita\PycharmProjects\poe_trade\web\assets\background.jpg
+[2026-11-27 12:37:51] Opening UI URL with cache-busting revision a04e50fc3ff08fce
+[2026-11-27 12:37:51] Opening UI URL with cache-busting revision a04e50fc3ff08fce
+[2026-11-27 12:37:51] WebView debug enabled: 0
+[2026-11-27 12:37:51] WebView debug enabled: 0
+[2026-11-27 12:37:51] pywebview version: unknown
+[2026-11-27 12:37:51] pywebview version: unknown
+[2026-11-27 12:37:51] Importing DesktopBridge...
+[2026-11-27 12:37:51] Importing DesktopBridge...
+[2026-11-27 12:37:51] DesktopBridge initialized
+[2026-11-27 12:37:51] DesktopBridge initialized
+[2026-11-27 12:37:51] Creating window: 1456x880, fullscreen=False
+[2026-11-27 12:37:51] Creating window: 1456x880, fullscreen=False
+[2026-11-27 12:37:51] Window object created; native window reference kept private from JS API
+[2026-11-27 12:37:51] Window object created; native window reference kept private from JS API
+[2026-11-27 12:37:51] Calling webview.start
+[2026-11-27 12:37:51] Calling webview.start
+[2026-11-27 12:37:52] webview.start callback entered (after_loaded)
+[2026-11-27 12:37:52] webview.start callback entered (after_loaded)
+[2026-11-27 12:37:52] Hot reload started (development mode)
+[2026-11-27 12:37:52] Hot reload started (development mode)
+[2026-11-27 12:37:53] FRONTEND: UI startup: pywebviewready event received
+[2026-11-27 12:37:53] FRONTEND: UI startup: refreshLicense begin
+[2026-11-27 12:37:53] FRONTEND: get_license_info: begin
+[2026-11-27 12:37:53] FRONTEND: get_license_info: finished in 0.018s
+[2026-11-27 12:37:53] FRONTEND: UI startup: refreshLicense done
+[2026-11-27 12:37:53] FRONTEND: UI startup: get_saved_session begin
+[2026-11-27 12:37:53] FRONTEND: UI startup: get_saved_session done
+[2026-11-27 12:37:53] FRONTEND: UI startup: session populated (value hidden)
+[2026-11-27 12:37:53] FRONTEND: UI startup: loadDictionaries begin
+[2026-11-27 12:37:53] FRONTEND: get_dictionaries: begin
+[2026-11-27 12:37:55] FRONTEND: get_dictionaries: network/data load finished in 2.076s
+[2026-11-27 12:37:55] FRONTEND: get_dictionaries: TradeData.load_all completed
+[2026-11-27 12:37:55] FRONTEND: get_dictionaries: frontend dictionaries prepared
+[2026-11-27 12:37:56] FRONTEND: UI startup: loadDictionaries done
+[2026-11-27 12:37:56] FRONTEND: UI startup: loadPresets begin
+[2026-11-27 12:37:56] FRONTEND: UI startup: loadPresets done
+[2026-11-27 12:37:56] FRONTEND: UI startup: startup sequence completed
+[2026-11-27 12:37:56] webview.start returned; app closing
+[2026-11-27 12:37:56] webview.start returned; app closing
+[2026-11-27 12:37:56] === APP EXIT ===
+[2026-11-27 12:37:56] === APP EXIT ===
+[2026-11-27 12:40:17] === APP START ===
+[2026-11-27 12:40:17] === APP START ===
+[2026-11-27 12:40:17] Python: 3.15.2 (tags/v3.15.2:5e58eaa, Oct 25 2026, 17:27:03) [MSC v.1951 64 bit (AMD64)]
+[2026-11-27 12:40:17] Python: 3.15.2 (tags/v3.15.2:5e58eaa, Oct 25 2026, 17:27:03) [MSC v.1951 64 bit (AMD64)]
+[2026-11-27 12:40:17] Platform: Windows-11-10.0.26300-SP0
+[2026-11-27 12:40:17] Platform: Windows-11-10.0.26300-SP0
+[2026-11-27 12:40:17] Executable: C:\Users\nikita\PycharmProjects\poe_trade\.venv\Scripts\python.exe
+[2026-11-27 12:40:17] Executable: C:\Users\nikita\PycharmProjects\poe_trade\.venv\Scripts\python.exe
+[2026-11-27 12:40:17] Frozen: False
+[2026-11-27 12:40:17] Frozen: False
+[2026-11-27 12:40:17] Root: C:\Users\nikita\PycharmProjects\poe_trade
+[2026-11-27 12:40:17] Root: C:\Users\nikita\PycharmProjects\poe_trade
+[2026-11-27 12:40:17] MEIPASS: None
+[2026-11-27 12:40:17] MEIPASS: None
+[2026-11-27 12:40:17] Web folder exists: True
+[2026-11-27 12:40:17] Web folder exists: True
+[2026-11-27 12:40:17] HTML exists: True
+[2026-11-27 12:40:17] HTML exists: True
+[2026-11-27 12:40:17] UI asset index.html: C:\Users\nikita\PycharmProjects\poe_trade\web\index.html sha256=5d92329f1355
+[2026-11-27 12:40:17] UI asset index.html: C:\Users\nikita\PycharmProjects\poe_trade\web\index.html sha256=5d92329f1355
+[2026-11-27 12:40:17] UI asset app.js: C:\Users\nikita\PycharmProjects\poe_trade\web\app.js sha256=e38d536ad08b
+[2026-11-27 12:40:17] UI asset app.js: C:\Users\nikita\PycharmProjects\poe_trade\web\app.js sha256=e38d536ad08b
+[2026-11-27 12:40:17] UI asset style.css: C:\Users\nikita\PycharmProjects\poe_trade\web\style.css sha256=ffaea45d7f5e
+[2026-11-27 12:40:17] UI asset style.css: C:\Users\nikita\PycharmProjects\poe_trade\web\style.css sha256=ffaea45d7f5e
+[2026-11-27 12:40:17] Background image ready for WebView: C:\Users\nikita\PycharmProjects\poe_trade\web\assets\background.jpg
+[2026-11-27 12:40:17] Background image ready for WebView: C:\Users\nikita\PycharmProjects\poe_trade\web\assets\background.jpg
+[2026-11-27 12:40:17] Opening UI URL with cache-busting revision e72013760c113fd2
+[2026-11-27 12:40:17] Opening UI URL with cache-busting revision e72013760c113fd2
+[2026-11-27 12:40:17] WebView debug enabled: 0
+[2026-11-27 12:40:17] WebView debug enabled: 0
+[2026-11-27 12:40:17] pywebview version: unknown
+[2026-11-27 12:40:17] pywebview version: unknown
+[2026-11-27 12:40:17] Importing DesktopBridge...
+[2026-11-27 12:40:17] Importing DesktopBridge...
+[2026-11-27 12:40:17] DesktopBridge initialized
+[2026-11-27 12:40:17] DesktopBridge initialized
+[2026-11-27 12:40:17] Creating window: 1456x880, fullscreen=False
+[2026-11-27 12:40:17] Creating window: 1456x880, fullscreen=False
+[2026-11-27 12:40:17] Window object created; native window reference kept private from JS API
+[2026-11-27 12:40:17] Window object created; native window reference kept private from JS API
+[2026-11-27 12:40:17] Calling webview.start
+[2026-11-27 12:40:17] Calling webview.start
+[2026-11-27 12:40:18] webview.start callback entered (after_loaded)
+[2026-11-27 12:40:18] webview.start callback entered (after_loaded)
+[2026-11-27 12:40:18] Hot reload started (development mode)
+[2026-11-27 12:40:18] Hot reload started (development mode)
+[2026-11-27 12:40:19] FRONTEND: UI startup: pywebviewready event received
+[2026-11-27 12:40:19] FRONTEND: UI startup: refreshLicense begin
+[2026-11-27 12:40:19] FRONTEND: get_license_info: begin
+[2026-11-27 12:40:19] FRONTEND: get_license_info: finished in 0.020s
+[2026-11-27 12:40:19] FRONTEND: UI startup: refreshLicense done
+[2026-11-27 12:40:19] FRONTEND: UI startup: get_saved_session begin
+[2026-11-27 12:40:19] FRONTEND: UI startup: get_saved_session done
+[2026-11-27 12:40:19] FRONTEND: UI startup: session populated (value hidden)
+[2026-11-27 12:40:19] FRONTEND: UI startup: loadDictionaries begin
+[2026-11-27 12:40:19] FRONTEND: get_dictionaries: begin
+[2026-11-27 12:40:20] FRONTEND: get_dictionaries: network/data load finished in 1.372s
+[2026-11-27 12:40:20] FRONTEND: get_dictionaries: TradeData.load_all completed
+[2026-11-27 12:40:20] FRONTEND: get_dictionaries: frontend dictionaries prepared
+[2026-11-27 12:40:21] FRONTEND: UI startup: loadDictionaries done
+[2026-11-27 12:40:21] FRONTEND: UI startup: loadPresets begin
+[2026-11-27 12:40:21] FRONTEND: UI startup: loadPresets done
+[2026-11-27 12:40:21] FRONTEND: UI startup: startup sequence completed
+[2026-11-27 12:40:24] webview.start returned; app closing
+[2026-11-27 12:40:24] webview.start returned; app closing
+[2026-11-27 12:40:24] === APP EXIT ===
+[2026-11-27 12:40:24] === APP EXIT ===
+[2026-11-27 14:59:23] === APP START ===
+[2026-11-27 14:59:23] === APP START ===
+[2026-11-27 14:59:23] Python: 3.15.2 (tags/v3.15.2:5e58eaa, Oct 25 2026, 17:27:03) [MSC v.1951 64 bit (AMD64)]
+[2026-11-27 14:59:23] Python: 3.15.2 (tags/v3.15.2:5e58eaa, Oct 25 2026, 17:27:03) [MSC v.1951 64 bit (AMD64)]
+[2026-11-27 14:59:23] Platform: Windows-11-10.0.26300-SP0
+[2026-11-27 14:59:23] Platform: Windows-11-10.0.26300-SP0
+[2026-11-27 14:59:23] Executable: C:\Users\nikita\PycharmProjects\poe_trade\.venv\Scripts\python.exe
+[2026-11-27 14:59:23] Executable: C:\Users\nikita\PycharmProjects\poe_trade\.venv\Scripts\python.exe
+[2026-11-27 14:59:23] Frozen: False
+[2026-11-27 14:59:23] Frozen: False
+[2026-11-27 14:59:23] Root: C:\Users\nikita\PycharmProjects\poe_trade
+[2026-11-27 14:59:23] Root: C:\Users\nikita\PycharmProjects\poe_trade
+[2026-11-27 14:59:23] MEIPASS: None
+[2026-11-27 14:59:23] MEIPASS: None
+[2026-11-27 14:59:23] Web folder exists: True
+[2026-11-27 14:59:23] Web folder exists: True
+[2026-11-27 14:59:23] HTML exists: True
+[2026-11-27 14:59:23] HTML exists: True
+[2026-11-27 14:59:23] UI asset index.html: C:\Users\nikita\PycharmProjects\poe_trade\web\index.html sha256=5d92329f1355
+[2026-11-27 14:59:23] UI asset index.html: C:\Users\nikita\PycharmProjects\poe_trade\web\index.html sha256=5d92329f1355
+[2026-11-27 14:59:23] UI asset app.js: C:\Users\nikita\PycharmProjects\poe_trade\web\app.js sha256=e38d536ad08b
+[2026-11-27 14:59:23] UI asset app.js: C:\Users\nikita\PycharmProjects\poe_trade\web\app.js sha256=e38d536ad08b
+[2026-11-27 14:59:23] UI asset style.css: C:\Users\nikita\PycharmProjects\poe_trade\web\style.css sha256=ffaea45d7f5e
+[2026-11-27 14:59:23] UI asset style.css: C:\Users\nikita\PycharmProjects\poe_trade\web\style.css sha256=ffaea45d7f5e
+[2026-11-27 14:59:23] Background image ready for WebView: C:\Users\nikita\PycharmProjects\poe_trade\web\assets\background.jpg
+[2026-11-27 14:59:23] Background image ready for WebView: C:\Users\nikita\PycharmProjects\poe_trade\web\assets\background.jpg
+[2026-11-27 14:59:23] Opening UI URL with cache-busting revision e72013760c113fd2
+[2026-11-27 14:59:23] Opening UI URL with cache-busting revision e72013760c113fd2
+[2026-11-27 14:59:23] WebView debug enabled: 0
+[2026-11-27 14:59:23] WebView debug enabled: 0
+[2026-11-27 14:59:23] pywebview version: unknown
+[2026-11-27 14:59:23] pywebview version: unknown
+[2026-11-27 14:59:23] Importing DesktopBridge...
+[2026-11-27 14:59:23] Importing DesktopBridge...
+[2026-11-27 14:59:23] DesktopBridge initialized
+[2026-11-27 14:59:23] DesktopBridge initialized
+[2026-11-27 14:59:23] Creating window: 1456x880, fullscreen=False
+[2026-11-27 14:59:23] Creating window: 1456x880, fullscreen=False
+[2026-11-27 14:59:23] Window object created; native window reference kept private from JS API
+[2026-11-27 14:59:23] Window object created; native window reference kept private from JS API
+[2026-11-27 14:59:23] Calling webview.start
+[2026-11-27 14:59:23] Calling webview.start
+[2026-11-27 14:59:26] webview.start callback entered (after_loaded)
+[2026-11-27 14:59:26] webview.start callback entered (after_loaded)
+[2026-11-27 14:59:26] Hot reload started (development mode)
+[2026-11-27 14:59:26] Hot reload started (development mode)
+[2026-11-27 14:59:27] FRONTEND: UI startup: pywebviewready event received
+[2026-11-27 14:59:27] FRONTEND: UI startup: UI diagnostic revision=#ui=e72013760c113fd2; refresh font=28px, weight=700, button height=54px
+[2026-11-27 14:59:27] FRONTEND: UI startup: refreshLicense begin
+[2026-11-27 14:59:27] FRONTEND: get_license_info: begin
+[2026-11-27 14:59:27] FRONTEND: get_license_info: finished in 0.084s
+[2026-11-27 14:59:27] FRONTEND: UI startup: refreshLicense done
+[2026-11-27 14:59:27] FRONTEND: UI startup: get_saved_session begin
+[2026-11-27 14:59:27] FRONTEND: UI startup: get_saved_session done
+[2026-11-27 14:59:27] FRONTEND: UI startup: session populated (value hidden)
+[2026-11-27 14:59:27] FRONTEND: UI startup: loadDictionaries begin
+[2026-11-27 14:59:27] FRONTEND: get_dictionaries: begin
+[2026-11-27 14:59:28] FRONTEND: get_dictionaries: network/data load finished in 0.991s
+[2026-11-27 14:59:28] FRONTEND: get_dictionaries: TradeData.load_all completed
+[2026-11-27 14:59:28] FRONTEND: get_dictionaries: frontend dictionaries prepared
+[2026-11-27 14:59:28] FRONTEND: UI startup: loadDictionaries done
+[2026-11-27 14:59:28] FRONTEND: UI startup: loadPresets begin
+[2026-11-27 14:59:28] FRONTEND: UI startup: loadPresets done
+[2026-11-27 14:59:28] FRONTEND: UI startup: startup sequence completed
+[2026-11-27 14:59:55] webview.start returned; app closing
+[2026-11-27 14:59:55] webview.start returned; app closing
+[2026-11-27 14:59:55] === APP EXIT ===
+[2026-11-27 14:59:55] === APP EXIT ===
+[2026-11-27 15:02:38] === APP START ===
+[2026-11-27 15:02:38] === APP START ===
+[2026-11-27 15:02:38] Python: 3.15.2 (tags/v3.15.2:5e58eaa, Oct 25 2026, 17:27:03) [MSC v.1951 64 bit (AMD64)]
+[2026-11-27 15:02:38] Python: 3.15.2 (tags/v3.15.2:5e58eaa, Oct 25 2026, 17:27:03) [MSC v.1951 64 bit (AMD64)]
+[2026-11-27 15:02:38] Platform: Windows-11-10.0.26300-SP0
+[2026-11-27 15:02:38] Platform: Windows-11-10.0.26300-SP0
+[2026-11-27 15:02:38] Executable: C:\Users\nikita\PycharmProjects\poe_trade\.venv\Scripts\python.exe
+[2026-11-27 15:02:38] Executable: C:\Users\nikita\PycharmProjects\poe_trade\.venv\Scripts\python.exe
+[2026-11-27 15:02:38] Frozen: False
+[2026-11-27 15:02:38] Frozen: False
+[2026-11-27 15:02:38] Root: C:\Users\nikita\PycharmProjects\poe_trade
+[2026-11-27 15:02:38] Root: C:\Users\nikita\PycharmProjects\poe_trade
+[2026-11-27 15:02:38] MEIPASS: None
+[2026-11-27 15:02:38] MEIPASS: None
+[2026-11-27 15:02:38] Web folder exists: True
+[2026-11-27 15:02:38] Web folder exists: True
+[2026-11-27 15:02:38] HTML exists: True
+[2026-11-27 15:02:38] HTML exists: True
+[2026-11-27 15:02:38] UI asset index.html: C:\Users\nikita\PycharmProjects\poe_trade\web\index.html sha256=1eb9f3132b0e
+[2026-11-27 15:02:38] UI asset index.html: C:\Users\nikita\PycharmProjects\poe_trade\web\index.html sha256=1eb9f3132b0e
+[2026-11-27 15:02:38] UI asset app.js: C:\Users\nikita\PycharmProjects\poe_trade\web\app.js sha256=e4557f934ce1
+[2026-11-27 15:02:38] UI asset app.js: C:\Users\nikita\PycharmProjects\poe_trade\web\app.js sha256=e4557f934ce1
+[2026-11-27 15:02:38] UI asset style.css: C:\Users\nikita\PycharmProjects\poe_trade\web\style.css sha256=e3aaeca8a9cc
+[2026-11-27 15:02:38] UI asset style.css: C:\Users\nikita\PycharmProjects\poe_trade\web\style.css sha256=e3aaeca8a9cc
+[2026-11-27 15:02:38] Background image ready for WebView: C:\Users\nikita\PycharmProjects\poe_trade\web\assets\background.jpg
+[2026-11-27 15:02:38] Background image ready for WebView: C:\Users\nikita\PycharmProjects\poe_trade\web\assets\background.jpg
+[2026-11-27 15:02:38] Opening UI URL with cache-busting revision 5b78ee2f1a04826b
+[2026-11-27 15:02:38] Opening UI URL with cache-busting revision 5b78ee2f1a04826b
+[2026-11-27 15:02:38] WebView debug enabled: 0
+[2026-11-27 15:02:38] WebView debug enabled: 0
+[2026-11-27 15:02:38] pywebview version: unknown
+[2026-11-27 15:02:38] pywebview version: unknown
+[2026-11-27 15:02:38] Importing DesktopBridge...
+[2026-11-27 15:02:38] Importing DesktopBridge...
+[2026-11-27 15:02:38] DesktopBridge initialized
+[2026-11-27 15:02:38] DesktopBridge initialized
+[2026-11-27 15:02:38] Creating window: 1456x880, fullscreen=False
+[2026-11-27 15:02:38] Creating window: 1456x880, fullscreen=False
+[2026-11-27 15:02:38] Window object created; native window reference kept private from JS API
+[2026-11-27 15:02:38] Window object created; native window reference kept private from JS API
+[2026-11-27 15:02:38] Calling webview.start
+[2026-11-27 15:02:38] Calling webview.start
+[2026-11-27 15:02:38] webview.start callback entered (after_loaded)
+[2026-11-27 15:02:38] webview.start callback entered (after_loaded)
+[2026-11-27 15:02:38] Hot reload started (development mode)
+[2026-11-27 15:02:38] Hot reload started (development mode)
+[2026-11-27 15:02:39] FRONTEND: UI startup: pywebviewready event received
+[2026-11-27 15:02:39] FRONTEND: UI startup: UI diagnostic revision=#ui=5b78ee2f1a04826b; refresh font=28px
+[2026-11-27 15:02:39] FRONTEND: UI startup: refreshLicense begin
+[2026-11-27 15:02:39] FRONTEND: get_license_info: begin
+[2026-11-27 15:02:39] FRONTEND: get_license_info: finished in 0.009s
+[2026-11-27 15:02:39] FRONTEND: UI startup: refreshLicense done
+[2026-11-27 15:02:39] FRONTEND: UI startup: get_saved_session begin
+[2026-11-27 15:02:39] FRONTEND: UI startup: get_saved_session done
+[2026-11-27 15:02:39] FRONTEND: UI startup: session populated (value hidden)
+[2026-11-27 15:02:39] FRONTEND: UI startup: loadDictionaries begin
+[2026-11-27 15:02:39] FRONTEND: get_dictionaries: begin
+[2026-11-27 15:02:40] FRONTEND: get_dictionaries: network/data load finished in 1.096s
+[2026-11-27 15:02:40] FRONTEND: get_dictionaries: TradeData.load_all completed
+[2026-11-27 15:02:40] FRONTEND: get_dictionaries: frontend dictionaries prepared
+[2026-11-27 15:02:40] FRONTEND: UI startup: loadDictionaries done
+[2026-11-27 15:02:40] FRONTEND: UI startup: loadPresets begin
+[2026-11-27 15:02:40] FRONTEND: UI startup: loadPresets done
+[2026-11-27 15:02:40] FRONTEND: UI startup: startup sequence completed
+[2026-11-27 15:02:45] webview.start returned; app closing
+[2026-11-27 15:02:45] webview.start returned; app closing
+[2026-11-27 15:02:45] === APP EXIT ===
+[2026-11-27 15:02:45] === APP EXIT ===
+[2026-11-27 15:03:57] === APP START ===
+[2026-11-27 15:03:57] === APP START ===
+[2026-11-27 15:03:57] Python: 3.15.2 (tags/v3.15.2:5e58eaa, Oct 25 2026, 17:27:03) [MSC v.1951 64 bit (AMD64)]
+[2026-11-27 15:03:57] Python: 3.15.2 (tags/v3.15.2:5e58eaa, Oct 25 2026, 17:27:03) [MSC v.1951 64 bit (AMD64)]
+[2026-11-27 15:03:57] Platform: Windows-11-10.0.26300-SP0
+[2026-11-27 15:03:57] Platform: Windows-11-10.0.26300-SP0
+[2026-11-27 15:03:57] Executable: C:\Users\nikita\PycharmProjects\poe_trade\.venv\Scripts\python.exe
+[2026-11-27 15:03:57] Executable: C:\Users\nikita\PycharmProjects\poe_trade\.venv\Scripts\python.exe
+[2026-11-27 15:03:57] Frozen: False
+[2026-11-27 15:03:57] Frozen: False
+[2026-11-27 15:03:57] Root: C:\Users\nikita\PycharmProjects\poe_trade
+[2026-11-27 15:03:57] Root: C:\Users\nikita\PycharmProjects\poe_trade
+[2026-11-27 15:03:57] MEIPASS: None
+[2026-11-27 15:03:57] MEIPASS: None
+[2026-11-27 15:03:57] Web folder exists: True
+[2026-11-27 15:03:57] Web folder exists: True
+[2026-11-27 15:03:57] HTML exists: True
+[2026-11-27 15:03:57] HTML exists: True
+[2026-11-27 15:03:57] UI asset index.html: C:\Users\nikita\PycharmProjects\poe_trade\web\index.html sha256=1eb9f3132b0e
+[2026-11-27 15:03:57] UI asset index.html: C:\Users\nikita\PycharmProjects\poe_trade\web\index.html sha256=1eb9f3132b0e
+[2026-11-27 15:03:57] UI asset app.js: C:\Users\nikita\PycharmProjects\poe_trade\web\app.js sha256=e4557f934ce1
+[2026-11-27 15:03:57] UI asset app.js: C:\Users\nikita\PycharmProjects\poe_trade\web\app.js sha256=e4557f934ce1
+[2026-11-27 15:03:57] UI asset style.css: C:\Users\nikita\PycharmProjects\poe_trade\web\style.css sha256=e3aaeca8a9cc
+[2026-11-27 15:03:57] UI asset style.css: C:\Users\nikita\PycharmProjects\poe_trade\web\style.css sha256=e3aaeca8a9cc
+[2026-11-27 15:03:57] Background image ready for WebView: C:\Users\nikita\PycharmProjects\poe_trade\web\assets\background.jpg
+[2026-11-27 15:03:57] Background image ready for WebView: C:\Users\nikita\PycharmProjects\poe_trade\web\assets\background.jpg
+[2026-11-27 15:03:57] Opening UI URL with cache-busting revision 5b78ee2f1a04826b
+[2026-11-27 15:03:57] Opening UI URL with cache-busting revision 5b78ee2f1a04826b
+[2026-11-27 15:03:57] WebView debug enabled: 0
+[2026-11-27 15:03:57] WebView debug enabled: 0
+[2026-11-27 15:03:57] pywebview version: unknown
+[2026-11-27 15:03:57] pywebview version: unknown
+[2026-11-27 15:03:57] Importing DesktopBridge...
+[2026-11-27 15:03:57] Importing DesktopBridge...
+[2026-11-27 15:03:57] DesktopBridge initialized
+[2026-11-27 15:03:57] DesktopBridge initialized
+[2026-11-27 15:03:57] Creating window: 1456x880, fullscreen=False
+[2026-11-27 15:03:57] Creating window: 1456x880, fullscreen=False
+[2026-11-27 15:03:57] Window object created; native window reference kept private from JS API
+[2026-11-27 15:03:57] Window object created; native window reference kept private from JS API
+[2026-11-27 15:03:57] Calling webview.start
+[2026-11-27 15:03:57] Calling webview.start
+[2026-11-27 15:03:58] webview.start callback entered (after_loaded)
+[2026-11-27 15:03:58] webview.start callback entered (after_loaded)
+[2026-11-27 15:03:58] Hot reload started (development mode)
+[2026-11-27 15:03:58] Hot reload started (development mode)
+[2026-11-27 15:03:58] FRONTEND: UI startup: pywebviewready event received
+[2026-11-27 15:03:58] FRONTEND: UI startup: UI diagnostic revision=#ui=5b78ee2f1a04826b; refresh font=28px
+[2026-11-27 15:03:58] FRONTEND: UI startup: refreshLicense begin
+[2026-11-27 15:03:58] FRONTEND: get_license_info: begin
+[2026-11-27 15:03:58] FRONTEND: get_license_info: finished in 0.013s
+[2026-11-27 15:03:58] FRONTEND: UI startup: refreshLicense done
+[2026-11-27 15:03:58] FRONTEND: UI startup: get_saved_session begin
+[2026-11-27 15:03:59] FRONTEND: UI startup: get_saved_session done
+[2026-11-27 15:03:59] FRONTEND: UI startup: session populated (value hidden)
+[2026-11-27 15:03:59] FRONTEND: UI startup: loadDictionaries begin
+[2026-11-27 15:03:59] FRONTEND: get_dictionaries: begin
+[2026-11-27 15:03:59] FRONTEND: get_dictionaries: network/data load finished in 0.869s
+[2026-11-27 15:03:59] FRONTEND: get_dictionaries: TradeData.load_all completed
+[2026-11-27 15:03:59] FRONTEND: get_dictionaries: frontend dictionaries prepared
+[2026-11-27 15:04:00] FRONTEND: UI startup: loadDictionaries done
+[2026-11-27 15:04:00] FRONTEND: UI startup: loadPresets begin
+[2026-11-27 15:04:00] FRONTEND: UI startup: loadPresets done
+[2026-11-27 15:04:00] FRONTEND: UI startup: startup sequence completed
+[2026-11-27 15:04:08] webview.start returned; app closing
+[2026-11-27 15:04:08] webview.start returned; app closing
+[2026-11-27 15:04:08] === APP EXIT ===
+[2026-11-27 15:04:08] === APP EXIT ===
+[2026-11-27 15:05:03] === APP START ===
+[2026-11-27 15:05:03] === APP START ===
+[2026-11-27 15:05:03] Python: 3.15.2 (tags/v3.15.2:5e58eaa, Oct 25 2026, 17:27:03) [MSC v.1951 64 bit (AMD64)]
+[2026-11-27 15:05:03] Python: 3.15.2 (tags/v3.15.2:5e58eaa, Oct 25 2026, 17:27:03) [MSC v.1951 64 bit (AMD64)]
+[2026-11-27 15:05:03] Platform: Windows-11-10.0.26300-SP0
+[2026-11-27 15:05:03] Platform: Windows-11-10.0.26300-SP0
+[2026-11-27 15:05:03] Executable: C:\Users\nikita\PycharmProjects\poe_trade\.venv\Scripts\python.exe
+[2026-11-27 15:05:03] Executable: C:\Users\nikita\PycharmProjects\poe_trade\.venv\Scripts\python.exe
+[2026-11-27 15:05:03] Frozen: False
+[2026-11-27 15:05:03] Frozen: False
+[2026-11-27 15:05:03] Root: C:\Users\nikita\PycharmProjects\poe_trade
+[2026-11-27 15:05:03] Root: C:\Users\nikita\PycharmProjects\poe_trade
+[2026-11-27 15:05:03] MEIPASS: None
+[2026-11-27 15:05:03] MEIPASS: None
+[2026-11-27 15:05:03] Web folder exists: True
+[2026-11-27 15:05:03] Web folder exists: True
+[2026-11-27 15:05:03] HTML exists: True
+[2026-11-27 15:05:03] HTML exists: True
+[2026-11-27 15:05:03] UI asset index.html: C:\Users\nikita\PycharmProjects\poe_trade\web\index.html sha256=1eb9f3132b0e
+[2026-11-27 15:05:03] UI asset index.html: C:\Users\nikita\PycharmProjects\poe_trade\web\index.html sha256=1eb9f3132b0e
+[2026-11-27 15:05:03] UI asset app.js: C:\Users\nikita\PycharmProjects\poe_trade\web\app.js sha256=e4557f934ce1
+[2026-11-27 15:05:03] UI asset app.js: C:\Users\nikita\PycharmProjects\poe_trade\web\app.js sha256=e4557f934ce1
+[2026-11-27 15:05:03] UI asset style.css: C:\Users\nikita\PycharmProjects\poe_trade\web\style.css sha256=c14452cab6e7
+[2026-11-27 15:05:03] UI asset style.css: C:\Users\nikita\PycharmProjects\poe_trade\web\style.css sha256=c14452cab6e7
+[2026-11-27 15:05:03] Background image ready for WebView: C:\Users\nikita\PycharmProjects\poe_trade\web\assets\background.jpg
+[2026-11-27 15:05:03] Background image ready for WebView: C:\Users\nikita\PycharmProjects\poe_trade\web\assets\background.jpg
+[2026-11-27 15:05:03] Opening UI URL with cache-busting revision 23cb59011f0594a4
+[2026-11-27 15:05:03] Opening UI URL with cache-busting revision 23cb59011f0594a4
+[2026-11-27 15:05:03] WebView debug enabled: 0
+[2026-11-27 15:05:03] WebView debug enabled: 0
+[2026-11-27 15:05:03] pywebview version: unknown
+[2026-11-27 15:05:03] pywebview version: unknown
+[2026-11-27 15:05:03] Importing DesktopBridge...
+[2026-11-27 15:05:03] Importing DesktopBridge...
+[2026-11-27 15:05:03] DesktopBridge initialized
+[2026-11-27 15:05:03] DesktopBridge initialized
+[2026-11-27 15:05:03] Creating window: 1456x880, fullscreen=False
+[2026-11-27 15:05:03] Creating window: 1456x880, fullscreen=False
+[2026-11-27 15:05:03] Window object created; native window reference kept private from JS API
+[2026-11-27 15:05:03] Window object created; native window reference kept private from JS API
+[2026-11-27 15:05:03] Calling webview.start
+[2026-11-27 15:05:03] Calling webview.start
+[2026-11-27 15:05:04] webview.start callback entered (after_loaded)
+[2026-11-27 15:05:04] webview.start callback entered (after_loaded)
+[2026-11-27 15:05:04] Hot reload started (development mode)
+[2026-11-27 15:05:04] Hot reload started (development mode)
+[2026-11-27 15:05:04] FRONTEND: UI startup: pywebviewready event received
+[2026-11-27 15:05:04] FRONTEND: UI startup: UI diagnostic revision=#ui=23cb59011f0594a4; refresh font=28px
+[2026-11-27 15:05:04] FRONTEND: UI startup: refreshLicense begin
+[2026-11-27 15:05:04] FRONTEND: get_license_info: begin
+[2026-11-27 15:05:04] FRONTEND: get_license_info: finished in 0.009s
+[2026-11-27 15:05:04] FRONTEND: UI startup: refreshLicense done
+[2026-11-27 15:05:04] FRONTEND: UI startup: get_saved_session begin
+[2026-11-27 15:05:04] FRONTEND: UI startup: get_saved_session done
+[2026-11-27 15:05:04] FRONTEND: UI startup: session populated (value hidden)
+[2026-11-27 15:05:04] FRONTEND: UI startup: loadDictionaries begin
+[2026-11-27 15:05:04] FRONTEND: get_dictionaries: begin
+[2026-11-27 15:05:06] FRONTEND: get_dictionaries: network/data load finished in 1.412s
+[2026-11-27 15:05:06] FRONTEND: get_dictionaries: TradeData.load_all completed
+[2026-11-27 15:05:06] FRONTEND: get_dictionaries: frontend dictionaries prepared
+[2026-11-27 15:05:06] FRONTEND: UI startup: loadDictionaries done
+[2026-11-27 15:05:06] FRONTEND: UI startup: loadPresets begin
+[2026-11-27 15:05:06] FRONTEND: UI startup: loadPresets done
+[2026-11-27 15:05:06] FRONTEND: UI startup: startup sequence completed
+[2026-11-27 15:05:10] webview.start returned; app closing
+[2026-11-27 15:05:10] webview.start returned; app closing
+[2026-11-27 15:05:10] === APP EXIT ===
+[2026-11-27 15:05:10] === APP EXIT ===
+[2026-11-27 15:08:03] === APP START ===
+[2026-11-27 15:08:03] === APP START ===
+[2026-11-27 15:08:03] Python: 3.15.2 (tags/v3.15.2:5e58eaa, Oct 25 2026, 17:27:03) [MSC v.1951 64 bit (AMD64)]
+[2026-11-27 15:08:03] Python: 3.15.2 (tags/v3.15.2:5e58eaa, Oct 25 2026, 17:27:03) [MSC v.1951 64 bit (AMD64)]
+[2026-11-27 15:08:03] Platform: Windows-11-10.0.26300-SP0
+[2026-11-27 15:08:03] Platform: Windows-11-10.0.26300-SP0
+[2026-11-27 15:08:03] Executable: C:\Users\nikita\PycharmProjects\poe_trade\.venv\Scripts\python.exe
+[2026-11-27 15:08:03] Executable: C:\Users\nikita\PycharmProjects\poe_trade\.venv\Scripts\python.exe
+[2026-11-27 15:08:03] Frozen: False
+[2026-11-27 15:08:03] Frozen: False
+[2026-11-27 15:08:03] Root: C:\Users\nikita\PycharmProjects\poe_trade
+[2026-11-27 15:08:03] Root: C:\Users\nikita\PycharmProjects\poe_trade
+[2026-11-27 15:08:03] MEIPASS: None
+[2026-11-27 15:08:03] MEIPASS: None
+[2026-11-27 15:08:03] Web folder exists: True
+[2026-11-27 15:08:03] Web folder exists: True
+[2026-11-27 15:08:03] HTML exists: True
+[2026-11-27 15:08:03] HTML exists: True
+[2026-11-27 15:08:03] UI asset index.html: C:\Users\nikita\PycharmProjects\poe_trade\web\index.html sha256=1eb9f3132b0e
+[2026-11-27 15:08:03] UI asset index.html: C:\Users\nikita\PycharmProjects\poe_trade\web\index.html sha256=1eb9f3132b0e
+[2026-11-27 15:08:03] UI asset app.js: C:\Users\nikita\PycharmProjects\poe_trade\web\app.js sha256=2542339fde1b
+[2026-11-27 15:08:03] UI asset app.js: C:\Users\nikita\PycharmProjects\poe_trade\web\app.js sha256=2542339fde1b
+[2026-11-27 15:08:03] UI asset style.css: C:\Users\nikita\PycharmProjects\poe_trade\web\style.css sha256=f39ad06fb6dd
+[2026-11-27 15:08:03] UI asset style.css: C:\Users\nikita\PycharmProjects\poe_trade\web\style.css sha256=f39ad06fb6dd
+[2026-11-27 15:08:03] Background image ready for WebView: C:\Users\nikita\PycharmProjects\poe_trade\web\assets\background.jpg
+[2026-11-27 15:08:03] Background image ready for WebView: C:\Users\nikita\PycharmProjects\poe_trade\web\assets\background.jpg
+[2026-11-27 15:08:03] Opening UI URL with cache-busting revision 59aee7a2d7c31b75
+[2026-11-27 15:08:03] Opening UI URL with cache-busting revision 59aee7a2d7c31b75
+[2026-11-27 15:08:03] WebView debug enabled: 0
+[2026-11-27 15:08:03] WebView debug enabled: 0
+[2026-11-27 15:08:03] pywebview version: unknown
+[2026-11-27 15:08:03] pywebview version: unknown
+[2026-11-27 15:08:03] Importing DesktopBridge...
+[2026-11-27 15:08:03] Importing DesktopBridge...
+[2026-11-27 15:08:03] DesktopBridge initialized
+[2026-11-27 15:08:03] DesktopBridge initialized
+[2026-11-27 15:08:03] Creating window: 1456x880, fullscreen=False
+[2026-11-27 15:08:03] Creating window: 1456x880, fullscreen=False
+[2026-11-27 15:08:03] Window object created; native window reference kept private from JS API
+[2026-11-27 15:08:03] Window object created; native window reference kept private from JS API
+[2026-11-27 15:08:03] Calling webview.start
+[2026-11-27 15:08:03] Calling webview.start
+[2026-11-27 15:08:04] webview.start callback entered (after_loaded)
+[2026-11-27 15:08:04] webview.start callback entered (after_loaded)
+[2026-11-27 15:08:04] Hot reload started (development mode)
+[2026-11-27 15:08:04] Hot reload started (development mode)
+[2026-11-27 15:08:04] FRONTEND: UI startup: pywebviewready event received
+[2026-11-27 15:08:04] FRONTEND: UI startup: UI diagnostic revision=#ui=59aee7a2d7c31b75; CSS=http://127.0.0.1:42001/style.css?v=59aee7a2d7c31b75; refresh=28px/390pxx54px; update=14px/170pxx34px
+[2026-11-27 15:08:04] FRONTEND: UI startup: refreshLicense begin
+[2026-11-27 15:08:04] FRONTEND: get_license_info: begin
+[2026-11-27 15:08:04] FRONTEND: get_license_info: finished in 0.008s
+[2026-11-27 15:08:04] FRONTEND: UI startup: refreshLicense done
+[2026-11-27 15:08:04] FRONTEND: UI startup: get_saved_session begin
+[2026-11-27 15:08:04] FRONTEND: UI startup: get_saved_session done
+[2026-11-27 15:08:04] FRONTEND: UI startup: session populated (value hidden)
+[2026-11-27 15:08:04] FRONTEND: UI startup: loadDictionaries begin
+[2026-11-27 15:08:04] FRONTEND: get_dictionaries: begin
+[2026-11-27 15:08:06] FRONTEND: get_dictionaries: network/data load finished in 1.220s
+[2026-11-27 15:08:06] FRONTEND: get_dictionaries: TradeData.load_all completed
+[2026-11-27 15:08:06] FRONTEND: get_dictionaries: frontend dictionaries prepared
+[2026-11-27 15:08:06] FRONTEND: UI startup: loadDictionaries done
+[2026-11-27 15:08:06] FRONTEND: UI startup: loadPresets begin
+[2026-11-27 15:08:06] FRONTEND: UI startup: loadPresets done
+[2026-11-27 15:08:06] FRONTEND: UI startup: startup sequence completed
+[2026-11-27 15:09:50] FRONTEND: UI startup: pywebviewready event received
+[2026-11-27 15:09:50] FRONTEND: UI startup: UI diagnostic revision=#ui=59aee7a2d7c31b75; CSS=http://127.0.0.1:42001/style.css?v=59aee7a2d7c31b75; refresh=14px/170pxx34px; update=14px/170pxx34px
+[2026-11-27 15:09:50] FRONTEND: UI startup: refreshLicense begin
+[2026-11-27 15:09:50] FRONTEND: get_license_info: begin
+[2026-11-27 15:09:50] FRONTEND: get_license_info: finished in 0.001s
+[2026-11-27 15:09:50] FRONTEND: UI startup: refreshLicense done
+[2026-11-27 15:09:50] FRONTEND: UI startup: get_saved_session begin
+[2026-11-27 15:09:50] FRONTEND: UI startup: get_saved_session done
+[2026-11-27 15:09:50] FRONTEND: UI startup: session populated (value hidden)
+[2026-11-27 15:09:50] FRONTEND: UI startup: loadDictionaries begin
+[2026-11-27 15:09:50] FRONTEND: get_dictionaries: begin
+[2026-11-27 15:09:55] FRONTEND: UI startup: pywebviewready event received
+[2026-11-27 15:09:55] FRONTEND: UI startup: UI diagnostic revision=#ui=59aee7a2d7c31b75; CSS=http://127.0.0.1:42001/style.css?v=59aee7a2d7c31b75; refresh=14px/170pxx34px; update=14px/170pxx34px
+[2026-11-27 15:09:55] FRONTEND: UI startup: refreshLicense begin
+[2026-11-27 15:09:55] FRONTEND: get_license_info: begin
+[2026-11-27 15:09:55] FRONTEND: get_license_info: finished in 0.001s
+[2026-11-27 15:09:55] FRONTEND: UI startup: refreshLicense done
+[2026-11-27 15:09:55] FRONTEND: UI startup: get_saved_session begin
+[2026-11-27 15:09:55] FRONTEND: UI startup: get_saved_session done
+[2026-11-27 15:09:55] FRONTEND: UI startup: session populated (value hidden)
+[2026-11-27 15:09:55] FRONTEND: UI startup: loadDictionaries begin
+[2026-11-27 15:09:55] FRONTEND: get_dictionaries: begin
+[2026-11-27 15:09:56] FRONTEND: get_dictionaries: network/data load finished in 5.410s
+[2026-11-27 15:09:56] FRONTEND: get_dictionaries: TradeData.load_all completed
+[2026-11-27 15:09:56] FRONTEND: get_dictionaries: frontend dictionaries prepared
+[2026-11-27 15:09:56] FRONTEND: get_dictionaries: network/data load finished in 1.027s
+[2026-11-27 15:09:56] FRONTEND: get_dictionaries: TradeData.load_all completed
+[2026-11-27 15:09:56] FRONTEND: get_dictionaries: frontend dictionaries prepared
+[2026-11-27 15:09:56] UNHANDLED PYTHON ERROR: Traceback (most recent call last):
+  File "C:\Users\nikita\AppData\Local\Python\pythoncore-3.15-64\Lib\threading.py", line 1219, in _bootstrap_inner
+    self._context.run(self.run)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\nikita\AppData\Local\Python\pythoncore-3.15-64\Lib\threading.py", line 1161, in run
+    self._target(*self._args, **self._kwargs)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\nikita\PycharmProjects\poe_trade\.venv\Lib\site-packages\webview\util.py", line 264, in _call
+    window.evaluate_js(
+    ~~~~~~~~~~~~~~~~~~^
+        f'window.pywebview._returnValuesCallbacks["{func_name}"]["{value_id}"]({retval})'
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\nikita\PycharmProjects\poe_trade\.venv\Lib\site-packages\webview\window.py", line 49, in wrapper
+    return function(self, *args, **kwargs)
+  File "C:\Users\nikita\PycharmProjects\poe_trade\.venv\Lib\site-packages\webview\window.py", line 503, in evaluate_js
+    raise JavascriptException(result)
+webview.errors.JavascriptException: {'name': 'TypeError', 'stack': 'TypeError: window.pywebview._returnValuesCallbacks.get_dictionaries.7384030062408252 is not a function\n    at eval (eval at <anonymous> (:4:29), <anonymous>:1:80)\n    at <anonymous>:4:29', 'message': 'window.pywebview._returnValuesCallbacks.get_dictionaries.7384030062408252 is not a function'}
+
+[2026-11-27 15:09:56] UNHANDLED PYTHON ERROR: Traceback (most recent call last):
+  File "C:\Users\nikita\AppData\Local\Python\pythoncore-3.15-64\Lib\threading.py", line 1219, in _bootstrap_inner
+    self._context.run(self.run)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\nikita\AppData\Local\Python\pythoncore-3.15-64\Lib\threading.py", line 1161, in run
+    self._target(*self._args, **self._kwargs)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\nikita\PycharmProjects\poe_trade\.venv\Lib\site-packages\webview\util.py", line 264, in _call
+    window.evaluate_js(
+    ~~~~~~~~~~~~~~~~~~^
+        f'window.pywebview._returnValuesCallbacks["{func_name}"]["{value_id}"]({retval})'
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\nikita\PycharmProjects\poe_trade\.venv\Lib\site-packages\webview\window.py", line 49, in wrapper
+    return function(self, *args, **kwargs)
+  File "C:\Users\nikita\PycharmProjects\poe_trade\.venv\Lib\site-packages\webview\window.py", line 503, in evaluate_js
+    raise JavascriptException(result)
+webview.errors.JavascriptException: {'name': 'TypeError', 'stack': 'TypeError: window.pywebview._returnValuesCallbacks.get_dictionaries.7384030062408252 is not a function\n    at eval (eval at <anonymous> (:4:29), <anonymous>:1:80)\n    at <anonymous>:4:29', 'message': 'window.pywebview._returnValuesCallbacks.get_dictionaries.7384030062408252 is not a function'}
+
+Traceback (most recent call last):
+  File "C:\Users\nikita\AppData\Local\Python\pythoncore-3.15-64\Lib\threading.py", line 1219, in _bootstrap_inner
+    self._context.run(self.run)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\nikita\AppData\Local\Python\pythoncore-3.15-64\Lib\threading.py", line 1161, in run
+    self._target(*self._args, **self._kwargs)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\nikita\PycharmProjects\poe_trade\.venv\Lib\site-packages\webview\util.py", line 264, in _call
+    window.evaluate_js(
+    ~~~~~~~~~~~~~~~~~~^
+        f'window.pywebview._returnValuesCallbacks["{func_name}"]["{value_id}"]({retval})'
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\nikita\PycharmProjects\poe_trade\.venv\Lib\site-packages\webview\window.py", line 49, in wrapper
+    return function(self, *args, **kwargs)
+  File "C:\Users\nikita\PycharmProjects\poe_trade\.venv\Lib\site-packages\webview\window.py", line 503, in evaluate_js
+    raise JavascriptException(result)
+webview.errors.JavascriptException: {'name': 'TypeError', 'stack': 'TypeError: window.pywebview._returnValuesCallbacks.get_dictionaries.7384030062408252 is not a function\n    at eval (eval at <anonymous> (:4:29), <anonymous>:1:80)\n    at <anonymous>:4:29', 'message': 'window.pywebview._returnValuesCallbacks.get_dictionaries.7384030062408252 is not a function'}
+[2026-11-27 15:09:56] THREAD CRASH: Thread-41 (_call)
+[2026-11-27 15:09:56] THREAD CRASH: Thread-41 (_call)
+[2026-11-27 15:09:56] FRONTEND: UI startup: loadDictionaries done
+[2026-11-27 15:09:56] FRONTEND: UI startup: loadPresets begin
+[2026-11-27 15:09:56] FRONTEND: UI startup: loadPresets done
+[2026-11-27 15:09:56] FRONTEND: UI startup: startup sequence completed
+[2026-11-27 15:10:00] webview.start returned; app closing
+[2026-11-27 15:10:00] webview.start returned; app closing
+[2026-11-27 15:10:00] === APP EXIT ===
+[2026-11-27 15:10:00] === APP EXIT ===
+[2026-11-27 15:10:08] === APP START ===
+[2026-11-27 15:10:08] === APP START ===
+[2026-11-27 15:10:08] Python: 3.15.2 (tags/v3.15.2:5e58eaa, Oct 25 2026, 17:27:03) [MSC v.1951 64 bit (AMD64)]
+[2026-11-27 15:10:08] Python: 3.15.2 (tags/v3.15.2:5e58eaa, Oct 25 2026, 17:27:03) [MSC v.1951 64 bit (AMD64)]
+[2026-11-27 15:10:08] Platform: Windows-11-10.0.26300-SP0
+[2026-11-27 15:10:08] Platform: Windows-11-10.0.26300-SP0
+[2026-11-27 15:10:08] Executable: C:\Users\nikita\PycharmProjects\poe_trade\.venv\Scripts\python.exe
+[2026-11-27 15:10:08] Executable: C:\Users\nikita\PycharmProjects\poe_trade\.venv\Scripts\python.exe
+[2026-11-27 15:10:08] Frozen: False
+[2026-11-27 15:10:08] Frozen: False
+[2026-11-27 15:10:08] Root: C:\Users\nikita\PycharmProjects\poe_trade
+[2026-11-27 15:10:08] Root: C:\Users\nikita\PycharmProjects\poe_trade
+[2026-11-27 15:10:08] MEIPASS: None
+[2026-11-27 15:10:08] MEIPASS: None
+[2026-11-27 15:10:08] Web folder exists: True
+[2026-11-27 15:10:08] Web folder exists: True
+[2026-11-27 15:10:08] HTML exists: True
+[2026-11-27 15:10:08] HTML exists: True
+[2026-11-27 15:10:08] UI asset index.html: C:\Users\nikita\PycharmProjects\poe_trade\web\index.html sha256=a90477751d15
+[2026-11-27 15:10:08] UI asset index.html: C:\Users\nikita\PycharmProjects\poe_trade\web\index.html sha256=a90477751d15
+[2026-11-27 15:10:08] UI asset app.js: C:\Users\nikita\PycharmProjects\poe_trade\web\app.js sha256=c0fb6136775e
+[2026-11-27 15:10:08] UI asset app.js: C:\Users\nikita\PycharmProjects\poe_trade\web\app.js sha256=c0fb6136775e
+[2026-11-27 15:10:08] UI asset style.css: C:\Users\nikita\PycharmProjects\poe_trade\web\style.css sha256=d1fd98b1763a
+[2026-11-27 15:10:08] UI asset style.css: C:\Users\nikita\PycharmProjects\poe_trade\web\style.css sha256=d1fd98b1763a
+[2026-11-27 15:10:08] Background image ready for WebView: C:\Users\nikita\PycharmProjects\poe_trade\web\assets\background.jpg
+[2026-11-27 15:10:08] Background image ready for WebView: C:\Users\nikita\PycharmProjects\poe_trade\web\assets\background.jpg
+[2026-11-27 15:10:08] Opening UI URL with cache-busting revision 434ba47e9cda027e
+[2026-11-27 15:10:08] Opening UI URL with cache-busting revision 434ba47e9cda027e
+[2026-11-27 15:10:08] WebView debug enabled: 0
+[2026-11-27 15:10:08] WebView debug enabled: 0
+[2026-11-27 15:10:08] pywebview version: unknown
+[2026-11-27 15:10:08] pywebview version: unknown
+[2026-11-27 15:10:08] Importing DesktopBridge...
+[2026-11-27 15:10:08] Importing DesktopBridge...
+[2026-11-27 15:10:08] DesktopBridge initialized
+[2026-11-27 15:10:08] DesktopBridge initialized
+[2026-11-27 15:10:08] Creating window: 1456x880, fullscreen=False
+[2026-11-27 15:10:08] Creating window: 1456x880, fullscreen=False
+[2026-11-27 15:10:08] Window object created; native window reference kept private from JS API
+[2026-11-27 15:10:08] Window object created; native window reference kept private from JS API
+[2026-11-27 15:10:08] Calling webview.start
+[2026-11-27 15:10:08] Calling webview.start
+[2026-11-27 15:10:09] webview.start callback entered (after_loaded)
+[2026-11-27 15:10:09] webview.start callback entered (after_loaded)
+[2026-11-27 15:10:09] Hot reload started (development mode)
+[2026-11-27 15:10:09] Hot reload started (development mode)
+[2026-11-27 15:10:09] FRONTEND: UI startup: pywebviewready event received
+[2026-11-27 15:10:09] FRONTEND: UI startup: UI diagnostic revision=#ui=434ba47e9cda027e; CSS=http://127.0.0.1:42001/style.css?v=434ba47e9cda027e; refresh=rgb(237, 242, 247)/14px/175.475pxx34px; update=14px/170pxx34px
+[2026-11-27 15:10:09] FRONTEND: UI startup: refreshLicense begin
+[2026-11-27 15:10:09] FRONTEND: get_license_info: begin
+[2026-11-27 15:10:09] FRONTEND: get_license_info: finished in 0.008s
+[2026-11-27 15:10:09] FRONTEND: UI startup: refreshLicense done
+[2026-11-27 15:10:09] FRONTEND: UI startup: get_saved_session begin
+[2026-11-27 15:10:09] FRONTEND: UI startup: get_saved_session done
+[2026-11-27 15:10:09] FRONTEND: UI startup: session populated (value hidden)
+[2026-11-27 15:10:09] FRONTEND: UI startup: loadDictionaries begin
+[2026-11-27 15:10:09] FRONTEND: get_dictionaries: begin
+[2026-11-27 15:10:11] FRONTEND: get_dictionaries: network/data load finished in 1.240s
+[2026-11-27 15:10:11] FRONTEND: get_dictionaries: TradeData.load_all completed
+[2026-11-27 15:10:11] FRONTEND: get_dictionaries: frontend dictionaries prepared
+[2026-11-27 15:10:11] FRONTEND: UI startup: loadDictionaries done
+[2026-11-27 15:10:11] FRONTEND: UI startup: loadPresets begin
+[2026-11-27 15:10:11] FRONTEND: UI startup: loadPresets done
+[2026-11-27 15:10:11] FRONTEND: UI startup: startup sequence completed
+[2026-11-27 15:15:04] webview.start returned; app closing
+[2026-11-27 15:15:04] webview.start returned; app closing
+[2026-11-27 15:15:04] === APP EXIT ===
+[2026-11-27 15:15:04] === APP EXIT ===
+[2026-11-27 15:15:55] === APP START ===
+[2026-11-27 15:15:55] === APP START ===
+[2026-11-27 15:15:55] Python: 3.15.2 (tags/v3.15.2:5e58eaa, Oct 25 2026, 17:27:03) [MSC v.1951 64 bit (AMD64)]
+[2026-11-27 15:15:55] Python: 3.15.2 (tags/v3.15.2:5e58eaa, Oct 25 2026, 17:27:03) [MSC v.1951 64 bit (AMD64)]
+[2026-11-27 15:15:55] Platform: Windows-11-10.0.26300-SP0
+[2026-11-27 15:15:55] Platform: Windows-11-10.0.26300-SP0
+[2026-11-27 15:15:55] Executable: C:\Users\nikita\PycharmProjects\poe_trade\.venv\Scripts\python.exe
+[2026-11-27 15:15:55] Executable: C:\Users\nikita\PycharmProjects\poe_trade\.venv\Scripts\python.exe
+[2026-11-27 15:15:55] Frozen: False
+[2026-11-27 15:15:55] Frozen: False
+[2026-11-27 15:15:55] Root: C:\Users\nikita\PycharmProjects\poe_trade
+[2026-11-27 15:15:55] Root: C:\Users\nikita\PycharmProjects\poe_trade
+[2026-11-27 15:15:55] MEIPASS: None
+[2026-11-27 15:15:55] MEIPASS: None
+[2026-11-27 15:15:55] Web folder exists: True
+[2026-11-27 15:15:55] Web folder exists: True
+[2026-11-27 15:15:55] HTML exists: True
+[2026-11-27 15:15:55] HTML exists: True
+[2026-11-27 15:15:55] UI asset index.html: C:\Users\nikita\PycharmProjects\poe_trade\web\index.html sha256=e2fe2e40bd0a
+[2026-11-27 15:15:55] UI asset index.html: C:\Users\nikita\PycharmProjects\poe_trade\web\index.html sha256=e2fe2e40bd0a
+[2026-11-27 15:15:55] UI asset app.js: C:\Users\nikita\PycharmProjects\poe_trade\web\app.js sha256=c0fb6136775e
+[2026-11-27 15:15:55] UI asset app.js: C:\Users\nikita\PycharmProjects\poe_trade\web\app.js sha256=c0fb6136775e
+[2026-11-27 15:15:55] UI asset style.css: C:\Users\nikita\PycharmProjects\poe_trade\web\style.css sha256=d1fd98b1763a
+[2026-11-27 15:15:55] UI asset style.css: C:\Users\nikita\PycharmProjects\poe_trade\web\style.css sha256=d1fd98b1763a
+[2026-11-27 15:15:55] Background image ready for WebView: C:\Users\nikita\PycharmProjects\poe_trade\web\assets\background.jpg
+[2026-11-27 15:15:55] Background image ready for WebView: C:\Users\nikita\PycharmProjects\poe_trade\web\assets\background.jpg
+[2026-11-27 15:15:55] Opening UI URL with cache-busting revision 9ca4e2a144674604
+[2026-11-27 15:15:55] Opening UI URL with cache-busting revision 9ca4e2a144674604
+[2026-11-27 15:15:55] WebView debug enabled: 0
+[2026-11-27 15:15:55] WebView debug enabled: 0
+[2026-11-27 15:15:55] pywebview version: unknown
+[2026-11-27 15:15:55] pywebview version: unknown
+[2026-11-27 15:15:55] Importing DesktopBridge...
+[2026-11-27 15:15:55] Importing DesktopBridge...
+[2026-11-27 15:15:55] DesktopBridge initialized
+[2026-11-27 15:15:55] DesktopBridge initialized
+[2026-11-27 15:15:55] Creating window: 1456x880, fullscreen=False
+[2026-11-27 15:15:55] Creating window: 1456x880, fullscreen=False
+[2026-11-27 15:15:55] Window object created; native window reference kept private from JS API
+[2026-11-27 15:15:55] Window object created; native window reference kept private from JS API
+[2026-11-27 15:15:55] Calling webview.start
+[2026-11-27 15:15:55] Calling webview.start
+[2026-11-27 15:15:56] webview.start callback entered (after_loaded)
+[2026-11-27 15:15:56] webview.start callback entered (after_loaded)
+[2026-11-27 15:15:56] Hot reload started (development mode)
+[2026-11-27 15:15:56] Hot reload started (development mode)
+[2026-11-27 15:15:57] FRONTEND: UI startup: pywebviewready event received
+[2026-11-27 15:15:57] FRONTEND: UI startup: UI diagnostic revision=#ui=9ca4e2a144674604; CSS=http://127.0.0.1:42001/style.css?v=9ca4e2a144674604; refresh=rgb(237, 242, 247)/14px/175.475pxx34px; update=14px/170pxx34px
+[2026-11-27 15:15:57] FRONTEND: UI startup: refreshLicense begin
+[2026-11-27 15:15:57] FRONTEND: get_license_info: begin
+[2026-11-27 15:15:57] FRONTEND: get_license_info: finished in 0.012s
+[2026-11-27 15:15:57] FRONTEND: UI startup: refreshLicense done
+[2026-11-27 15:15:57] FRONTEND: UI startup: get_saved_session begin
+[2026-11-27 15:15:57] FRONTEND: UI startup: get_saved_session done
+[2026-11-27 15:15:57] FRONTEND: UI startup: session populated (value hidden)
+[2026-11-27 15:15:57] FRONTEND: UI startup: loadDictionaries begin
+[2026-11-27 15:15:57] FRONTEND: get_dictionaries: begin
+[2026-11-27 15:15:59] FRONTEND: get_dictionaries: network/data load finished in 1.847s
+[2026-11-27 15:15:59] FRONTEND: get_dictionaries: TradeData.load_all completed
+[2026-11-27 15:15:59] FRONTEND: get_dictionaries: frontend dictionaries prepared
+[2026-11-27 15:15:59] FRONTEND: UI startup: loadDictionaries done
+[2026-11-27 15:15:59] FRONTEND: UI startup: loadPresets begin
+[2026-11-27 15:15:59] FRONTEND: UI startup: loadPresets done
+[2026-11-27 15:15:59] FRONTEND: UI startup: startup sequence completed
+[2026-11-27 15:18:22] webview.start returned; app closing
+[2026-11-27 15:18:22] webview.start returned; app closing
+[2026-11-27 15:18:22] === APP EXIT ===
+[2026-11-27 15:18:22] === APP EXIT ===
+[2026-11-27 15:18:29] === APP START ===
+[2026-11-27 15:18:29] === APP START ===
+[2026-11-27 15:18:29] Python: 3.15.2 (tags/v3.15.2:5e58eaa, Oct 25 2026, 17:27:03) [MSC v.1951 64 bit (AMD64)]
+[2026-11-27 15:18:29] Python: 3.15.2 (tags/v3.15.2:5e58eaa, Oct 25 2026, 17:27:03) [MSC v.1951 64 bit (AMD64)]
+[2026-11-27 15:18:29] Platform: Windows-11-10.0.26300-SP0
+[2026-11-27 15:18:29] Platform: Windows-11-10.0.26300-SP0
+[2026-11-27 15:18:29] Executable: C:\Users\nikita\PycharmProjects\poe_trade\.venv\Scripts\python.exe
+[2026-11-27 15:18:29] Executable: C:\Users\nikita\PycharmProjects\poe_trade\.venv\Scripts\python.exe
+[2026-11-27 15:18:29] Frozen: False
+[2026-11-27 15:18:29] Frozen: False
+[2026-11-27 15:18:29] Root: C:\Users\nikita\PycharmProjects\poe_trade
+[2026-11-27 15:18:29] Root: C:\Users\nikita\PycharmProjects\poe_trade
+[2026-11-27 15:18:29] MEIPASS: None
+[2026-11-27 15:18:29] MEIPASS: None
+[2026-11-27 15:18:29] Web folder exists: True
+[2026-11-27 15:18:29] Web folder exists: True
+[2026-11-27 15:18:29] HTML exists: True
+[2026-11-27 15:18:29] HTML exists: True
+[2026-11-27 15:18:29] UI asset index.html: C:\Users\nikita\PycharmProjects\poe_trade\web\index.html sha256=e2fe2e40bd0a
+[2026-11-27 15:18:29] UI asset index.html: C:\Users\nikita\PycharmProjects\poe_trade\web\index.html sha256=e2fe2e40bd0a
+[2026-11-27 15:18:29] UI asset app.js: C:\Users\nikita\PycharmProjects\poe_trade\web\app.js sha256=c0fb6136775e
+[2026-11-27 15:18:29] UI asset app.js: C:\Users\nikita\PycharmProjects\poe_trade\web\app.js sha256=c0fb6136775e
+[2026-11-27 15:18:29] UI asset style.css: C:\Users\nikita\PycharmProjects\poe_trade\web\style.css sha256=eb2a1a8522d9
+[2026-11-27 15:18:29] UI asset style.css: C:\Users\nikita\PycharmProjects\poe_trade\web\style.css sha256=eb2a1a8522d9
+[2026-11-27 15:18:29] Background image ready for WebView: C:\Users\nikita\PycharmProjects\poe_trade\web\assets\background.jpg
+[2026-11-27 15:18:29] Background image ready for WebView: C:\Users\nikita\PycharmProjects\poe_trade\web\assets\background.jpg
+[2026-11-27 15:18:29] Opening UI URL with cache-busting revision 2212307e1909714b
+[2026-11-27 15:18:29] Opening UI URL with cache-busting revision 2212307e1909714b
+[2026-11-27 15:18:29] WebView debug enabled: 0
+[2026-11-27 15:18:29] WebView debug enabled: 0
+[2026-11-27 15:18:29] pywebview version: unknown
+[2026-11-27 15:18:29] pywebview version: unknown
+[2026-11-27 15:18:29] Importing DesktopBridge...
+[2026-11-27 15:18:29] Importing DesktopBridge...
+[2026-11-27 15:18:29] DesktopBridge initialized
+[2026-11-27 15:18:29] DesktopBridge initialized
+[2026-11-27 15:18:29] Creating window: 1456x880, fullscreen=False
+[2026-11-27 15:18:29] Creating window: 1456x880, fullscreen=False
+[2026-11-27 15:18:29] Window object created; native window reference kept private from JS API
+[2026-11-27 15:18:29] Window object created; native window reference kept private from JS API
+[2026-11-27 15:18:29] Calling webview.start
+[2026-11-27 15:18:29] Calling webview.start
+[2026-11-27 15:18:30] webview.start callback entered (after_loaded)
+[2026-11-27 15:18:30] webview.start callback entered (after_loaded)
+[2026-11-27 15:18:30] Hot reload started (development mode)
+[2026-11-27 15:18:30] Hot reload started (development mode)
+[2026-11-27 15:18:30] FRONTEND: UI startup: pywebviewready event received
+[2026-11-27 15:18:30] FRONTEND: UI startup: UI diagnostic revision=#ui=2212307e1909714b; CSS=http://127.0.0.1:42001/style.css?v=2212307e1909714b; refresh=rgb(237, 242, 247)/14px/175.475pxx34px; update=14px/170pxx34px
+[2026-11-27 15:18:30] FRONTEND: UI startup: refreshLicense begin
+[2026-11-27 15:18:30] FRONTEND: get_license_info: begin
+[2026-11-27 15:18:30] FRONTEND: get_license_info: finished in 0.009s
+[2026-11-27 15:18:30] FRONTEND: UI startup: refreshLicense done
+[2026-11-27 15:18:30] FRONTEND: UI startup: get_saved_session begin
+[2026-11-27 15:18:30] FRONTEND: UI startup: get_saved_session done
+[2026-11-27 15:18:30] FRONTEND: UI startup: session populated (value hidden)
+[2026-11-27 15:18:30] FRONTEND: UI startup: loadDictionaries begin
+[2026-11-27 15:18:30] FRONTEND: get_dictionaries: begin
+[2026-11-27 15:18:32] FRONTEND: get_dictionaries: network/data load finished in 1.495s
+[2026-11-27 15:18:32] FRONTEND: get_dictionaries: TradeData.load_all completed
+[2026-11-27 15:18:32] FRONTEND: get_dictionaries: frontend dictionaries prepared
+[2026-11-27 15:18:32] FRONTEND: UI startup: loadDictionaries done
+[2026-11-27 15:18:32] FRONTEND: UI startup: loadPresets begin
+[2026-11-27 15:18:32] FRONTEND: UI startup: loadPresets done
+[2026-11-27 15:18:32] FRONTEND: UI startup: startup sequence completed
+[2026-11-27 15:21:18] webview.start returned; app closing
+[2026-11-27 15:21:18] webview.start returned; app closing
+[2026-11-27 15:21:18] === APP EXIT ===
+[2026-11-27 15:21:18] === APP EXIT ===
+[2026-11-27 15:21:51] === APP START ===
+[2026-11-27 15:21:51] === APP START ===
+[2026-11-27 15:21:51] Python: 3.15.2 (tags/v3.15.2:5e58eaa, Oct 25 2026, 17:27:03) [MSC v.1951 64 bit (AMD64)]
+[2026-11-27 15:21:51] Python: 3.15.2 (tags/v3.15.2:5e58eaa, Oct 25 2026, 17:27:03) [MSC v.1951 64 bit (AMD64)]
+[2026-11-27 15:21:51] Platform: Windows-11-10.0.26300-SP0
+[2026-11-27 15:21:51] Platform: Windows-11-10.0.26300-SP0
+[2026-11-27 15:21:51] Executable: C:\Users\nikita\PycharmProjects\poe_trade\.venv\Scripts\python.exe
+[2026-11-27 15:21:51] Executable: C:\Users\nikita\PycharmProjects\poe_trade\.venv\Scripts\python.exe
+[2026-11-27 15:21:51] Frozen: False
+[2026-11-27 15:21:51] Frozen: False
+[2026-11-27 15:21:51] Root: C:\Users\nikita\PycharmProjects\poe_trade
+[2026-11-27 15:21:51] Root: C:\Users\nikita\PycharmProjects\poe_trade
+[2026-11-27 15:21:51] MEIPASS: None
+[2026-11-27 15:21:51] MEIPASS: None
+[2026-11-27 15:21:51] Web folder exists: True
+[2026-11-27 15:21:51] Web folder exists: True
+[2026-11-27 15:21:51] HTML exists: True
+[2026-11-27 15:21:51] HTML exists: True
+[2026-11-27 15:21:51] UI asset index.html: C:\Users\nikita\PycharmProjects\poe_trade\web\index.html sha256=e2fe2e40bd0a
+[2026-11-27 15:21:51] UI asset index.html: C:\Users\nikita\PycharmProjects\poe_trade\web\index.html sha256=e2fe2e40bd0a
+[2026-11-27 15:21:51] UI asset app.js: C:\Users\nikita\PycharmProjects\poe_trade\web\app.js sha256=c0fb6136775e
+[2026-11-27 15:21:51] UI asset app.js: C:\Users\nikita\PycharmProjects\poe_trade\web\app.js sha256=c0fb6136775e
+[2026-11-27 15:21:51] UI asset style.css: C:\Users\nikita\PycharmProjects\poe_trade\web\style.css sha256=eb2a1a8522d9
+[2026-11-27 15:21:51] UI asset style.css: C:\Users\nikita\PycharmProjects\poe_trade\web\style.css sha256=eb2a1a8522d9
+[2026-11-27 15:21:51] Background image not found: C:\Users\nikita\PycharmProjects\poe_trade\assets\background.jpg
+[2026-11-27 15:21:51] Background image not found: C:\Users\nikita\PycharmProjects\poe_trade\assets\background.jpg
+[2026-11-27 15:21:51] Opening UI URL with cache-busting revision 2212307e1909714b
+[2026-11-27 15:21:51] Opening UI URL with cache-busting revision 2212307e1909714b
+[2026-11-27 15:21:51] WebView debug enabled: 0
+[2026-11-27 15:21:51] WebView debug enabled: 0
+[2026-11-27 15:21:51] pywebview version: unknown
+[2026-11-27 15:21:51] pywebview version: unknown
+[2026-11-27 15:21:51] Importing DesktopBridge...
+[2026-11-27 15:21:51] Importing DesktopBridge...
+[2026-11-27 15:21:51] DesktopBridge initialized
+[2026-11-27 15:21:51] DesktopBridge initialized
+[2026-11-27 15:21:51] Creating window: 1456x880, fullscreen=False
+[2026-11-27 15:21:51] Creating window: 1456x880, fullscreen=False
+[2026-11-27 15:21:51] Window object created; native window reference kept private from JS API
+[2026-11-27 15:21:51] Window object created; native window reference kept private from JS API
+[2026-11-27 15:21:51] Calling webview.start
+[2026-11-27 15:21:51] Calling webview.start
+[2026-11-27 15:21:52] webview.start callback entered (after_loaded)
+[2026-11-27 15:21:52] webview.start callback entered (after_loaded)
+[2026-11-27 15:21:52] Hot reload started (development mode)
+[2026-11-27 15:21:52] Hot reload started (development mode)
+[2026-11-27 15:21:52] FRONTEND: UI startup: pywebviewready event received
+[2026-11-27 15:21:52] FRONTEND: UI startup: UI diagnostic revision=#ui=2212307e1909714b; CSS=http://127.0.0.1:42001/style.css?v=2212307e1909714b; refresh=rgb(237, 242, 247)/14px/175.475pxx34px; update=14px/170pxx34px
+[2026-11-27 15:21:52] FRONTEND: UI startup: refreshLicense begin
+[2026-11-27 15:21:52] FRONTEND: get_license_info: begin
+[2026-11-27 15:21:52] FRONTEND: get_license_info: finished in 0.009s
+[2026-11-27 15:21:52] FRONTEND: UI startup: refreshLicense done
+[2026-11-27 15:21:52] FRONTEND: UI startup: get_saved_session begin
+[2026-11-27 15:21:52] FRONTEND: UI startup: get_saved_session done
+[2026-11-27 15:21:52] FRONTEND: UI startup: session populated (value hidden)
+[2026-11-27 15:21:52] FRONTEND: UI startup: loadDictionaries begin
+[2026-11-27 15:21:52] FRONTEND: get_dictionaries: begin
+[2026-11-27 15:21:53] FRONTEND: get_dictionaries: network/data load finished in 0.949s
+[2026-11-27 15:21:53] FRONTEND: get_dictionaries: TradeData.load_all completed
+[2026-11-27 15:21:53] FRONTEND: get_dictionaries: frontend dictionaries prepared
+[2026-11-27 15:21:53] FRONTEND: UI startup: loadDictionaries done
+[2026-11-27 15:21:53] FRONTEND: UI startup: loadPresets begin
+[2026-11-27 15:21:53] FRONTEND: UI startup: loadPresets done
+[2026-11-27 15:21:53] FRONTEND: UI startup: startup sequence completed
+[2026-11-27 15:21:56] webview.start returned; app closing
+[2026-11-27 15:21:56] webview.start returned; app closing
+[2026-11-27 15:21:56] === APP EXIT ===
+[2026-11-27 15:21:56] === APP EXIT ===
+[2026-11-27 15:22:05] === APP START ===
+[2026-11-27 15:22:05] === APP START ===
+[2026-11-27 15:22:05] Python: 3.15.2 (tags/v3.15.2:5e58eaa, Oct 25 2026, 17:27:03) [MSC v.1951 64 bit (AMD64)]
+[2026-11-27 15:22:05] Python: 3.15.2 (tags/v3.15.2:5e58eaa, Oct 25 2026, 17:27:03) [MSC v.1951 64 bit (AMD64)]
+[2026-11-27 15:22:05] Platform: Windows-11-10.0.26300-SP0
+[2026-11-27 15:22:05] Platform: Windows-11-10.0.26300-SP0
+[2026-11-27 15:22:05] Executable: C:\Users\nikita\PycharmProjects\poe_trade\.venv\Scripts\python.exe
+[2026-11-27 15:22:05] Executable: C:\Users\nikita\PycharmProjects\poe_trade\.venv\Scripts\python.exe
+[2026-11-27 15:22:05] Frozen: False
+[2026-11-27 15:22:05] Frozen: False
+[2026-11-27 15:22:05] Root: C:\Users\nikita\PycharmProjects\poe_trade
+[2026-11-27 15:22:05] Root: C:\Users\nikita\PycharmProjects\poe_trade
+[2026-11-27 15:22:05] MEIPASS: None
+[2026-11-27 15:22:05] MEIPASS: None
+[2026-11-27 15:22:05] Web folder exists: True
+[2026-11-27 15:22:05] Web folder exists: True
+[2026-11-27 15:22:05] HTML exists: True
+[2026-11-27 15:22:05] HTML exists: True
+[2026-11-27 15:22:05] UI asset index.html: C:\Users\nikita\PycharmProjects\poe_trade\web\index.html sha256=e2fe2e40bd0a
+[2026-11-27 15:22:05] UI asset index.html: C:\Users\nikita\PycharmProjects\poe_trade\web\index.html sha256=e2fe2e40bd0a
+[2026-11-27 15:22:05] UI asset app.js: C:\Users\nikita\PycharmProjects\poe_trade\web\app.js sha256=c0fb6136775e
+[2026-11-27 15:22:05] UI asset app.js: C:\Users\nikita\PycharmProjects\poe_trade\web\app.js sha256=c0fb6136775e
+[2026-11-27 15:22:05] UI asset style.css: C:\Users\nikita\PycharmProjects\poe_trade\web\style.css sha256=eb2a1a8522d9
+[2026-11-27 15:22:05] UI asset style.css: C:\Users\nikita\PycharmProjects\poe_trade\web\style.css sha256=eb2a1a8522d9
+[2026-11-27 15:22:05] Background image not found: C:\Users\nikita\PycharmProjects\poe_trade\assets\background.jpg
+[2026-11-27 15:22:05] Background image not found: C:\Users\nikita\PycharmProjects\poe_trade\assets\background.jpg
+[2026-11-27 15:22:05] Opening UI URL with cache-busting revision 2212307e1909714b
+[2026-11-27 15:22:05] Opening UI URL with cache-busting revision 2212307e1909714b
+[2026-11-27 15:22:05] WebView debug enabled: 0
+[2026-11-27 15:22:05] WebView debug enabled: 0
+[2026-11-27 15:22:05] pywebview version: unknown
+[2026-11-27 15:22:05] pywebview version: unknown
+[2026-11-27 15:22:05] Importing DesktopBridge...
+[2026-11-27 15:22:05] Importing DesktopBridge...
+[2026-11-27 15:22:05] DesktopBridge initialized
+[2026-11-27 15:22:05] DesktopBridge initialized
+[2026-11-27 15:22:05] Creating window: 1456x880, fullscreen=False
+[2026-11-27 15:22:05] Creating window: 1456x880, fullscreen=False
+[2026-11-27 15:22:05] Window object created; native window reference kept private from JS API
+[2026-11-27 15:22:05] Window object created; native window reference kept private from JS API
+[2026-11-27 15:22:05] Calling webview.start
+[2026-11-27 15:22:05] Calling webview.start
+[2026-11-27 15:22:05] webview.start callback entered (after_loaded)
+[2026-11-27 15:22:05] webview.start callback entered (after_loaded)
+[2026-11-27 15:22:05] Hot reload started (development mode)
+[2026-11-27 15:22:05] Hot reload started (development mode)
+[2026-11-27 15:22:06] FRONTEND: UI startup: pywebviewready event received
+[2026-11-27 15:22:06] FRONTEND: UI startup: UI diagnostic revision=#ui=2212307e1909714b; CSS=http://127.0.0.1:42001/style.css?v=2212307e1909714b; refresh=rgb(237, 242, 247)/14px/175.475pxx34px; update=14px/170pxx34px
+[2026-11-27 15:22:06] FRONTEND: UI startup: refreshLicense begin
+[2026-11-27 15:22:06] FRONTEND: get_license_info: begin
+[2026-11-27 15:22:06] FRONTEND: get_license_info: finished in 0.008s
+[2026-11-27 15:22:06] FRONTEND: UI startup: refreshLicense done
+[2026-11-27 15:22:06] FRONTEND: UI startup: get_saved_session begin
+[2026-11-27 15:22:06] FRONTEND: UI startup: get_saved_session done
+[2026-11-27 15:22:06] FRONTEND: UI startup: session populated (value hidden)
+[2026-11-27 15:22:06] FRONTEND: UI startup: loadDictionaries begin
+[2026-11-27 15:22:06] FRONTEND: get_dictionaries: begin
+[2026-11-27 15:22:08] FRONTEND: get_dictionaries: network/data load finished in 1.677s
+[2026-11-27 15:22:08] FRONTEND: get_dictionaries: TradeData.load_all completed
+[2026-11-27 15:22:08] FRONTEND: get_dictionaries: frontend dictionaries prepared
+[2026-11-27 15:22:08] FRONTEND: UI startup: loadDictionaries done
+[2026-11-27 15:22:08] FRONTEND: UI startup: loadPresets begin
+[2026-11-27 15:22:08] FRONTEND: UI startup: loadPresets done
+[2026-11-27 15:22:08] FRONTEND: UI startup: startup sequence completed
+[2026-11-27 15:22:20] webview.start returned; app closing
+[2026-11-27 15:22:20] webview.start returned; app closing
+[2026-11-27 15:22:20] === APP EXIT ===
+[2026-11-27 15:22:20] === APP EXIT ===
+[2026-11-27 15:24:45] === APP START ===
+[2026-11-27 15:24:45] === APP START ===
+[2026-11-27 15:24:45] Python: 3.15.2 (tags/v3.15.2:5e58eaa, Oct 25 2026, 17:27:03) [MSC v.1951 64 bit (AMD64)]
+[2026-11-27 15:24:45] Python: 3.15.2 (tags/v3.15.2:5e58eaa, Oct 25 2026, 17:27:03) [MSC v.1951 64 bit (AMD64)]
+[2026-11-27 15:24:45] Platform: Windows-11-10.0.26300-SP0
+[2026-11-27 15:24:45] Platform: Windows-11-10.0.26300-SP0
+[2026-11-27 15:24:45] Executable: C:\Users\nikita\PycharmProjects\poe_trade\.venv\Scripts\python.exe
+[2026-11-27 15:24:45] Executable: C:\Users\nikita\PycharmProjects\poe_trade\.venv\Scripts\python.exe
+[2026-11-27 15:24:45] Frozen: False
+[2026-11-27 15:24:45] Frozen: False
+[2026-11-27 15:24:45] Root: C:\Users\nikita\PycharmProjects\poe_trade
+[2026-11-27 15:24:45] Root: C:\Users\nikita\PycharmProjects\poe_trade
+[2026-11-27 15:24:45] MEIPASS: None
+[2026-11-27 15:24:45] MEIPASS: None
+[2026-11-27 15:24:45] Web folder exists: True
+[2026-11-27 15:24:45] Web folder exists: True
+[2026-11-27 15:24:45] HTML exists: True
+[2026-11-27 15:24:45] HTML exists: True
+[2026-11-27 15:24:45] UI asset index.html: C:\Users\nikita\PycharmProjects\poe_trade\web\index.html sha256=e2fe2e40bd0a
+[2026-11-27 15:24:45] UI asset index.html: C:\Users\nikita\PycharmProjects\poe_trade\web\index.html sha256=e2fe2e40bd0a
+[2026-11-27 15:24:45] UI asset app.js: C:\Users\nikita\PycharmProjects\poe_trade\web\app.js sha256=c0fb6136775e
+[2026-11-27 15:24:45] UI asset app.js: C:\Users\nikita\PycharmProjects\poe_trade\web\app.js sha256=c0fb6136775e
+[2026-11-27 15:24:45] UI asset style.css: C:\Users\nikita\PycharmProjects\poe_trade\web\style.css sha256=eb2a1a8522d9
+[2026-11-27 15:24:45] UI asset style.css: C:\Users\nikita\PycharmProjects\poe_trade\web\style.css sha256=eb2a1a8522d9
+[2026-11-27 15:24:45] Background image not found: C:\Users\nikita\PycharmProjects\poe_trade\assets\background.jpg
+[2026-11-27 15:24:45] Background image not found: C:\Users\nikita\PycharmProjects\poe_trade\assets\background.jpg
+[2026-11-27 15:24:45] Opening UI URL with cache-busting revision 2212307e1909714b
+[2026-11-27 15:24:45] Opening UI URL with cache-busting revision 2212307e1909714b
+[2026-11-27 15:24:45] WebView debug enabled: 0
+[2026-11-27 15:24:45] WebView debug enabled: 0
+[2026-11-27 15:24:46] pywebview version: unknown
+[2026-11-27 15:24:46] pywebview version: unknown
+[2026-11-27 15:24:46] Importing DesktopBridge...
+[2026-11-27 15:24:46] Importing DesktopBridge...
+[2026-11-27 15:24:46] DesktopBridge initialized
+[2026-11-27 15:24:46] DesktopBridge initialized
+[2026-11-27 15:24:46] Creating window: 1456x880, fullscreen=False
+[2026-11-27 15:24:46] Creating window: 1456x880, fullscreen=False
+[2026-11-27 15:24:46] Window object created; native window reference kept private from JS API
+[2026-11-27 15:24:46] Window object created; native window reference kept private from JS API
+[2026-11-27 15:24:46] Calling webview.start
+[2026-11-27 15:24:46] Calling webview.start
+[2026-11-27 15:24:46] webview.start callback entered (after_loaded)
+[2026-11-27 15:24:46] webview.start callback entered (after_loaded)
+[2026-11-27 15:24:46] Hot reload started (development mode)
+[2026-11-27 15:24:46] Hot reload started (development mode)
+[2026-11-27 15:24:47] FRONTEND: UI startup: pywebviewready event received
+[2026-11-27 15:24:47] FRONTEND: UI startup: UI diagnostic revision=#ui=2212307e1909714b; CSS=http://127.0.0.1:42001/style.css?v=2212307e1909714b; refresh=rgb(237, 242, 247)/14px/175.475pxx34px; update=14px/170pxx34px
+[2026-11-27 15:24:47] FRONTEND: UI startup: refreshLicense begin
+[2026-11-27 15:24:47] FRONTEND: get_license_info: begin
+[2026-11-27 15:24:47] FRONTEND: get_license_info: finished in 0.008s
+[2026-11-27 15:24:47] FRONTEND: UI startup: refreshLicense done
+[2026-11-27 15:24:47] FRONTEND: UI startup: get_saved_session begin
+[2026-11-27 15:24:47] FRONTEND: UI startup: get_saved_session done
+[2026-11-27 15:24:47] FRONTEND: UI startup: session populated (value hidden)
+[2026-11-27 15:24:47] FRONTEND: UI startup: loadDictionaries begin
+[2026-11-27 15:24:47] FRONTEND: get_dictionaries: begin
+[2026-11-27 15:24:48] FRONTEND: get_dictionaries: network/data load finished in 1.396s
+[2026-11-27 15:24:48] FRONTEND: get_dictionaries: TradeData.load_all completed
+[2026-11-27 15:24:48] FRONTEND: get_dictionaries: frontend dictionaries prepared
+[2026-11-27 15:24:48] FRONTEND: UI startup: loadDictionaries done
+[2026-11-27 15:24:48] FRONTEND: UI startup: loadPresets begin
+[2026-11-27 15:24:48] FRONTEND: UI startup: loadPresets done
+[2026-11-27 15:24:48] FRONTEND: UI startup: startup sequence completed
+[2026-11-27 15:25:56] FRONTEND: UI startup: pywebviewready event received
+[2026-11-27 15:25:56] FRONTEND: UI startup: UI diagnostic revision=#ui=2212307e1909714b; CSS=http://127.0.0.1:42001/style.css?v=2212307e1909714b; refresh=rgb(237, 242, 247)/14px/175.475pxx34px; update=14px/170pxx34px
+[2026-11-27 15:25:56] FRONTEND: UI startup: refreshLicense begin
+[2026-11-27 15:25:56] FRONTEND: get_license_info: begin
+[2026-11-27 15:25:56] FRONTEND: get_license_info: finished in 0.001s
+[2026-11-27 15:25:56] FRONTEND: UI startup: refreshLicense done
+[2026-11-27 15:25:56] FRONTEND: UI startup: get_saved_session begin
+[2026-11-27 15:25:56] FRONTEND: UI startup: get_saved_session done
+[2026-11-27 15:25:56] FRONTEND: UI startup: session populated (value hidden)
+[2026-11-27 15:25:56] FRONTEND: UI startup: loadDictionaries begin
+[2026-11-27 15:25:56] FRONTEND: get_dictionaries: begin
+[2026-11-27 15:25:57] FRONTEND: get_dictionaries: network/data load finished in 0.798s
+[2026-11-27 15:25:57] FRONTEND: get_dictionaries: TradeData.load_all completed
+[2026-11-27 15:25:57] FRONTEND: get_dictionaries: frontend dictionaries prepared
+[2026-11-27 15:25:57] FRONTEND: UI startup: loadDictionaries done
+[2026-11-27 15:25:57] FRONTEND: UI startup: loadPresets begin
+[2026-11-27 15:25:57] FRONTEND: UI startup: loadPresets done
+[2026-11-27 15:25:57] FRONTEND: UI startup: startup sequence completed
+[2026-11-27 15:32:41] FRONTEND: UI startup: pywebviewready event received
+[2026-11-27 15:32:41] FRONTEND: UI startup: UI diagnostic revision=#ui=2212307e1909714b; CSS=http://127.0.0.1:42001/style.css?v=2212307e1909714b; refresh=rgb(237, 242, 247)/14px/175.475pxx34px; update=14px/170pxx34px
+[2026-11-27 15:32:41] FRONTEND: UI startup: refreshLicense begin
+[2026-11-27 15:32:41] FRONTEND: get_license_info: begin
+[2026-11-27 15:32:41] FRONTEND: get_license_info: finished in 0.003s
+[2026-11-27 15:32:41] FRONTEND: UI startup: refreshLicense done
+[2026-11-27 15:32:41] FRONTEND: UI startup: get_saved_session begin
+[2026-11-27 15:32:41] FRONTEND: UI startup: get_saved_session done
+[2026-11-27 15:32:41] FRONTEND: UI startup: session populated (value hidden)
+[2026-11-27 15:32:41] FRONTEND: UI startup: loadDictionaries begin
+[2026-11-27 15:32:41] FRONTEND: get_dictionaries: begin
+[2026-11-27 15:32:42] FRONTEND: get_dictionaries: network/data load finished in 1.012s
+[2026-11-27 15:32:42] FRONTEND: get_dictionaries: TradeData.load_all completed
+[2026-11-27 15:32:42] FRONTEND: get_dictionaries: frontend dictionaries prepared
+[2026-11-27 15:32:42] FRONTEND: UI startup: loadDictionaries done
+[2026-11-27 15:32:42] FRONTEND: UI startup: loadPresets begin
+[2026-11-27 15:32:42] FRONTEND: UI startup: loadPresets done
+[2026-11-27 15:32:42] FRONTEND: UI startup: startup sequence completed
+[2026-11-27 15:32:52] FRONTEND: UI startup: pywebviewready event received
+[2026-11-27 15:32:52] FRONTEND: UI startup: UI diagnostic revision=#ui=2212307e1909714b; CSS=http://127.0.0.1:42001/style.css?v=2212307e1909714b; refresh=rgb(237, 242, 247)/14px/175.475pxx34px; update=14px/170pxx34px
+[2026-11-27 15:32:52] FRONTEND: UI startup: refreshLicense begin
+[2026-11-27 15:32:52] FRONTEND: get_license_info: begin
+[2026-11-27 15:32:52] FRONTEND: get_license_info: finished in 0.002s
+[2026-11-27 15:32:52] FRONTEND: UI startup: refreshLicense done
+[2026-11-27 15:32:52] FRONTEND: UI startup: get_saved_session begin
+[2026-11-27 15:32:52] FRONTEND: UI startup: get_saved_session done
+[2026-11-27 15:32:52] FRONTEND: UI startup: session populated (value hidden)
+[2026-11-27 15:32:52] FRONTEND: UI startup: loadDictionaries begin
+[2026-11-27 15:32:52] FRONTEND: get_dictionaries: begin
+[2026-11-27 15:32:53] FRONTEND: get_dictionaries: network/data load finished in 1.030s
+[2026-11-27 15:32:53] FRONTEND: get_dictionaries: TradeData.load_all completed
+[2026-11-27 15:32:53] FRONTEND: get_dictionaries: frontend dictionaries prepared
+[2026-11-27 15:32:53] FRONTEND: UI startup: loadDictionaries done
+[2026-11-27 15:32:53] FRONTEND: UI startup: loadPresets begin
+[2026-11-27 15:32:53] FRONTEND: UI startup: loadPresets done
+[2026-11-27 15:32:53] FRONTEND: UI startup: startup sequence completed
+[2026-11-27 15:33:13] FRONTEND: UI startup: pywebviewready event received
+[2026-11-27 15:33:13] FRONTEND: UI startup: UI diagnostic revision=#ui=2212307e1909714b; CSS=http://127.0.0.1:42001/style.css?v=2212307e1909714b; refresh=rgb(237, 242, 247)/14px/175.475pxx34px; update=14px/170pxx34px
+[2026-11-27 15:33:13] FRONTEND: UI startup: refreshLicense begin
+[2026-11-27 15:33:13] FRONTEND: get_license_info: begin
+[2026-11-27 15:33:13] FRONTEND: get_license_info: finished in 0.001s
+[2026-11-27 15:33:13] FRONTEND: UI startup: refreshLicense done
+[2026-11-27 15:33:13] FRONTEND: UI startup: get_saved_session begin
+[2026-11-27 15:33:13] FRONTEND: UI startup: get_saved_session done
+[2026-11-27 15:33:13] FRONTEND: UI startup: session populated (value hidden)
+[2026-11-27 15:33:13] FRONTEND: UI startup: loadDictionaries begin
+[2026-11-27 15:33:13] FRONTEND: get_dictionaries: begin
+[2026-11-27 15:33:14] FRONTEND: get_dictionaries: network/data load finished in 1.193s
+[2026-11-27 15:33:14] FRONTEND: get_dictionaries: TradeData.load_all completed
+[2026-11-27 15:33:14] FRONTEND: get_dictionaries: frontend dictionaries prepared
+[2026-11-27 15:33:14] FRONTEND: UI startup: loadDictionaries done
+[2026-11-27 15:33:14] FRONTEND: UI startup: loadPresets begin
+[2026-11-27 15:33:14] FRONTEND: UI startup: loadPresets done
+[2026-11-27 15:33:14] FRONTEND: UI startup: startup sequence completed
+[2026-11-27 15:41:08] FRONTEND: UI startup: pywebviewready event received
+[2026-11-27 15:41:08] FRONTEND: UI startup: UI diagnostic revision=#ui=2212307e1909714b; CSS=http://127.0.0.1:42001/style.css?v=2212307e1909714b; refresh=rgb(237, 242, 247)/14px/175.475pxx34px; update=14px/170pxx34px
+[2026-11-27 15:41:08] FRONTEND: UI startup: refreshLicense begin
+[2026-11-27 15:41:08] FRONTEND: get_license_info: begin
+[2026-11-27 15:41:08] FRONTEND: get_license_info: finished in 0.001s
+[2026-11-27 15:41:08] FRONTEND: UI startup: refreshLicense done
+[2026-11-27 15:41:08] FRONTEND: UI startup: get_saved_session begin
+[2026-11-27 15:41:08] FRONTEND: UI startup: get_saved_session done
+[2026-11-27 15:41:08] FRONTEND: UI startup: session populated (value hidden)
+[2026-11-27 15:41:08] FRONTEND: UI startup: loadDictionaries begin
+[2026-11-27 15:41:08] FRONTEND: get_dictionaries: begin
+[2026-11-27 15:41:09] FRONTEND: get_dictionaries: network/data load finished in 0.868s
+[2026-11-27 15:41:09] FRONTEND: get_dictionaries: TradeData.load_all completed
+[2026-11-27 15:41:09] FRONTEND: get_dictionaries: frontend dictionaries prepared
+[2026-11-27 15:41:10] FRONTEND: UI startup: loadDictionaries done
+[2026-11-27 15:41:10] FRONTEND: UI startup: loadPresets begin
+[2026-11-27 15:41:10] FRONTEND: UI startup: loadPresets done
+[2026-11-27 15:41:10] FRONTEND: UI startup: startup sequence completed
+[2026-11-27 15:42:36] FRONTEND: PoE login window opened; monitoring cookie names only
+[2026-11-27 15:42:38] FRONTEND: POESESSID captured and saved (value not logged)
+[2026-11-27 15:42:42] FRONTEND: PoE login window opened; monitoring cookie names only
+[2026-11-27 15:42:43] FRONTEND: POESESSID captured and saved (value not logged)
+[2026-11-27 15:42:51] FRONTEND: PoE login window opened; monitoring cookie names only
+[2026-11-27 15:42:52] FRONTEND: POESESSID captured and saved (value not logged)
+[2026-11-27 17:00:34] webview.start returned; app closing
+[2026-11-27 17:00:34] webview.start returned; app closing
+[2026-11-27 17:00:34] === APP EXIT ===
+[2026-11-27 17:00:34] === APP EXIT ===
+[2026-11-28 00:15:55] === APP START ===
+[2026-11-28 00:15:55] === APP START ===
+[2026-11-28 00:15:55] Python: 3.15.2 (tags/v3.15.2:5e58eaa, Oct 25 2026, 17:27:03) [MSC v.1951 64 bit (AMD64)]
+[2026-11-28 00:15:55] Python: 3.15.2 (tags/v3.15.2:5e58eaa, Oct 25 2026, 17:27:03) [MSC v.1951 64 bit (AMD64)]
+[2026-11-28 00:15:55] Platform: Windows-11-10.0.26300-SP0
+[2026-11-28 00:15:55] Platform: Windows-11-10.0.26300-SP0
+[2026-11-28 00:15:55] Executable: C:\Users\nikita\PycharmProjects\poe_trade\.venv\Scripts\python.exe
+[2026-11-28 00:15:55] Executable: C:\Users\nikita\PycharmProjects\poe_trade\.venv\Scripts\python.exe
+[2026-11-28 00:15:55] Frozen: False
+[2026-11-28 00:15:55] Frozen: False
+[2026-11-28 00:15:55] Root: C:\Users\nikita\PycharmProjects\poe_trade
+[2026-11-28 00:15:55] Root: C:\Users\nikita\PycharmProjects\poe_trade
+[2026-11-28 00:15:55] MEIPASS: None
+[2026-11-28 00:15:55] MEIPASS: None
+[2026-11-28 00:15:55] Web folder exists: True
+[2026-11-28 00:15:55] Web folder exists: True
+[2026-11-28 00:15:55] HTML exists: True
+[2026-11-28 00:15:55] HTML exists: True
+[2026-11-28 00:15:55] UI asset index.html: C:\Users\nikita\PycharmProjects\poe_trade\web\index.html sha256=6af25793ad5c
+[2026-11-28 00:15:55] UI asset index.html: C:\Users\nikita\PycharmProjects\poe_trade\web\index.html sha256=6af25793ad5c
+[2026-11-28 00:15:55] UI asset app.js: C:\Users\nikita\PycharmProjects\poe_trade\web\app.js sha256=4539bba4bd26
+[2026-11-28 00:15:55] UI asset app.js: C:\Users\nikita\PycharmProjects\poe_trade\web\app.js sha256=4539bba4bd26
+[2026-11-28 00:15:55] UI asset style.css: C:\Users\nikita\PycharmProjects\poe_trade\web\style.css sha256=ff778752508a
+[2026-11-28 00:15:55] UI asset style.css: C:\Users\nikita\PycharmProjects\poe_trade\web\style.css sha256=ff778752508a
+[2026-11-28 00:15:55] Background image not found: C:\Users\nikita\PycharmProjects\poe_trade\assets\background.jpg
+[2026-11-28 00:15:55] Background image not found: C:\Users\nikita\PycharmProjects\poe_trade\assets\background.jpg
+[2026-11-28 00:15:55] Opening UI URL with cache-busting revision 45fec67de07508ae
+[2026-11-28 00:15:55] Opening UI URL with cache-busting revision 45fec67de07508ae
+[2026-11-28 00:15:55] WebView debug enabled: 0
+[2026-11-28 00:15:55] WebView debug enabled: 0
+[2026-11-28 00:15:56] pywebview version: unknown
+[2026-11-28 00:15:56] pywebview version: unknown
+[2026-11-28 00:15:56] Importing DesktopBridge...
+[2026-11-28 00:15:56] Importing DesktopBridge...
+[2026-11-28 00:15:56] DesktopBridge initialized
+[2026-11-28 00:15:56] DesktopBridge initialized
+[2026-11-28 00:15:56] Creating window: 1456x880, fullscreen=False
+[2026-11-28 00:15:56] Creating window: 1456x880, fullscreen=False
+[2026-11-28 00:15:56] Window object created; native window reference kept private from JS API
+[2026-11-28 00:15:56] Window object created; native window reference kept private from JS API
+[2026-11-28 00:15:56] Calling webview.start
+[2026-11-28 00:15:56] Calling webview.start
+[2026-11-28 00:15:57] webview.start callback entered (after_loaded)
+[2026-11-28 00:15:57] webview.start callback entered (after_loaded)
+[2026-11-28 00:15:57] Hot reload started (development mode)
+[2026-11-28 00:15:57] Hot reload started (development mode)
+[2026-11-28 00:15:59] FRONTEND: UI startup: pywebviewready event received
+[2026-11-28 00:15:59] FRONTEND: UI startup: UI diagnostic revision=#ui=45fec67de07508ae; CSS=http://127.0.0.1:42001/style.css?v=45fec67de07508ae; refresh=rgb(237, 242, 247)/14px/175.475pxx34px; update=14px/170pxx34px
+[2026-11-28 00:15:59] FRONTEND: UI startup: refreshLicense begin
+[2026-11-28 00:15:59] FRONTEND: get_license_info: begin
+[2026-11-28 00:15:59] FRONTEND: get_license_info: finished in 0.113s
+[2026-11-28 00:15:59] FRONTEND: UI startup: refreshLicense done
+[2026-11-28 00:15:59] FRONTEND: UI startup: get_saved_session begin
+[2026-11-28 00:15:59] FRONTEND: UI startup: get_saved_session done
+[2026-11-28 00:15:59] FRONTEND: UI startup: session populated (value hidden)
+[2026-11-28 00:15:59] FRONTEND: UI startup: loadDictionaries begin
+[2026-11-28 00:15:59] FRONTEND: get_dictionaries: begin
+[2026-11-28 00:16:02] FRONTEND: get_dictionaries: network/data load finished in 2.634s
+[2026-11-28 00:16:02] FRONTEND: get_dictionaries: TradeData.load_all completed
+[2026-11-28 00:16:02] FRONTEND: get_dictionaries: frontend dictionaries prepared
+[2026-11-28 00:16:02] FRONTEND: UI startup: loadDictionaries done
+[2026-11-28 00:16:02] FRONTEND: UI startup: loadPresets begin
+[2026-11-28 00:16:02] FRONTEND: UI startup: loadPresets done
+[2026-11-28 00:16:02] FRONTEND: UI startup: startup sequence completed
+[2026-11-28 00:16:02] webview.start returned; app closing
+[2026-11-28 00:16:02] webview.start returned; app closing
+[2026-11-28 00:16:02] === APP EXIT ===
+[2026-11-28 00:16:02] === APP EXIT ===

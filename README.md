@@ -6,7 +6,7 @@ Desktop application with HTML/CSS/JavaScript interface and Python bridge to the 
 
 1. Install Python 3.15.2 (64-bit) for the EXE build script.
 2. Run `pip install -r requirements.txt`.
-3. Optionally place a JPEG/PNG background image at `assets/background.jpg`.
+3. Optionally place the background image at `assets/background.jpg`.
 4. Run `python main.py`.
 
 ## Included features
@@ -97,7 +97,9 @@ The expandable **Фильтры карт / Waystone и другие** section pr
 The client uses Ed25519-signed license blobs tied to the device fingerprint. The public verification key is included in the application; the private issuer key is kept outside the application and is not included in EXE builds.
 
 - The user copies the displayed Device ID and sends it to the license owner.
-- The license owner runs `tools/issue_license.py DEVICE_ID --days 365` (or `--days 0` for no expiration), using their private key stored separately at `~/poe_trade_license_issuer_private/issuer_private.pem`.
+- The license owner can run the small GUI with `.\.venv\Scripts\python.exe tools\license_issuer_gui.py`, enter the Device ID, generate and copy a 365-day key. The CLI `tools/issue_license.py DEVICE_ID --days 365` remains available (`--days 0` for no expiration).
+- Both issuers use the private key stored separately at `~/poe_trade_license_issuer_private/issuer_private.pem`.
+- Back up that private key securely. Replacing it requires updating the app's embedded public key; keys signed by the previous issuer key will then stop validating.
 - The user pastes the issued key into the License panel.
 - Search, Travel, and seller automation are disabled until a valid key is activated.
 

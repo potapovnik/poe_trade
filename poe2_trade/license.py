@@ -1,7 +1,7 @@
 """Offline Ed25519 license validation. Private issuer key is never shipped with the app."""
 import base64, json, hashlib, os, platform, time
 from pathlib import Path
-PUBLIC_KEY_B64 = "gHKdQTMHcgClkUEvczJ8yhHg2aknbAhg-IZqWmbVF90"
+PUBLIC_KEY_B64 = "MWbkUm6uDkCOEIUDTnjKpQTPMZInm-1QE8zveY1KHAk"
 LICENSE_DIR = Path(os.environ.get("APPDATA", str(Path.home()))) / "PoE2TradeSearch"
 LICENSE_PATH = LICENSE_DIR / "license.json"
 

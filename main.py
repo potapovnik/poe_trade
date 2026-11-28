@@ -89,6 +89,26 @@ def main():
                 log(f"UI asset {ui_file}: {path} sha256={digest}")
             except OSError as exc:
                 log(f"UI asset unavailable {ui_file}: {type(exc).__name__}: {exc}")
+        source_background = ROOT / "assets" / "background.jpg"
+        served_background = ROOT / "web" / "assets" / "background.jpg"
+        if source_background.is_file():
+            try:
+                served_background.parent.mkdir(parents=True, exist_ok=True)
+                if (not served_background.exists()
+                        or source_background.stat().st_mtime_ns > served_background.stat().st_mtime_ns
+                        or source_background.stat().st_size != served_background.stat().st_size):
+                    import shutil
+                    shutil.copy2(source_background, served_background)
+                log(f"Background image ready for WebView: {served_background}")
+            except OSError as exc:
+                log(f"BACKGROUND IMAGE ERROR: {type(exc).__name__}: {exc}")
+        else:
+            log(f"Background image not found: {source_background}")
+        ui_hash = hashlib.sha256()
+        for ui_file in ("index.html", "app.js", "style.css"):
+            ui_hash.update((ROOT / "web" / ui_file).read_bytes())
+        ui_url = str(ROOT / "web" / "index.html") + "#ui=" + ui_hash.hexdigest()[:16]
+        log(f"Opening UI URL with cache-busting revision {ui_hash.hexdigest()[:16]}")
         log(f"WebView debug enabled: {os.environ.get('POE2_WEBVIEW_DEBUG', '0')}")
         import webview
         log(f"pywebview version: {getattr(webview, '__version__', 'unknown')}")
@@ -108,7 +128,7 @@ def main():
         log(f"Creating window: {win_w}x{win_h}, fullscreen=False")
         window = webview.create_window(
             "PoE2 Trade Search",
-            str(ROOT / "web" / "index.html"),
+            ui_url,
             js_api=bridge,
             width=win_w,
             height=win_h,

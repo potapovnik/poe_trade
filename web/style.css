@@ -1,7 +1,9 @@
-*{box-sizing:border-box} :root{--gold:#d7a45d;--text:#edf2f7;--muted:#aab5c2;--line:rgba(204,218,233,.18);--panel:rgba(15,22,31,.78);--field:rgba(34,45,58,.78)}
-html,body{margin:0;min-height:100%;font:14px "Segoe UI",Arial,sans-serif;color:var(--text);background:#10151c}
-body{padding:14px;position:relative}.wallpaper{position:fixed;inset:0;z-index:-3;background:#111923 url("../assets/background.jpg") center/cover no-repeat}.shade{position:fixed;inset:0;z-index:-2;background:linear-gradient(135deg,rgba(7,11,17,.82),rgba(12,18,27,.68) 50%,rgba(5,9,15,.86))}
-.glass{background:var(--panel);border:1px solid var(--line);box-shadow:0 12px 35px rgba(0,0,0,.28),inset 0 1px rgba(255,255,255,.055);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border-radius:12px}
+*{box-sizing:border-box} :root{--gold:#d7a45d;--text:#edf2f7;--muted:#aab5c2;--line:rgba(204,218,233,.18);--panel:rgba(15,22,31,.32);--field:rgba(34,45,58,.58)}
+html{min-height:100%;background:#10151c}
+html,body{margin:0;min-height:100%;font:14px "Segoe UI",Arial,sans-serif;color:var(--text)}
+body{padding:14px;position:relative;background:linear-gradient(rgba(7,11,17,.12),rgba(5,9,15,.16)),url("assets/background.jpg?v=20261127-1225") center center/cover fixed no-repeat,#111923}
+.wallpaper,.shade{display:none}
+.glass{background:var(--panel);border:1px solid var(--line);box-shadow:0 12px 35px rgba(0,0,0,.2),inset 0 1px rgba(255,255,255,.055);backdrop-filter:none !important;-webkit-backdrop-filter:none !important;border-radius:12px}
 .top{display:flex;align-items:end;gap:12px;padding:12px 16px;margin-bottom:12px;flex-wrap:wrap}.brand{display:flex;align-items:center;gap:9px;margin-right:auto}.brand-mark{font-size:28px;color:var(--gold)}.brand b{letter-spacing:2px}.brand small{display:block;color:var(--muted);font-size:9px;letter-spacing:2px}
 label{display:flex;flex-direction:column;gap:5px;color:#cbd5e1;font-size:12px}.top label{min-width:160px}.top .session{flex:1;min-width:260px}.top .check{flex-direction:row;align-items:center;min-width:auto;padding-bottom:8px}
 input,select{height:34px;min-width:0;border:1px solid rgba(184,201,220,.25);border-radius:6px;background:var(--field);color:var(--text);padding:6px 9px;outline:none;font:inherit}input:focus,select:focus{border-color:var(--gold);box-shadow:0 0 0 2px rgba(215,164,93,.13)}
@@ -136,11 +138,30 @@ body { overscroll-behavior: contain; }
 .top .session { flex: 0 1 calc((100% - 50px) / 3) !important; min-width: 140px !important; max-width: 360px !important; }
 .license-row .fingerprint-label, .license-row .license-input-label { flex: 0 1 25% !important; width: 25% !important; max-width: 25% !important; margin-right: 25px !important; }
 .license-row button { min-width: 145px; }
-.license-head-actions button { width: 170px; min-width: 170px; height: 34px; }
+.license-head-actions button { width: 170px; min-width: 170px; height: 34px; font:14px/1.2 "Segoe UI",Arial,sans-serif; }
+html body .license-head-actions > button#refreshDictionaries,
+html body .license-head-actions > button#licenseRefresh {
+  box-sizing:border-box !important;
+  width:170px !important;
+  min-width:170px !important;
+  height:34px !important;
+  min-height:34px !important;
+  padding:6px 11px !important;
+  font:14px/1.2 "Segoe UI",Arial,sans-serif !important;
+}
+html body .license-head-actions > button#refreshDictionaries {
+  width:auto !important;
+  min-width:0 !important;
+  height:34px !important;
+  min-height:34px !important;
+  color:var(--text) !important;
+  border:1px solid rgba(215,164,93,.35) !important;
+  white-space:nowrap !important;
+}
 
 /* Trade filters use the dark, squared-off styling of the in-game trade panel. */
-.search-panel{background:rgba(5,7,9,.94);border-color:rgba(215,164,93,.34);border-radius:3px}
-.search-panel .advanced-filters{background:rgba(8,10,12,.96);border-color:#343638;border-radius:2px}
+.search-panel{background:rgba(5,7,9,.34);border-color:rgba(215,164,93,.34);border-radius:3px}
+.search-panel .advanced-filters{background:rgba(8,10,12,.30);border-color:#343638;border-radius:2px}
 .search-panel .section-title,.search-panel .filter-subtitle{font-family:Georgia,"Times New Roman",serif;font-variant:small-caps;letter-spacing:.55px}
 .search-panel .filter-subtitle{padding-bottom:5px;border-bottom:1px solid rgba(215,164,93,.45);color:#e1c28e}
 .search-panel .item-grid label,.search-panel .filters label,.search-panel .advanced-grid label{font-family:Georgia,"Times New Roman",serif;font-variant:small-caps;color:#e3d2b2}
@@ -167,8 +188,7 @@ body { overscroll-behavior: contain; }
 .stat-row input{width:100% !important}
 .stat-row select{width:100% !important}
 .stat-row button[data-remove]{width:32px;min-width:32px;height:32px;min-height:32px;padding:0;display:grid;place-items:center;align-self:center;line-height:1;font-size:18px}
-.license-head-actions #refreshDictionaries{width:230px;min-width:230px;white-space:nowrap}
-.license-head-actions #refreshDictionaries{font-size:9.3px}
+#loginPoE{color:#d7a45d !important}
 .filter-fold{margin:0 0 10px}
 .filter-fold>summary{
   list-style:none;cursor:pointer;user-select:none;position:relative;
@@ -209,3 +229,70 @@ body { overscroll-behavior: contain; }
   .search-panel .filters,.search-panel .advanced-grid{grid-template-columns:1fr !important}
   .stat-row{grid-template-columns:minmax(90px,1fr) 55px 80px 80px 30px !important;gap:4px !important}
 }
+
+/* Enlarge form controls while keeping each grid cell within its existing width. */
+input:not([type="checkbox"]):not([type="radio"]), select {
+  height:39px !important;
+  min-height:39px !important;
+  padding:6.5px 10.4px !important;
+  font-size:18.2px !important;
+}
+.top input:not([type="checkbox"]):not([type="radio"]), .top select,
+.filters input:not([type="checkbox"]):not([type="radio"]), .filters select,
+.item-grid input:not([type="checkbox"]):not([type="radio"]), .item-grid select,
+.advanced-grid input:not([type="checkbox"]):not([type="radio"]), .advanced-grid select {
+  height:26.52px !important;
+  min-height:26.52px !important;
+  padding:4.42px 7.02px !important;
+  font-size:13px !important;
+}
+.stat-picker input {
+  height:22.1px !important;
+  min-height:22.1px !important;
+  padding:2.6px 6.5px !important;
+  font-size:13px !important;
+}
+.stat-row input, .stat-row select {
+  height:32.5px !important;
+  min-height:32.5px !important;
+  padding:3.9px 6.5px !important;
+  font-size:14.3px !important;
+}
+.license-row input { font-size:15.6px !important; }
+.top .check input[type="checkbox"] {
+  width:16.9px !important;
+  height:16.9px !important;
+  min-height:16.9px !important;
+}
+.stat-row { width:min(1122px,100%) !important; }
+
+/* Keep seller automation compact while other form controls stay enlarged. */
+.scan-grid input:not([type="checkbox"]):not([type="radio"]), .scan-grid select {
+  height:20.4px !important;
+  min-height:20.4px !important;
+  padding:3.4px 5.4px !important;
+  font-size:10px !important;
+}
+
+/* Subtle gold dividers tie the filter groups and result panels together. */
+.filter-fold + .filter-fold,
+.filter-fold + .advanced-filters,
+.advanced-filters + .filter-fold {
+  border-top:1px solid rgba(215,164,93,.48);
+  padding-top:10px;
+}
+.control-strip,
+.table-panel {
+  border-top:1px solid rgba(215,164,93,.55);
+  box-shadow:inset 0 1px rgba(255,225,171,.12),0 12px 35px rgba(0,0,0,.2);
+}
+.table-title {
+  border-bottom-color:rgba(215,164,93,.38);
+}
+.preset-actions {
+  justify-content:center;
+  gap:15px;
+  margin-top:20px;
+  padding-bottom:15px;
+}
+input, select, select option { font-style:italic !important; }

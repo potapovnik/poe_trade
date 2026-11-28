@@ -1,4 +1,9 @@
 const $=id=>document.getElementById(id);
+document.querySelectorAll(".preset-actions button").forEach(button=>{
+ const currentWidth=button.getBoundingClientRect().width;
+ button.style.width=`${Math.ceil(currentWidth*1.2)}px`;
+ button.style.flex="0 0 auto";
+});
 const fields=["league","poesessid","item_name","item_type","category","rarity","status","sort","ilvl_min","ilvl_max","price_min","price_max","price_currency","purchase_mode","quality_min","quality_max","level_min","level_max","scan_name","scan_price","scan_currency","result_limit","req_lvl_min","req_lvl_max","req_str_min","req_str_max","req_dex_min","req_dex_max","req_int_min","req_int_max","map_tier_min","map_tier_max","map_packsize_min","map_packsize_max","map_magic_monsters_min","map_magic_monsters_max","map_iir_min","map_iir_max","map_rare_monsters_min","map_rare_monsters_max","map_revives_min","map_revives_max","map_bonus_min","map_bonus_max","map_gold_min","map_gold_max","map_experience_min","map_experience_max","ultimatum_hint","gem_level_min","gem_level_max","gem_sockets_min","gem_sockets_max","area_level_min","area_level_max","stack_size_min","stack_size_max","sanctum_gold_min","sanctum_gold_max","unidentified_tier_min","unidentified_tier_max","identified","fractured_item","corrupted","sanctified","twice_corrupted","mutated","veiled","desecrated","crafted","foreseeing","mirrored"];
 let dictionary={leagues:[],item_groups:[],categories:[],stats:[]}, selectedStats=[], presets={};
 function resolveItemType(value){
@@ -43,6 +48,11 @@ function cleanItemName(raw){
  return stripped || original;
 }
 function showItemName(raw){return cleanItemName(raw)}
+const CURRENCY_LABELS_RU={chaos:"Сфера хаоса",exalted:"Сфера возвышения",divine:"Божественная сфера",regal:"Сфера царей",annul:"Сфера отмены"};
+const RARITY_LABELS_RU={normal:"Обычный",magic:"Волшебный",rare:"Редкий",unique:"Уникальный"};
+function showPrice(value){
+ return String(value??"").replace(/\b(chaos|exalted|divine|regal|annul)\b/gi,code=>CURRENCY_LABELS_RU[code.toLowerCase()]||code);
+}
 function refreshCategoryOptions(){const el=$("category"), keep=el.value;el.innerHTML='<option value="">Любая категория</option>'+dictionary.categories.map(x=>`<option value="${esc(x.value)}">${esc(x.label)}</option>`).join("");el.value=keep}
 let itemHistory=[];
 function updateSuggestions(){
@@ -88,7 +98,7 @@ document.querySelectorAll('input[type="number"]').forEach(input=>{
 
 document.addEventListener("input",e=>{const input=e.target;if(!(input instanceof HTMLInputElement)||input.type!=="number"||input.id==="result_limit")return;const raw=input.value;if(raw==="")return;const n=Number(raw);if(Number.isFinite(n)){if(n<0)input.value="0";else if(n>NUMERIC_FILTER_MAX)input.value=String(NUMERIC_FILTER_MAX);}});
 
-function renderStats(){const host=$("selectedStats");if(!selectedStats.length){host.innerHTML='<span class="hint">Добавьте модификаторы, если нужны дополнительные условия.</span>';return}host.innerHTML=selectedStats.map((x,i)=>`<div class="stat-row" data-index="${i}"><div class="stat-name" title="${esc(x.text)}">${esc(x.text)}</div><select data-key="group" aria-label="Группа модификатора"><option value="and" ${x.group==='and'?'selected':''}>AND</option><option value="or" ${x.group==='or'?'selected':''}>OR</option><option value="not" ${x.group==='not'?'selected':''}>NOT</option></select><label>От<input data-key="min" aria-label="Минимальное значение" type="number" min="0" max="5000000" step="any" value="${esc(x.min??'')}"></label><label>До<input data-key="max" aria-label="Максимальное значение" type="number" min="0" max="5000000" step="any" value="${esc(x.max??'')}"></label><button class="danger" data-remove="${i}" aria-label="Удалить модификатор">×</button></div>`).join("")}
+function renderStats(){const host=$("selectedStats");if(!selectedStats.length){host.innerHTML='<span class="hint">Добавьте модификаторы, если нужны дополнительные условия.</span>';return}host.innerHTML=selectedStats.map((x,i)=>`<div class="stat-row" data-index="${i}"><div class="stat-name" title="${esc(x.text)}">${esc(x.text)}</div><select data-key="group" aria-label="Группа модификатора"><option value="and" ${x.group==='and'?'selected':''}>И</option><option value="or" ${x.group==='or'?'selected':''}>ИЛИ</option><option value="not" ${x.group==='not'?'selected':''}>НЕ</option></select><label>От<input data-key="min" aria-label="Минимальное значение" type="number" min="0" max="5000000" step="any" value="${esc(x.min??'')}"></label><label>До<input data-key="max" aria-label="Максимальное значение" type="number" min="0" max="5000000" step="any" value="${esc(x.max??'')}"></label><button class="danger" data-remove="${i}" aria-label="Удалить модификатор">×</button></div>`).join("")}
 $("selectedStats").addEventListener("change",e=>{const row=e.target.closest("[data-index]");if(!row)return;const x=selectedStats[Number(row.dataset.index)];x[e.target.dataset.key]=e.target.value});
 $("selectedStats").addEventListener("click",e=>{const b=e.target.closest("[data-remove]");if(!b)return;selectedStats.splice(Number(b.dataset.remove),1);renderStats()});
 function addSelectedStat(){
@@ -214,7 +224,8 @@ function showItemDetails(lot){
  const body=visible.map(([title,items])=>`<section class="item-detail-section"><h3>${esc(title)}</h3><ul>${formatDetailList(items)}</ul></section>`).join("");
  const flags=[d.corrupted?"Осквернён":"",d.mirrored?"Отзеркален":""].filter(Boolean).join(" · ");
  $("itemModalTitle").textContent=showItemName(lot.display_name||lot.name)||"Предмет";
- $("itemModalMeta").textContent=[d.base_type,d.type_line,d.rarity?`Редкость: ${d.rarity}`:"",lot.ilvl?`ilvl ${lot.ilvl}`:"",lot.price?`Цена: ${lot.price}`:"",flags].filter(Boolean).join(" · ").replace(/[\[\]]/g,"");
+ const rarity=d.rarity?RARITY_LABELS_RU[String(d.rarity).toLowerCase()]||d.rarity:"";
+ $("itemModalMeta").textContent=[d.base_type,d.type_line,rarity?`Редкость: ${rarity}`:"",lot.ilvl?`Уровень предмета: ${lot.ilvl}`:"",lot.price?`Цена: ${showPrice(lot.price)}`:"",flags].filter(Boolean).join(" · ").replace(/[\[\]]/g,"");
  $("itemModalContent").innerHTML=body||`<p class="muted">Дополнительные характеристики в ответе API отсутствуют.</p>`;
  $("itemModal").classList.add("open");
 }
@@ -222,7 +233,7 @@ function closeItemModal(){ $("itemModal").classList.remove("open"); }
 $("itemModalClose").addEventListener("click",closeItemModal);
 $("itemModal").addEventListener("click",e=>{if(e.target===$("itemModal"))closeItemModal()});
 document.addEventListener("keydown",e=>{if(e.key==="Escape")closeItemModal()});
-function renderSearchResult(r){window.currentLots=r.lots||[];$("lotsBody").innerHTML=(r.lots||[]).map((x,i)=>`<tr><td class="item-name-cell" title="${esc(x.name)}"><span>${esc(showItemName(x.display_name||x.name))}</span><button class="item-info" data-lot="${i}" title="Характеристики предмета" aria-label="Характеристики предмета">ⓘ</button></td><td>${esc(x.ilvl)}</td><td>${esc(x.price)}</td><td>${esc(x.seller)}</td></tr>`).join("");$("sellersBody").innerHTML=(r.sellers||[]).map(x=>`<tr><td class="seller-name">${esc(x.name)}</td><td>${x.count}</td><td>${esc(x.min_price)}</td><td><button class="travel ${x.token_available?"":"token-missing"}" data-seller="${esc(x.name)}" ${x.token_available?"":"disabled title=\"Токен не получен\""}>Travel to Hideout</button></td></tr>`).join("");$("lotsCount").textContent=(r.lots||[]).length;$("sellersCount").textContent=(r.sellers||[]).length;$("sellerSpinner").classList.toggle("active",!!r.running);$("searchStatus").textContent=r.status||`Лотов: ${r.loaded||0}. Продавцов: ${(r.sellers||[]).length}. Токенов: ${r.tokens||0}/${(r.sellers||[]).length}. ID Search API: ${r.received_ids||0} из ${r.total||0}.`;if(r.warning)toast(r.warning)}
+function renderSearchResult(r){window.currentLots=r.lots||[];$("lotsBody").innerHTML=(r.lots||[]).map((x,i)=>`<tr><td class="item-name-cell" title="${esc(x.name)}"><span>${esc(showItemName(x.display_name||x.name))}</span><button class="item-info" data-lot="${i}" title="Характеристики предмета" aria-label="Характеристики предмета">ⓘ</button></td><td>${esc(x.ilvl)}</td><td>${esc(showPrice(x.price))}</td><td>${esc(x.seller)}</td></tr>`).join("");$("sellersBody").innerHTML=(r.sellers||[]).map(x=>`<tr><td class="seller-name">${esc(x.name)}</td><td>${x.count}</td><td>${esc(showPrice(x.min_price))}</td><td><button class="travel ${x.token_available?"":"token-missing"}" data-seller="${esc(x.name)}" ${x.token_available?"":"disabled title=\"Токен не получен\""}>Перейти в убежище</button></td></tr>`).join("");$("lotsCount").textContent=(r.lots||[]).length;$("sellersCount").textContent=(r.sellers||[]).length;$("sellerSpinner").classList.toggle("active",!!r.running);$("searchStatus").textContent=r.status||`Лотов: ${r.loaded||0}. Продавцов: ${(r.sellers||[]).length}. Токенов: ${r.tokens||0}/${(r.sellers||[]).length}. ID поискового API: ${r.received_ids||0} из ${r.total||0}.`;if(r.warning)toast(r.warning)}
 $("lotsBody").addEventListener("click",e=>{const b=e.target.closest("[data-lot]");if(!b)return;const lot=window.currentLots?.[Number(b.dataset.lot)];if(lot)showItemDetails(lot)});
 $("searchBtn").addEventListener("click",async()=>{const btn=$("searchBtn");btn.disabled=true;$("lotsBody").innerHTML="";$("sellersBody").innerHTML="";$("lotsCount").textContent="0";$("sellersCount").textContent="0";try{const api=window.pywebview?.api;if(!api)throw Error("Python API WebView ещё не готов. Закрой и заново открой приложение.");let wanted=Math.max(10,Number($("result_limit").value)||100);wanted=Math.ceil(wanted/10)*10;$("result_limit").value=wanted;const data=formData();if(typeof api.start_search==="function"&&typeof api.get_search_progress==="function"){const started=await api.start_search(data);if(!started.ok)throw Error(started.error);$("searchStatus").textContent=`Поиск запущен. Запрошено лотов: ${wanted}.`;while(true){await new Promise(resolve=>setTimeout(resolve,120));const r=await api.get_search_progress();if(r.error)throw Error(r.error);renderSearchResult(r);if(r.done){if(r.received_ids<wanted)toast(`Запрошено ${wanted}, но Search API вернул только ${r.received_ids} ID из ${r.total}.`);break}}}else if(typeof api.search==="function"){console.warn("[API compatibility] start_search missing; using synchronous api.search fallback",Object.keys(api));$("searchStatus").textContent="Поиск выполняется (резервный режим)…";const r=await api.search(data);if(!r.ok)throw Error(r.error||"Search API returned an error");renderSearchResult(r);}else{const methods=Object.keys(api||{}).join(", ");throw Error(`Метод поиска недоступен. API методы: ${methods||"не определены"}`)}}catch(e){console.error("[Search error]",e);toast(e.message||String(e));$("searchStatus").textContent="Ошибка поиска"}finally{btn.disabled=false}});
 $("sellersBody").addEventListener("click",async e=>{const b=e.target.closest("[data-seller]");if(!b||b.disabled)return;const cfg={name:$("scan_name").value.trim(),max_price:Number($("scan_price").value),currency:$("scan_currency").value.toLowerCase()};try{const r=await window.pywebview.api.travel(b.dataset.seller,cfg);if(!r.ok)throw Error(r.error);toast(r.message)}catch(err){toast(err.message)}});
@@ -267,11 +278,19 @@ window.appEvents=(event,payload)=>{
  }
 };
 window.addEventListener("pywebviewready",async()=>{
- const mark=(m)=>{try{console.log("[STARTUP] "+m);window.pywebview.api.debug_log("UI startup: "+m)}catch(_){}};
- mark("pywebviewready event received");
- try{mark("refreshLicense begin");await refreshLicense();mark("refreshLicense done")}catch(e){mark("refreshLicense FAILED: "+(e?.stack||e));toast("Ошибка лицензии: "+e.message)}
- try{mark("get_saved_session begin");const saved=await window.pywebview.api.get_saved_session();mark("get_saved_session done");if(saved.ok&&saved.value){$("poesessid").value=saved.value;mark("session populated (value hidden)")}}catch(e){mark("get_saved_session FAILED: "+(e?.stack||e))}
- try{mark("loadDictionaries begin");await loadDictionaries();mark("loadDictionaries done")}catch(e){mark("loadDictionaries FAILED: "+(e?.stack||e))}
- try{mark("loadPresets begin");await loadPresets();mark("loadPresets done")}catch(e){mark("loadPresets FAILED: "+(e?.stack||e))}
- mark("startup sequence completed");
+ const mark=async(m)=>{console.log("[STARTUP] "+m);try{await window.pywebview.api.debug_log("UI startup: "+m)}catch(e){console.error("[STARTUP LOG ERROR]",e)}};
+ await mark("pywebviewready event received");
+ const refreshButton=$("refreshDictionaries");
+ const licenseRefreshButton=$("licenseRefresh");
+ if(refreshButton&&licenseRefreshButton){
+  const refreshStyle=getComputedStyle(refreshButton),licenseStyle=getComputedStyle(licenseRefreshButton);
+  const links=[...document.querySelectorAll('link[rel="stylesheet"]')].map(link=>link.href).join(",");
+  await mark(`UI diagnostic revision=${location.hash}; CSS=${links}; refresh=${refreshStyle.color}/${refreshStyle.fontSize}/${refreshStyle.width}x${refreshStyle.height}; update=${licenseStyle.fontSize}/${licenseStyle.width}x${licenseStyle.height}`);
+ }
+ else await mark("UI diagnostic failed: refresh button missing");
+ try{await mark("refreshLicense begin");await refreshLicense();await mark("refreshLicense done")}catch(e){await mark("refreshLicense FAILED: "+(e?.stack||e));toast("Ошибка лицензии: "+e.message)}
+ try{await mark("get_saved_session begin");const saved=await window.pywebview.api.get_saved_session();await mark("get_saved_session done");if(saved.ok&&saved.value){$("poesessid").value=saved.value;await mark("session populated (value hidden)")}}catch(e){await mark("get_saved_session FAILED: "+(e?.stack||e))}
+ try{await mark("loadDictionaries begin");await loadDictionaries();await mark("loadDictionaries done")}catch(e){await mark("loadDictionaries FAILED: "+(e?.stack||e))}
+ try{await mark("loadPresets begin");await loadPresets();await mark("loadPresets done")}catch(e){await mark("loadPresets FAILED: "+(e?.stack||e))}
+ await mark("startup sequence completed");
 });

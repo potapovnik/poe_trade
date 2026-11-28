@@ -1,11 +1,21 @@
 LICENSE ISSUER KEY SETUP (OWNER ONLY)
 
-The private signing key is not included in the source or EXE. Store the separately supplied issuer_private.pem in:
+The private signing key is not included in the source or EXE. The current issuer key is stored locally at:
 
 %USERPROFILE%\poe_trade_license_issuer_private\issuer_private.pem
 
-Then, on the owner's computer, issue a device-bound key from a fingerprint the client shows:
+Keep this file private and make a secure backup. Anyone with it can issue accepted licenses. Do not send it with the app or commit it to source control. The corresponding public key is embedded in poe2_trade\license.py.
+
+Run the small graphical issuer on the owner's computer:
+
+.\.venv\Scripts\python.exe tools\license_issuer_gui.py
+
+Enter the 24-character device ID shown by the client, click "Сгенерировать", then copy the result. GUI-issued licenses last 365 days.
+
+The command-line issuer is also available:
 
 py tools\issue_license.py DEVICE_FINGERPRINT --days 365
 
 Use --days 0 for a non-expiring offline license. Protect the issuer private key: anyone with it can issue valid licenses.
+
+Replacing the issuer key requires updating the embedded public key and rebuilding/distributing the app. Existing licenses signed by a previous key will no longer validate.
